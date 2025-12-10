@@ -1,0 +1,213 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "PhysioAI Protocol Schema",
+  "description": "Validation schema for clinical YAML protocols (LBP, Radicular, MDT, NOI, DNS, etc.)",
+  "type": "object",
+  "properties": {
+    "id": { "type": "string" },
+    "title": { "type": "string" },
+
+    "region": {
+      "type": "string",
+      "enum": ["lumbar", "cervical", "thoracic", "shoulder", "knee"]
+    },
+
+    "phase": {
+      "type": "string",
+      "enum": ["acute", "subacute", "chronic", "postop", "unspecified"]
+    },
+
+    "intended_user": {
+      "type": "string",
+      "description": "Target user such as physiotherapist, patient-facing summary, etc."
+    },
+
+    "intent": {
+      "type": "string",
+      "description": "Main use of this protocol in the engine",
+      "enum": ["program", "info", "triage", "self_management"]
+    },
+
+    "metadata": {
+      "type": "object",
+      "properties": {
+        "sources": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Key guideline / article references (DOI, PMID, guideline names, etc.)"
+        },
+        "evidence_level": {
+          "type": "string",
+          "description": "Overall evidence level for this protocol",
+          "enum": ["High", "Moderate", "Low", "Very low", "Expert opinion"]
+        },
+        "notes": { "type": "string" }
+      },
+      "required": ["sources"]
+    },
+
+    "indications": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+
+    "contraindications": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Relative or absolute contraindications for using this protocol"
+    },
+
+    "decision_rules": {
+      "type": "object",
+      "description": "Direction preference, radicular status, centralization rules, etc.",
+      "properties": {
+        "mckenzie_direction": {
+          "type": "string",
+          "enum": ["extension", "flexion", "lateral_shift", "none"]
+        },
+        "radicular": { "type": "boolean" },
+        "centralization_required": { "type": "boolean" },
+        "flags": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      },
+      "additionalProperties": true
+    },
+
+    "session_goals": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+
+    "dose": {
+      "type": "object",
+      "description": "Global dosing rules for the program",
+      "properties": {
+        "frequency_per_day": { "type": "integer", "minimum": 0 },
+        "sessions_per_week": { "type": "integer", "minimum": 0 },
+        "duration_weeks": { "type": "integer", "minimum": 0 },
+        "total_sessions": { "type": "integer", "minimum": 0 },
+        "notes": { "type": "string" }
+      },
+      "additionalProperties": true
+    },
+
+    "steps": {
+      "type": "array",
+      "description": "Progression levels and concrete exercises/steps",
+      "items": {
+        "type": "object",
+        "properties": {
+          "level": { "type": "integer" },
+          "name": { "type": "string" },
+          "items": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "progress_if": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "regress_if": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "notes": { "type": "string" }
+        },
+        "required": ["level", "name", "items"],
+        "additionalProperties": true
+      }
+    },
+
+    "education": {
+      "type": "array",
+      "description": "Key education messages to be surfaced by the LLM",
+      "items": { "type": "string" }
+    },
+
+    "outcomes": {
+      "type": "object",
+      "description": "How success / response to the protocol is tracked",
+      "properties": {
+        "primary": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "secondary": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "measures": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "ODI, NDI, NPRS, PSFS, etc."
+        }
+      },
+      "additionalProperties": true
+    },
+
+    "safety_notes": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+
+    "documentation": {
+      "type": "object",
+      "description": "Optional hints for SOAP notes / coding",
+      "properties": {
+        "soap_hints": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "icd_codes": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "cpt_or_procedure_codes": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      },
+      "additionalProperties": true
+    },
+
+    "audit_quality": {
+      "type": "object",
+      "description": "For internal audit and quality cycles",
+      "properties": {
+        "last_reviewed": { "type": "string", "format": "date" },
+        "reviewed_by": { "type": "string" },
+        "version": { "type": "string" },
+        "notes": { "type": "string" }
+      },
+      "additionalProperties": true
+    },
+
+    "evidence": {
+      "type": "array",
+      "description": "Structured evidence items backing this protocol",
+      "items": {
+        "type": "object",
+        "properties": {
+          "source": { "type": "string" },
+          "year": { "type": "integer" },
+          "note": { "type": "string" }
+        },
+        "required": ["source"],
+        "additionalProperties": true
+      }
+    }
+  },
+
+  "required": [
+    "id",
+    "title",
+    "region",
+    "phase",
+    "metadata",
+    "session_goals",
+    "dose"
+  ],
+  "additionalProperties": true
+}

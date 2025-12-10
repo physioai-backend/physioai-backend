@@ -1,0 +1,346 @@
+id: shoulder_adhesive_capsulitis.v1.0
+
+title: >
+  Adhesive Capsulitis (Frozen Shoulder) – İrritabilite Tabanlı
+  Klinik Değerlendirme ve Rehabilitasyon Protokolü (Master Version)
+
+region: shoulder
+phase: acute_or_subacute_or_chronic
+language: tr
+intended_user: physiotherapist
+
+metadata:
+  sources:
+    - APTA_CPG_2013_AdhesiveCapsulitis
+    - APTA_CPG_2025_RotatorCuffTendinopathy_irritability
+    - Kibler_2012_ScapularDyskinesis_JAAOS
+    - Cools_2013_ScapularRehab_BJSM
+    - Thoomes_2015_ThoracicManipulation
+    - MDT_Cervical_Assessment
+    - Butler_NOI_Sensitive_Nervous_System
+    - Glenohumeral_Capsular_Pattern_Literature
+  evidence_level: "High – CPG + Review + Biomechanics"
+  notes: >
+    Frozen shoulder; GH kapsülünün inflamasyon, kontraktür ve fibrozis nedeniyle
+    global olarak sertleşmesi ile karakterize bir klinik tablodur. Dış rotasyon,
+    abdüksiyon ve internal rotasyonda belirgin kısıtlık görülür. Tanı, irritabiliteye
+    göre (high–moderate–low) tedavi stratifikasyonu ile yönetilir.
+
+indications:
+  - "Global ve sert GH ROM kaybı (özellikle dış rotasyon en çok etkilenir)"
+  - "Gece ağrısı ile başlayan ve zamanla sertleşen omuz"
+  - "Travma öyküsü olmadan yavaş progresyon"
+  - "Hand-behind-back ve dış rotasyonda belirgin kısıt"
+  - "Ağrı + hareket kısıtlılığının birlikte olması"
+  - "30–70 yaş arası bireylerde daha sık"
+
+contraindications:
+  absolute:
+    - "Kırık, çıkık veya yapısal hasar şüphesi"
+    - "Akut enfeksiyon"
+    - "Şiddetli nörolojik bulgu"
+  relative:
+    - "Şiddetli irritabilite (VAS >8) ilk dönemlerde agresif mobilizasyon"
+    - "Osteoporoz (yüksek hızda mobilizasyon/mobilization-with-thrust uygulanmaz)"
+
+staging:
+  stage1_painful:
+    duration: "0–3/6 ay"
+    features:
+      - "Ağrı baskın"
+      - "Inflamasyon yüksek"
+      - "Aktif ve pasif ROM ağrılı"
+      - "End-feel elastik değil → sert, fakat çok ağrılı"
+  stage2_freezing:
+    duration: "3–9 ay"
+    features:
+      - "Sertlik + ağrı"
+      - "Dış rotasyon kaybı belirgin"
+      - "Abdüksiyon, IR, flexion eşlik eder"
+  stage3_frozen:
+    duration: "9–15 ay"
+    features:
+      - "Sertlik baskın"
+      - "ROM çok sınırlı, ağrı daha az"
+      - "End-feel daha fibröz/sert"
+  stage4_thawing:
+    duration: "15–24 ay"
+    features:
+      - "Yavaş ROM kazanımı"
+      - "Ağrı minimal"
+      - "Fonksiyon artar"
+
+irritability_staging:
+  high:
+    criteria:
+      - "VAS ≥ 7/10"
+      - "Provokasyon sonrası 24–48 saat süren semptom artışı"
+      - "Aktif ROM ciddi sınırlı ve ağrılı"
+      - "İstirahatte bile ağrı mevcut"
+    treatment_focus:
+      - "Ağrı modülasyonu"
+      - "Grade I–II mobilizasyon"
+      - "Kısa süreli izometrikler"
+      - "Aşırı germe kesinlikle yapılmaz"
+  moderate:
+    criteria:
+      - "VAS 4–6/10"
+      - "Provokasyon sonrası 4–24 saat süren artış"
+      - "ROM kısıtlılığı belirgin fakat tolere edilebilir"
+    treatment_focus:
+      - "Mobilite artırma + orta düzey germe"
+      - "Grade II–III mobilizasyon"
+      - "Posterior kapsül çalışmaları"
+      - "Scapular motor kontrol"
+  low:
+    criteria:
+      - "VAS 0–3/10"
+      - "Ağrı minimal"
+      - "ROM artışı için agresif olmayan yükleme yapılabilir"
+    treatment_focus:
+      - "Progresif yükleme"
+      - "Capsular stretching (tolerabl doz)"
+      - "Grade III–IV mobilizasyon"
+      - "Fonksiyonel entegrasyon"
+
+capsular_pattern:
+  loss_ratio: "ER > Abdüksiyon > IR"
+  clinical_takeaway: >
+    Eğer dış rotasyon en çok kısıtlı,
+    ardından abdüksiyon, sonra internal rotasyon geliyorsa
+    bu frozen shoulder için kapsül-konstraktür tipiktir.
+  differentiation:
+    rc_tendinopathy:
+      - "RC tendinopatide ROM kısıtlı değil, sadece ağrılıdır."
+    ac_joint:
+      - "AC ağrısı lokal ve hareketin son aralıklarında keskin olur."
+    cervical_radiculopathy:
+      - "Boyun hareketleri ile omuz ağrısı değişir."
+
+subjective_exam:
+  goals:
+    - "Ağrının davranışını anlamak"
+    - "İrritabiliteyi belirlemek"
+    - "Donuk omuza özgü progresyon olup olmadığını incelemek"
+  questions:
+    onset:
+      - "Ağrı ne zaman başladı? Sinsi başlangıç mı?"
+      - "Başlangıçta ağrı mı baskındı, yoksa sertlik mi?"
+    irritability:
+      - "Ağrı neyle artıyor? Ne kadar sürüyor?"
+      - "Gece uykunu etkiliyor mu?"
+    functional_limits:
+      - "Gömlek giyme / sütyen kapama / saç tarama mümkün mü?"
+      - "Kolun arkasına uzanma ne kadar kısıtlı?"
+    red_flags:
+      - "Ateş, kilo kaybı, gece terlemesi?"
+
+objective_exam:
+  inspection:
+    - "Postür: thoracic kyphosis, scapular pozisyon"
+    - "Humeral head alignment"
+  active_rom:
+    parameters:
+      - "Flexion"
+      - "Abduction"
+      - "ER at side"
+      - "ER at 90°"
+      - "IR (hand-behind-back)"
+    expected_findings:
+      - "Tüm yönlerde kısıt"
+      - "En çok ER kısıtlı"
+  passive_rom:
+    - "End-feel: sert, kapsüler"
+  strength_testing:
+    notes: "Kuvvet genelde ağrı nedeniyle azalır; gerçek güçsüzlükten çok inhibitiftir."
+  special_tests_for_differential:
+    - "Painful arc (negatif veya çok erken sınırlı)"
+    - "Jobe test (genelde mümkün değildir)"
+    - "Cross-body (differential için)"
+    - "Apprehension (negatif; instabiliteyi ekarte etmek için)"
+    - "Cervical AROM + Spurling (radikülopati ayrımı)"
+
+decision_rules:
+  frozen_probable:
+    criteria_all:
+      - "Global ve sert ROM kaybı"
+      - "Kapsüler pattern var (ER > Abd > IR)"
+      - "Sinsi başlangıç"
+      - "Travma öyküsü yok"
+      - "Gece ağrısı olabilir, özellikle ilk dönemlerde"
+    must_absent:
+      - "İzole AC ağrısı"
+      - "İnstabilite bulgusu"
+      - "Spesifik RC kasında güç kaybı"
+      - "Cervical radiculopathy pattern"
+  routing:
+    - condition: "Global ROM kaybı + kapsüler pattern"
+      action: "route_frozen_shoulder"
+    - condition: "Painful arc + güçsüzlük baskın"
+      action: "route_rc_tendinopathy"
+    - condition: "Cross-body aşırı hassasiyet"
+      action: "route_ac_joint"
+    - condition: "Boyun hareketiyle omuz ağrısı değişiyor"
+      action: "route_cervicothoracic"
+
+treatment_pillars:
+  - id: pain_modulation
+    focus:
+      - "Grade I–II mobilizasyon"
+      - "Hafif izometrikler"
+      - "Aktivite modifikasyonu"
+      - "Hafif sıcak/ısı"
+  - id: capsular_mobility
+    focus:
+      - "Posterior kapsül"
+      - "Inferior kapsül"
+      - "Anterior kapsül (geç faz)"
+  - id: thoracic_mobility
+    focus:
+      - "Üst ve orta torasik segmentlerin açılması"
+  - id: scapular_motor_control
+    focus:
+      - "Serratus anterior"
+      - "Middle/lower trapezius"
+  - id: progressive_stretching
+    focus:
+      - "Toleransa göre 20–60 sn stretch"
+  - id: functional_reeintegration
+    focus:
+      - "Günlük yaşam aktivitelerine dönüş"
+      - "İş ve spor seviyesine uygun yükleme"
+
+mobilization_plan:
+  grade_I_II_high_irritability:
+    techniques:
+      - "Distraction (low amplitude)"
+      - "Posterior glide (çok hafif)"
+      - "Inferior glide (hafif)"
+    precautions:
+      - "Ağrı 0–3/10 aralığında tutulmalı"
+
+  grade_II_III_moderate_irritability:
+    techniques:
+      - "Posterior glide mobilization (orta amplitüd)"
+      - "Inferior glide"
+      - "Anterior glide (sadece tolerans varsa)"
+
+  grade_III_IV_low_irritability:
+    techniques:
+      - "Progresif GH mobilizasyonları"
+      - "Capsular stretching ile kombine"
+
+stretching_plan:
+  high_irritability:
+    avoid:
+      - "Agresif stretching"
+    allow:
+      - "Hafif pendulum"
+      - "Gentle table slide"
+  moderate_irritability:
+    dose:
+      hold: "20–30 sn"
+      sets: 3
+      frequency: "günde 1–2"
+    examples:
+      - "ER door stretch"
+      - "Posterior capsule cross-body stretch"
+  low_irritability:
+    dose:
+      hold: "30–60 sn"
+      sets: 3–5
+      frequency: "günde 1"
+    examples:
+      - "ER at 90° stretch"
+      - "Sleeper stretch (toleransa göre)"
+      - "IR towel stretch"
+
+exercise_progression:
+  level1_high_irritability:
+    goals:
+      - "Ağrıyı azaltmak"
+      - "Kapsülü provoke etmeden hareket açıklığı sağlamak"
+    exercises:
+      - "Pendulum"
+      - "Table slide"
+      - "Gentle scapular retraction"
+      - "Isometric ER/IR (çok hafif)"
+  level2_moderate:
+    goals:
+      - "ROM kazanmak"
+      - "Kapsüler mobiliteyi artırmak"
+    exercises:
+      - "Wand flexion/ER"
+      - "Cross-body stretch"
+      - "Doorway ER/IR"
+      - "Scapular clocks"
+  level3_low_irritability:
+    goals:
+      - "Fonksiyonel ROM & motor kontrol"
+      - "Güçlendirme"
+    exercises:
+      - "Theraband ER/IR"
+      - "Scaption raise"
+      - "Closed-chain stabilization"
+      - "Wall slide + lift off"
+
+progression_rules:
+  - "Ağrı 0–3/10 ise ve ertesi gün normale dönüyorsa → ilerleme"
+  - "Ağrı 4–6/10 ise → aynı seviyede kal"
+  - "Ağrı ≥7/10 veya 24 saatten uzun süren flare-up varsa → bir seviye geriye dön"
+  - "Gece ağrısı artıyorsa stretching dozunu azalt"
+
+regression_rules:
+  - "Artan global ROM kaybı varsa → irritabilite yeniden sınıflandır"
+  - "Yeni nörolojik bulgu varsa → cervical eval"
+
+education:
+  key_messages:
+    - "Donuk omuz zamanla iyileşir ama süreç 12–24 ay sürebilir."
+    - "Aşırı germe iyileşmeyi hızlandırmaz, aksine kötüleştirebilir."
+    - "İrritabilite seviyesine uygun dozlama en kritik noktadır."
+    - "Hareket tamamen yasaklanmaz; hafif ve kontrollü yük iyileşmeyi destekler."
+    - "Sabır + düzenli ev programı başarıyı belirler."
+
+return_to_function:
+  criteria:
+    - "ER/Abd/IR ROM'un karşı tarafın %80’i"
+    - "Gece ağrısının olmaması"
+    - "Günlük iş aktivitelerinde ağrının 0–3/10 arası"
+    - "Fonksiyonel görevlerde kompansasyon olmaması"
+
+documentation:
+  initial:
+    - "Başlangıç ROM (ER/Abd/IR açık şekilde)"
+    - "İrritabilite seviyesi"
+    - "Gece ağrısı"
+    - "End-feel"
+  follow_up:
+    - "4 haftada bir ROM progresyonu"
+    - "Ağrı progresyonu"
+    - "Fonksiyonel ölçek (SPADI)"
+
+audit_quality:
+  metrics:
+    - id: doc_complete
+      target: "%90"
+      description: "Initial evaluation tüm bulguların kaydı"
+    - id: irritability_recorded
+      target: "%95"
+      description: "Her seansta irritabilite sınıfı güncellenmiş"
+    - id: rom_progression_tracked
+      target: "%80"
+      description: "En az 4 haftada bir ROM ölçümü yapılmış"
+
+router_mapping:
+  primary_route_id: "shoulder_adhesive_capsulitis_route"
+  region: "shoulder"
+  intent: "program"
+  typical_phase: "acute_or_subacute_or_chronic"
+  conflicts_with:
+    - "shoulder_impingement_rc_tendinopathy_route"
+    - "shoulder_instability_master_route"
+    - "shoulder_ac_joint_pathology_route"
+  can_be_secondary_in:
+    - "cervicothoracic_contribution_to_shoulder_pain.v1.0"
+    - "shoulder_scapular_dyskinesis.v1.0"

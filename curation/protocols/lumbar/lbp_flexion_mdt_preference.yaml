@@ -1,0 +1,178 @@
+id: lbp_flexion_mdt_preference.v1.3
+
+title: MDT – Flexion Directional Preference (Loss of Flexion + Flexion-Responsive Pain)
+
+region: lumbar
+phase: acute_or_subacute_or_chronic
+intended_user: physiotherapist
+
+metadata:
+  sources:
+    - McKenzie_May_Vol1
+    - APTA_CPG_2021
+    - Hefford_2008
+    - Long_2004
+  evidence_level: "Moderate – Flexion DP profile is consistent with disc–facet unloading + foraminal opening response"
+  notes: >
+    Bu protokol, extension ile kötüleşen veya merkezi olmayan,
+    flexion ile semptom azalımı/proksimale çekilme görülen hastalar için tasarlanmıştır.
+    Özellikle foraminal stenoz, facet irritasyonu, yürüme ile kötüleşme–oturma ile rahatlama,
+    extension-provoked pattern, posterior derangement olmayan subgrup.
+
+indications:
+  - Oturunca / öne eğilince rahatlama
+  - Extension ile periferilizasyon veya artış
+  - Yürüme–ayakta durma ile artan bacak ağrısı
+  - Flexion testinde semptom azalımı veya proksimalizasyon
+  - Foramen-opening pattern (CPG / stenotik pattern)
+  - Posterior chain gerginliğinde azalma (slump/SLR negatif veya sınırlı provoke)
+
+contraindications:
+  absolute:
+    - Progresif motor defisit
+    - Cauda equina bulguları
+    - Akut travma, tümör, enfeksiyon
+  relative:
+    - Şiddetli irritabilite (VAS 8–10)
+    - Centralization yoksa aşırı flexion yükleme
+    - Ağrı yayılımı flexion ile artıyorsa durdur
+
+decision_rules:
+  mdt_direction: flexion
+  require_centralization: false   # Flexion DP’de çoğu zaman “reduction” değil “symptom modulation”
+  proceed_if:
+    - "Flexion ile ağrı azalması veya proksimale çekilme"
+    - "Oturma ile rahatlama"
+    - "Extension ile kötüleşme"
+  regress_if:
+    - "Flexion ile distal semptom artışı"
+    - "24s rebound artışı"
+  combination:
+    - "Flexion sonrası sinir kökü irritasyonu azalınca glider eklenebilir"
+    - "Flexion toleransı oturunca artıyorsa 'seated flexion reps' kullanılabilir"
+
+session_goals:
+  - Flexion ile semptom modülasyonu (pain control)
+  - Nöral / foraminal açıklığın artırılması
+  - Extension-provoked irritabilitenin azaltılması
+  - Yürüme toleransının artırılması
+
+dose:
+  unloaded_flexion:
+    position: "Supine Hook-Lying (crook lying)"
+    reps: "10–15"
+    sets: "2–3"
+    freq_per_day: "4–6"
+    cues:
+      - "Belinizi yerden hafifçe yuvarlayarak kaburgaları pelvis'e yaklaştır"
+      - "Sadece 0–3/10 arası rahatlama penceresinde"
+      - "Distale yayılım olmayacak"
+
+  seated_flexion:
+    reps: "8–12"
+    sets: "2"
+    freq_per_day: "3–5"
+    notes: "Yüksek irritabilitede sandalyede öne eğilme ağrıyı hızlı modüle eder"
+
+  flexion_knee_to_chest:
+    single_knee:
+      reps: "10"
+      freq_per_day: "3–5"
+    double_knee:
+      reps: "8–10"
+      freq_per_day: "2–3"
+    cues:
+      - "L5–S1 foramenini açar, bacak ağrısı varsa genelde azaltır"
+      - "Ağrı distale gidiyorsa durdur"
+
+  progression:
+    criteria:
+      - "Flexion sonrası semptom kontrolü 24–72h stabil"
+      - "Walking tolerance artıyor"
+      - "Ayakta extension artık provoke etmiyor"
+
+steps:
+  - level: 1
+    name: "Supine Hook-Lying Flexion (Unloaded)"
+    items:
+      - "Dizler bükülü pozisyonda pelvisi hafif öne-yuvarlama"
+      - "10–15 tekrar"
+    progress_if:
+      - "Ağrı azalıyor"
+      - "Extension-provoked pattern hafifliyor"
+    regress_if:
+      - "Flexion ile yayılım"
+
+  - level: 2
+    name: "Seated Flexion Repetitions"
+    items:
+      - "Sandalyede öne eğilme"
+      - "8–12 tekrar × 2 set"
+    notes: "Stenotik/facet paterninde genelde hızlı rahatlatır"
+
+  - level: 3
+    name: "Knee-to-Chest Progression"
+    items:
+      - "Tek diz → çift diz"
+      - "Gün içinde 2–4 seans"
+    regress_if:
+      - "Distal semptom geri dönüyor"
+
+  - level: 4
+    name: "Loaded Flexion – Table Support"
+    items:
+      - "Masa kenarına tutunarak gövdeyi öne bırakma"
+      - "Nöral irritabilite kontrolü"
+    notes: "Flexion + glider kombine olabilir"
+
+  - level: 5
+    name: "Functional Flexion Patterning"
+    items:
+      - "Squat modification"
+      - "Hip hinge retraining"
+      - "Yürüme araları ile pacing"
+
+progression_rules:
+  - "Flexion ile rahatlama olmazsa yön testi tekrar edilir"
+  - "Extension ile provoke oluyorsa flexion öncelenir"
+  - "Distal yayılım varsa hemen geriye dön"
+  - "Sinir irritabilitesi azalınca glider eklenebilir"
+
+education:
+  key_points:
+    - "Flexion DP; kanal, foramen ve facet basıncını azaltarak rahatlama sağlar"
+    - "Amaç: semptom kontrolü + fonksiyon kazanımı"
+  self_care:
+    - "Uzun süre ayakta kalma–yürüme arasında molalar"
+    - "Oturma molaları planlama"
+    - "Ağrı 0–3/10 aralığında çalışma"
+  expectations:
+    - "Genelde 24–48h içinde rahatlama başlar"
+    - "Yürüme toleransı adım adım artar"
+
+outcomes:
+  primary:
+    - "Pain reduction"
+    - "Functional walking tolerance"
+    - "Sitting vs standing symptom change"
+  secondary:
+    - "ODI"
+    - "Centralization değil ama 'modulation' hedeflenir"
+
+safety_notes:
+  - "Motor/duyu/refleks her seansta kontrol edilmeli"
+  - "Flexion distale yayıyorsa yanlış yön"
+  - "Yeni motor kayıp → acil sevk"
+
+documentation:
+  required_fields:
+    - "Flexion test yanıtı"
+    - "Extension provokasyon durumu"
+    - "Seated vs standing symptom difference"
+    - "Günlük walking tolerance kaydı"
+
+audit_quality:
+  checkpoints:
+    - "Flexion yanıtı doğru kaydedilmiş mi?"
+    - "Extension-provoked pattern doğrulanmış mı?"
+    - "Distal semptom artışı izlenmiş mi?"

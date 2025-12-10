@@ -1,0 +1,411 @@
+id: shoulder_impingement_rc_tendinopathy.v1.0
+
+title: >
+  Subakromiyal Ağrı ve Rotator Cuff Tendinopatisi –
+  Klinik Değerlendirme, Yükleme ve Rehabilitasyon Protokolü
+
+region: shoulder
+phase: acute_or_subacute_or_chronic
+language: tr
+intended_user: physiotherapist
+
+metadata:
+  sources:
+    - APTA_CPG_2025_RotatorCuffTendinopathy
+    - CPG_2013_AdhesiveCapsulitis
+    - Kibler_2012_ScapularDyskinesis_JAAOS
+    - Cools_2013_ScapularRehab_BJSM
+    - Muth_2012_RCT_TSM_JOSPT
+    - Thoomes_2015_ThoracicManipulation_UpperQuadrant
+    - Mazzocca_2007_AC_Joint_Evaluation_Treatment
+    - MDT_Cervical_Protocols
+    - NOI_Butler_Sensitive_Nervous_System
+  evidence_level: "High – Çoklu CPG + sistematik derleme + RCT"
+  notes: >
+    Bu protokol; subakromiyal ağrı sendromu ve rotator cuff tendinopatisi
+    için irritabiliteye, scapular kontrole ve yükleme toleransına göre
+    dozlanan, kanıta dayalı bir değerlendirme ve tedavi akışı sunar.
+    Amaç, omuz ağrısını boyun/torasik/AC/instabilite/frozen shoulder
+    tablolarından ayırmak ve fonksiyonel yüklemeye güvenli bir şekilde
+    ilerlemektir.
+
+indications:
+  - "Baş üstü aktivitelerde (saç tarama, raflara uzanma) lateral omuz ağrısı"
+  - "Kolunu yana kaldırırken veya dış rotasyona getirirken ağrı"
+  - "Gece özellikle ağrılı omuzun üzerine yatınca artan lateral omuz ağrısı"
+  - "Ağrıya eşlik eden hafif–orta düzey güçsüzlük (özellikle dış rotasyon ve abdüksiyon)"
+  - "Subakromiyal sıkışma testlerinde (painful arc vb.) pozitiflik"
+  - "Travma öyküsü olmadan yavaş başlayan omuz ağrısı"
+  - "Tekrarlayan yüklenme (overhead spor, tekrarlayıcı iş) hikayesi"
+
+contraindications:
+  absolute:
+    - "Omuz çevresinde akut travma sonrası şüpheli kırık veya çıkık"
+    - "Aktif enfeksiyon, ateş, sistemik hastalık bulguları"
+    - "Yeni gelişen nörolojik defisit (omuz/el kaslarında ani güç kaybı, uyuşma)"
+    - "Kanser öyküsü + açıklanamayan kilo kaybı + gece terlemesi ile gelen omuz ağrısı"
+  relative:
+    - "İleri yaş + ciddi osteoporoz (yüksek hızda manipülasyon ve ağır yüklemelerde dikkat)"
+    - "Kontrolsüz hipertansiyon veya kardiyovasküler risk (yüksek yoğunluklu egzersiz dozlanırken)"
+    - "Çok yüksek irritabilite (VAS 8–10, 24 saatten uzun süren alevlenme) – agresif yüklemeden kaçın"
+
+red_flags_screen:
+  questions:
+    - "Göğüs ağrısı, nefes darlığı, çene/sol kola yayılan ağrı var mı?"
+    - "Gece seni uykudan uyandıran, pozisyon değiştirince geçmeyen derin ağrı var mı?"
+    - "Son aylarda kilo kaybı, gece terlemesi, açıklanamayan yorgunluk yaşadın mı?"
+    - "Geçirilmiş kanser öykün var mı?"
+  actions_if_positive:
+    - "Şüpheli kardiyak veya visseral kaynakta acil hekim değerlendirmesine yönlendir."
+    - "Onkolojik red flag’lerde görüntüleme ve hekim konsültasyonu öner."
+
+irritability_staging:
+  high:
+    description: >
+      Ağrı kolay provoka olur, zor sakinleşir. Günlük aktivitelerde bile belirgin
+      ağrı, gece uykusunu bozan semptomlar, VAS genellikle 7–10 arası.
+    criteria:
+      - "VAS ≥ 7/10"
+      - "Ağrı provokasyonu sonrası ≥ 24 saat semptom alevlenmesi"
+      - "Aktif elevasyon 90° altı ile sınırlı ve ağrılı"
+      - "İstirahatte de belirgin ağrı"
+  moderate:
+    description: >
+      Aktivitelerle ağrı artar fakat nispeten kısa sürede (4–24 saat) sakinleşir.
+      Fonksiyonel aktivitelerin çoğu yapılabilir ama performans düşüktür.
+    criteria:
+      - "VAS 4–6/10"
+      - "Provokasyon sonrası 4–24 saat içinde baseline’a dönüş"
+      - "Elevasyon 120° civarı, son aralıkta ağrı"
+  low:
+    description: >
+      Ağrı çoğunlukla yüksek yük veya uç pozisyonlarda ortaya çıkar, hızla
+      (0–4 saat) yatışır. Hasta fonksiyonel olarak aktiftir, performans artırmaya açıktır.
+    criteria:
+      - "VAS 0–3/10"
+      - "Provokasyon sonrası 0–4 saat içinde baseline’a dönüş"
+      - "Tam veya tama yakın ROM, sadece son aralıklarda hafif ağrı"
+
+subjective_exam:
+  goals:
+    - "Semptom yerleşimini ve yayılımını netleştirmek (lateral deltoid bölgesi vs AC vs boyun)"
+    - "Yükleme ilişkisini, irritabiliteyi ve gece ağrısını değerlendirmek"
+    - "Travma, instabilite, donuk omuz ve servikal/torasik kaynak olasılığını taramak"
+    - "Aktivite/iş/sportif yük profilini öğrenmek"
+  key_questions:
+    location:
+      - "Ağrıyı tek parmağınla gösterir misin? (lateral omuz, deltoid bölge, üst akromion vs)"
+    behavior:
+      - "Günün hangi zamanında ağrı en kötü?"
+      - "Gece uykudan uyandırıyor mu, hangi pozisyonda artıyor?"
+      - "Ağrı neyle artıyor? (baş üstü, yük taşıma, itme/çekme, hızlı hareketler)"
+      - "Ne ile azalıyor? (dinlenme, sıcak/soğuk, hafif hareket, omuzu vücuda yakın tutma)"
+    onset:
+      - "Ağrı ne zaman başladı? (ani travma vs sinsi başlangıç)"
+      - "Herhangi bir düşme, çarpma, ağır kaldırma? (instabilite / yırtık taraması)"
+    irritability:
+      - "Ağrı başladıktan sonra ne kadar sürede normale dönüyor?"
+      - "Gün içinde ağrı dalgalanması nasıl?"
+    past_history:
+      - "Daha önce omuzla ilgili sorun, ameliyat, kortizon enjeksiyonu oldun mu?"
+      - "Boyun veya sırt ağrısı hikayen var mı?"
+    occupation_sport:
+      - "Gün içinde en sık yaptığın omuz hareketleri neler? (bilgisayar, montaj, yük kaldırma)"
+      - "Spor yapıyor musun? (tenis, yüzme, voleybol, crossfit vb.)"
+    red_flags:
+      - "Kilo kaybı, gece terlemesi, ateş, genel halsizlik oldu mu?"
+      - "Geçirilmiş kanser tanın var mı?"
+
+objective_exam:
+  order:
+    - "Genel postür (thoracic kyphosis, scapular pozisyon, head-forward posture)"
+    - "Aktif hareket açıklığı (flex/abd/ER/IR, painful arc olup olmadığı)"
+    - "Pasif hareket (GH vs scapulothoracic katkı)"
+    - "Kuvvet testleri (özellikle ER/abd, scapular kaslar)"
+    - "Subakromiyal provokasyon testleri"
+    - "AC eklem testleri"
+    - "Instabilite testleri (gerekli ise)"
+    - "Servikal ve torasik tarama"
+  postural_observation:
+    - "Baş öne pozisyonu, torasik kifoz, scapular protraksiyon veya downward rotation var mı?"
+    - "Scapular kanatlanma, asimetri, clavikula pozisyonu"
+  active_rom:
+    parameters:
+      - "Elevasyon paterni (60–120° arası painful arc?)"
+      - "Kol yana açmada scapulohumeral ritim"
+      - "Hand-behind-back ve hand-behind-head hareketlerinde ağrı/kısıt"
+  strength_testing:
+    tests:
+      - name: "İzometrik dış rotasyon (0° abd)"
+        grading: "0–5 manuel kas testi, ağrı + güçsüzlük kaydı"
+      - name: "Jobe/empty can (supraspinatus)"
+      - name: "ER at 90° abd (infraspinatus/teres minor)"
+      - name: "Scaption with thumbs up (full can)"
+      - name: "Lower / middle trapezius ve serratus anterior dayanıklılık testleri"
+
+special_tests:
+  subacromial_pain:
+    - "Painful arc (60–120° arası ağrı?)"
+    - "Hawkins-Kennedy"
+    - "Neer"
+    - "Jobe (empty/full can)"
+  ac_joint:
+    - "Cross-body adduction"
+    - "AC palpasyon hassasiyeti"
+  instability_if_suspected:
+    - "Apprehension – Relocation – Surprise"
+  cervical_thoracic_screen:
+    - "Servikal aktif hareket + Spurling"
+    - "Orta/üst torasik PA mobilizasyonları sırasında semptom değişimi"
+  neural_tension_if_needed:
+    - "ULNT1 median nerve (omuz patolojisi ile karışan radiküler ağrı için)"
+
+differential_diagnosis:
+  primary_targets:
+    - "Subakromiyal ağrı sendromu / RC tendinopati"
+  must_exclude:
+    - adhesive_capsulitis:
+        clues:
+          - "Tüm yönlerde belirgin ve sert sonlanmalı ROM kaybı, özellikle dış rotasyonda"
+          - "Sinsi başlangıç + gece ağrısı + global sertlik"
+    - ac_joint_pain:
+        clues:
+          - "En belirgin ağrı akromion üstü/AC üzerinde tek parmakla gösterilen nokta"
+          - "Cross-body adduction testinde keskin üst omuz ağrısı"
+    - glenohumeral_instability:
+        clues:
+          - "Travmatik çıkık öyküsü, ‘omuz yerinden çıkacak gibi’ his"
+          - "Apprehension testinde belirgin huzursuzluk"
+    - cervical_radiculopathy:
+        clues:
+          - "Boyun ağrısı + kola yayılan yanıcı/elektriksel ağrı"
+          - "Servikal hareketle semptom provokasyonu"
+          - "Dermatomal uyuşma/güç kaybı"
+    - thoracic_referred_pain:
+        clues:
+          - "Oturma postürü/uzun süre öne eğilme ile artan üst sırt ağrısı"
+          - "Torasik segment mobilizasyonuyla omuz ağrısında değişim"
+    - red_flag_pathology:
+        clues:
+          - "İstirahatte geçmeyen, pozisyonla değişmeyen derin ve ilerleyici ağrı"
+          - "Sistemik semptomlar (ateş, kilo kaybı, gece terlemesi)"
+
+decision_rules:
+  diagnosis_labels:
+    - id: rc_tendinopathy_probable
+      criteria_any:
+        - "Tipik lateral omuz ağrısı + painful arc pozitif"
+        - "Dış rotasyon veya abdüksiyonda izometrik testte ağrılı güçsüzlük"
+        - "Travma öyküsü yok veya minör aşırı kullanım öyküsü var"
+      must_absent:
+        - "Global sert ROM (frozen shoulder bulguları)"
+        - "Belirgin instabilite apprehension bulgusu"
+        - "Çarpıcı AC lokalizasyonu ve cross-body adduction’da izole AC ağrısı"
+    - id: rc_tendinopathy_high_irritability
+      based_on: "rc_tendinopathy_probable"
+      and:
+        - "irritability_staging.high"
+    - id: rc_tendinopathy_low_irritability
+      based_on: "rc_tendinopathy_probable"
+      and:
+        - "irritability_staging.low"
+  routing_suggestions:
+    - condition: "red_flags_screen pozitif"
+      action: "hekim_degerlendirmesi"
+    - condition: "instability bulguları baskın"
+      action: "route_to_shoulder_instability_protocol"
+    - condition: "global ROM kısıtlılık"
+      action: "route_to_adhesive_capsulitis_protocol"
+    - condition: "AC testi baskın"
+      action: "route_to_ac_joint_protocol"
+    - condition: "servikal veya torasik provokasyon baskın"
+      action: "route_to_cervicothoracic_contribution_protocol"
+
+treatment_pillars:
+  - id: pain_modulation
+    description: "Ağrıyı tolere edilebilir seviyeye indirerek yüklemeye zemin hazırlama"
+    options:
+      - "Kısa süreli aktivitelerin modifikasyonu (özellikle baş üstü pozisyonlardan kaçınma)"
+      - "Subakromiyal boşluğu rahatlatan pozisyonlar (kolu gövdeye yakın, hafif abd/IR)"
+      - "Manuel terapi: torasik mobilizasyon, scapular mobilizasyon, hafif GH posterior/inferior glide"
+      - "Hafif izometrik RC yüklemeleri (ağrısız/tolerabl aralıkta)"
+  - id: mobility
+    description: "GH eklem ve scapulothoracic hareket açıklığını optimize etme"
+    focus:
+      - "Posterior kapsül ve pectoralis minor kısalıklarını çözme"
+      - "Torasik mobiliteyi artırma"
+  - id: motor_control
+    description: "Scapular kontrol ve rotator cuff–scapula–core senkronizasyonu"
+  - id: strength_endurance
+    description: "RC ve scapular kaslarda güç ve dayanıklılık artışı"
+  - id: functional_integration
+    description: "Günlük yaşam ve spor aktivitelerine kademeli dönüş"
+
+exercise_menu:
+  pain_modulation_level1:
+    goals:
+      - "Ağrıyı azaltmak"
+      - "RC’ye hafif mekanik yük vermek"
+    examples:
+      - name: "İzometrik dış rotasyon (yan tarafta havluyla desteklenmiş kol)"
+        dose:
+          sets: 3
+          reps: "10–15 sn tutma"
+          frequency_per_day: 2
+        irritability: "high"
+        notes: "Ağrı 0–3/10 aralığında kalmalı, gün sonuna kadar bazale dönmeli."
+      - name: "İzometrik abdüksiyon (duvara doğru hafif itme)"
+        dose:
+          sets: 3
+          reps: "10 sn"
+          frequency_per_day: 2
+  mobility_posterior_capsule:
+    examples:
+      - name: "Cross-body posterior kapsül germe (düşük irritabilitede)"
+        dose:
+          sets: 3
+          reps: "20–30 sn"
+          frequency_per_day: 1
+        avoid_if:
+          - "İrritabilite çok yüksek"
+  scapular_control_level1:
+    examples:
+      - name: "Serratus anterior aktivasyonu (supine punch / wall slide düşük yük)"
+        cues:
+          - "Kaburgadan uzaklaşan scapula hissi"
+        dose:
+          sets: 2
+          reps: 12
+          frequency_per_week: 3
+      - name: "Lower trap aktivasyonu (prone Y – küçük açı, düşük yük)"
+        dose:
+          sets: 2
+          reps: 8–10
+          frequency_per_week: 3
+  strength_progressive_loading:
+    level2:
+      description: "Orta irritabilite, yük toleransı artmış, ağrı kontrollü"
+      examples:
+        - name: "Dış rotasyon lastik bant ile (0–45° abd aralığında)"
+          dose:
+            sets: 3
+            reps: 10–12
+            frequency_per_week: 3
+        - name: "Scaption hantelle (thumbs up, 90°’ye kadar)"
+          dose:
+            sets: 3
+            reps: 8–10
+            frequency_per_week: 3
+    level3:
+      description: "Düşük irritabilite, kuvvet/performans odaklı"
+      examples:
+        - name: "Heavy-slow resistance ER (zamanla ağırlık artışı)"
+          dose:
+            sets: 3–4
+            reps: 6–8
+            frequency_per_week: 2–3
+        - name: "Overhead press varyasyonları (sporcuya özgü seçilir)"
+          notes: "Sadece ağrı <3/10 ve ertesi gün alevlenme yoksa ilerlet."
+
+progression_rules:
+  general:
+    - "Ağrı egzersiz sırasında 0–3/10 aralığında kalıyorsa ve 24 saat içinde bazale dönüyorsa yük artırılabilir."
+    - "Ağrı 4–6/10 ise aynı seviyeyi koru, tek parametreyi (set/tekrar) minimal değiştir."
+    - "Ağrı ≥7/10 veya 24 saatten uzun süren alevlenme varsa bir seviye geri dön."
+  from_high_to_moderate_irritability:
+    criteria:
+      - "VAS ortalama 7–10’dan 4–6’ya düşmüş"
+      - "Gece ağrısı azalmış, uyku bölünmesi nadir"
+      - "Aktif elevasyon 90° üzerine çıkabilmiş"
+  from_moderate_to_low_irritability:
+    criteria:
+      - "VAS çoğu gün 0–3 aralığında"
+      - "Gece ağrısı minimal"
+      - "Hastanın iş/aktivite hedefleri içinde tolerans artmış"
+
+regression_rules:
+  - "Yeni veya artan gece ağrısı → yükü %30–50 azalt, irritabiliteyi yeniden değerlendir."
+  - "Yeni instabilite hissi veya klik/saklanma → instabilite protokolüne geçişi düşün."
+  - "Servikal radiküler belirtiler ortaya çıkarsa servikal değerlendirmeyi öne al."
+
+session_templates:
+  high_irritability_session:
+    focus:
+      - "Pain modulation"
+      - "Hafif izometrik RC ve scapular aktivasyon"
+      - "Torasik ve scapular pasif mobilizasyon"
+    approximate_duration_min: 30
+  moderate_irritability_session:
+    focus:
+      - "RC ve scapula için orta düzey kuvvetlendirme"
+      - "Posterior kapsül ve pectoralis minor esnetme"
+      - "Torasik mobilite çalışmaları"
+    approximate_duration_min: 40
+  low_irritability_session:
+    focus:
+      - "Progressive loading / heavy-slow resistance"
+      - "Sport-specific / iş-spesifik entegrasyon"
+    approximate_duration_min: 45
+
+education:
+  key_points:
+    - "Tendinopati genellikle yük uyumsuzluğuna bağlı gelişir; dokunun güçlenmesi için kontrollü yükleme gereklidir."
+    - "Tam istirahat genellikle işe yaramaz; doğru dozda hareket iyileşmenin parçasıdır."
+    - "Ağrı bir miktar normal olabilir; önemli olan ağrının seviyesi ve ertesi gün ne kadar sürdüğüdür."
+    - "Duruş, scapular kontrol ve torasik hareketlilik omuz sağlığında kritiktir."
+  advice_examples:
+    - "Uzun süre baş üstünde çalışma gerekiyorsa aralarda sık mola ver."
+    - "Ağrı çok arttığında omzu gövdeye yakın ve rahat pozisyonda dinlendir; tamamen hareketsiz kalma."
+
+safety_notes:
+  - "Kortikosteroid enjeksiyon sonrası ilk 24–48 saatte yoğun yüklemeden kaçın."
+  - "Şiddetli instabilite hissi, ani güç kaybı veya düşme olursa değerlendirmeyi yeniden yap, gerekirse hekim yönlendirmesi."
+  - "Ağrı profili zamanla mekanik olmaktan çıkıp istirahat/ gece sürekli ağrıya dönerse red flag taramasını tekrarla."
+
+documentation:
+  minimal_required_fields:
+    - "Başlangıç VAS ve irritabilite seviyesi"
+    - "Aktif/pasif ROM ölçümleri"
+    - "RC ve scapular kas kuvvetleri"
+    - "Pozitif/negatif özel testler"
+    - "Uygulanan egzersizler, set/tekrar/yük"
+    - "Ev programı açıklaması"
+  follow_up:
+    - "Her 2–4 haftada bir fonksiyonel ölçek (ör: SPADI, DASH) tekrarı"
+    - "Hasta tarafından bildirilen yük toleransı (iş, spor, günlük yaşam)"
+
+audit_quality:
+  indicators:
+    - id: "rc_tendinopathy_documentation_complete"
+      description: "İlk değerlendirme notlarında ROM, güç ve özel testlerin eksiksiz kaydı"
+      target_rate: "≥ %90 dosyada tam kayıt"
+    - id: "rc_tendinopathy_progress_reviewed"
+      description: "En az 4 haftada bir fonksiyonel ölçek veya yük toleransı güncellemesi"
+      target_rate: "≥ %80 hasta"
+    - id: "rc_tendinopathy_red_flag_screen_done"
+      description: "İlk seansta red flag sorgulamasının belgelenmesi"
+      target_rate: "≥ %95 hasta"
+
+return_to_sport_criteria:
+  general:
+    - "Günlük aktivitelerde ağrı 0–2/10 aralığında ve 24 saat içinde bazale dönen hafif dalgalanmalar"
+    - "Aktif ROM sağlam taraftan en az %90"
+    - "ER/IR ve abdüksiyon kuvveti, sağlam taraftan en az %90 (manuel test veya dinamometre ile)"
+    - "Sport-specific drill’lerde (servis atma, smaç, atış vb.) ağrı 0–3/10 aralığını geçmiyor"
+    - "Hasta kendini fonksiyonel ve psikolojik olarak hazır hissediyor"
+  overhead_athlete_specific:
+    - "Kademeli atış/servis programı tamamlanmış"
+    - "Ertesi gün omuzda anlamlı alevlenme (VAS artışı ≥2) yok"
+
+router_mapping:
+  primary_route_id: "shoulder_impingement_rc_tendinopathy_route"
+  region: "shoulder"
+  intent: "program"
+  typical_phase: "acute_or_subacute_or_chronic"
+  conflicts_with:
+    - "shoulder_adhesive_capsulitis_route"
+    - "shoulder_instability_master_route"
+    - "shoulder_ac_joint_pathology_route"
+  can_be_secondary_in:
+    - "cervicothoracic_contribution_to_shoulder_pain.v1.0"
+    - "shoulder_scapular_dyskinesis.v1.0"

@@ -1,0 +1,201 @@
+id: lbp_radicular_noi_glider.v1.3
+
+title: Lumbar Radicular Pain – NOI Neural Glider Program (Moderate Irritability)
+
+region: lumbar
+phase: radicular_moderate_irritability
+intended_user: physiotherapist
+
+metadata:
+  sources:
+    - Butler_Sensitive_Nervous_System
+    - Shacklock_Clinical_Neurodynamics
+    - McKenzie_May_Vol1
+    - APTA_CPG_2021
+  evidence_level: "Moderate – Nöral mobilizasyon ile sinir irritabilitesinde azalma + fonksiyon artışı"
+  notes: >
+    Bu protokol; bacak-dominant radiküler ağrısı olan, ancak irritabilitesi yüksek fazdan
+    orta faza inmiş (VAS genelde 3–7, kısa yürüyüş tolere edilebilen, unloading ile modüle edilebilen)
+    hastalar için tasarlanmıştır.
+    Amaç siniri germek değil, NOI yaklaşımındaki gibi sinir dokusunu "kaydırmak" (slider)
+    ve mekanik + santral sensitizasyonu azaltmaktır.
+    Vurgulanan ilkeler:
+      - Slider > Tensioner
+      - 0–3/10 semptom penceresi
+      - Distal yayılım artıyorsa doz azaltma veya durdurma
+
+indications:
+  - Bacak-dominant radiküler ağrı (özellikle diz altına inen yanma/elektriklenme)
+  - VAS genelde 3–7 aralığı (yüksek irritabilite fazından çıkmış)
+  - Unloading pozisyonlarla (supine 90/90, yan yatış) semptom modülasyonu
+  - SLR / slump testlerinde pozitiflik, ancak önceki kadar düşük açıda değil
+  - Yürüme / ayakta durma ile belli bir süre sonra artan, oturunca/öne eğilince azalan ağrı
+  - LBP radicular high irritability protokolünden sonra kısmi düzelme
+
+contraindications:
+  absolute:
+    - Progresif motor defisit (foot drop – kaçan/düşen ayak, bariz güç kaybı)
+    - Cauda equina bulguları (idrar/büyük abdest tutamama, saddle anestezi)
+    - Akut ciddi travma, tümör, enfeksiyon şüphesi
+  relative:
+    - Hâlâ VAS 8–10 aralığında ise (önce high-irritability protokolü)
+    - Aşırı allodini (hafif dokunuşta bile tolere edilemeyen ağrı)
+    - Diyabetik polinöropati veya ileri sistemik nöropatilerde agresif nöral mobilizasyon
+    - Nörolojik tabloda hızlı değişim (yeni uyuşma, yürüme bozulması)
+
+decision_rules:
+  mdt_direction: unknown_or_mixed
+  require_centralization: false
+  proceed_if:
+    - "Unloading pozisyonlarda ağrı belirgin azalıyor ve VAS 3–7 aralığında"
+    - "Kısa menzilli glider denemelerinde 24 saatlik belirgin rebound artışı yok"
+    - "Hastanın yürüyüş, oturma gibi aktiviteleri en az kısa süreli tolere edilebilir durumda"
+  regress_if:
+    - "Glider sırasında veya sonrasında diz altına inen yeni/artan distal ağrı"
+    - "24 saat boyunca belirgin VAS artışı (≥2 puan)"
+    - "Yeni motor defisit veya yaygın uyuşma"
+  combination:
+    - "MDT yön protokolleriyle kombine edilebilir (extension/flexion/lateral DP) – önce yönü koru, sonra glider ekle"
+    - "High irritability geri dönerse tekrar lbp_radicular_high_irritability protokolüne dönülür"
+
+session_goals:
+  - Sinir dokusunun kayma toleransını artırmak (slider prensibi)
+  - Distal semptom yoğunluğunu ve irritabilitesini azaltmak
+  - Yürüme ve günlük fonksiyon toleransını artırmak
+  - Hastanın hareketle ağrı korkusunu (kinesiophobia) azaltmak
+  - Bir üst seviyede yüklenmeli MDT + fonksiyonel egzersizlere güvenli geçiş sağlamak
+
+dose:
+  general_principles:
+    window: "Semptom penceresi 0–3/10; kısa süreli hafif artış kabul edilebilir, kalıcı distal artış kabul edilemez"
+    tempo: "Yavaş–kontrollü; nefes tutmadan"
+    sets_reps: "Başlangıçta 5–8 tekrar × 1–2 set; iyi tolere edilirse 10–12 tekrara çıkılabilir"
+
+  slump_slider:
+    position: "Oturur pozisyon, gövde hafif öne; diz ekstansiyonu ve boyun fleksiyonu/ekstansiyonu kombinasyonu"
+    reps: "5–10"
+    sets: "1–3"
+    freq_per_day: "1–3"
+    cues:
+      - "Bir ucu esnetirken (örneğin diz uzarken) diğer ucu gevşet (örneğin boynu nötrleştir) – slider mantığı"
+      - "Belirgin sinir çekilmesi sınırında kal, patlayıcı ağrıya asla girme"
+      - "Her tekrarda hareketi küçük/orta menzilde tut; son noktaya kilitleme"
+
+  slr_slider:
+    position: "Sırtüstü, diz düzleşirken ayak bileği dorsifleksiyon/plantarfleksiyon ile kombine"
+    reps: "5–8"
+    sets: "1–2"
+    freq_per_day: "1–2"
+    cues:
+      - "Bacağı kaldırırken ayak bileğini nötr veya hafif plantar fleksiyonda tut"
+      - "Bacağı indirirken ayak bileğini dorsifleksiyona al – sinir bir uçta gerilirken diğer uçta rahatlar"
+      - "Ağrı bacakta aşağıya iniyorsa menzili azalt veya durdur"
+
+  functional_glider:
+    position: "Ayakta hafif öne eğik postür, gerektiğinde ellerle destek (masa, tezgâh)"
+    reps: "5–10"
+    sets: "1–2"
+    freq_per_day: "1–2"
+    notes: "Yürüme ve günlük hareketlere transfer için, geç fazda uygulanır"
+
+steps:
+  - level: 1
+    name: "Eğitim + Unloading Bazlı Güvenlik Aşaması"
+    items:
+      - "Radiküler ağrı ve sinir dokusunun hassasiyeti hakkında kısa eğitim (tehdit azaltma)"
+      - "Supine 90/90, yan yatış gibi rahat pozisyonların hâlâ kullanılabileceğini hatırlatma"
+      - "Glider’ın siniri germek için değil, nazikçe kaydırmak için kullanıldığını vurgulama"
+    progress_if:
+      - "Hasta glider prensibini anlıyor ve korkusu bir miktar azalıyor"
+    regress_if:
+      - "Hasta hâlâ her hareketten aşırı korkuyorsa; önce high-irritability yaklaşımı güçlendir"
+
+  - level: 2
+    name: "Slump Slider – Nazik Başlangıç"
+    items:
+      - "Oturur pozisyonda, gövde hafif öne; diz ekstansiyonu + boyun fleksiyon/ekstansiyonu kombinasyonu"
+      - "5–10 tekrar, 1–2 set; günde 1–3 kez"
+      - "Semptom penceresi 0–3/10 aralığında tutulur"
+    progress_if:
+      - "24 saatlik takipte belirgin distal artış yok"
+      - "Hasta egzersiz sonrası bacak ağrısının daha az yoğun veya daha kısa sürdüğünü bildiriyor"
+    regress_if:
+      - "Her seans sonrası diz altına inen ağrı belirgin artıyorsa"
+
+  - level: 3
+    name: "SLR Slider – Yatış Pozisyonunda Nöral Kaydırma"
+    items:
+      - "Sırtüstü, bacağı kaldırma (SLR) ile ayak bileği hareketini slider mantığıyla birleştirme"
+      - "5–8 tekrar × 1–2 set; günde 1–2 kez"
+      - "Menzil, semptomları provoke etmeyecek seviyede tutulur"
+    progress_if:
+      - "SLR açısı zamanla artarken ağrı daha geç ortaya çıkıyor"
+      - "Distal semptom şiddeti azalıyor"
+    regress_if:
+      - "SLR sonrası bacak ağrısı gün boyu belirgin artmış halde kalıyorsa"
+
+  - level: 4
+    name: "Fonksiyonel Glider ve Yürüme Entegrasyonu"
+    items:
+      - "Ayakta hafif öne eğik postürde, bacak ve sinir hattı boyunca mini kaydırma hareketleri"
+      - "Kısa yürüme aralıklarına glider araları ekleme"
+      - "Günlük aktivitelerde glider prensibini hatırlatma (aşırı gergin son pozisyonlardan kaçınma)"
+    progress_if:
+      - "Yürüme toleransı, önceki haftaya göre birkaç dakika artmış"
+      - "Semptomlar daha proksimal ve daha az yoğun"
+    regress_if:
+      - "Fonksiyonel glider sonrası gece artan ağrı veya yeni nörolojik bulgular"
+
+progression_rules:
+  - "Önce oturur pozisyonda slump slider; sonra supine SLR slider; en son ayakta fonksiyonel glider"
+  - "Her zaman slider > tensioner; siniri son noktaya kilitleyen manevralardan kaçın"
+  - "Distal semptom artıyorsa menzili azalt veya protokolü bir seviye geri al"
+  - "Aynı gün içinde birden fazla yeni glider tipi ekleme; doz artışını kademeli yap"
+  - "İrritabilite yeniden yükselirse (VAS 8–10, pozisyonla bile modüle edilemiyorsa) high-irritability protokolüne dön"
+  - "MDT yön protokolü ile kombine ediliyorsa, önce yönü doğrula; glider’ı düşük dozda ekle"
+
+education:
+  key_points:
+    - "Sinir dokusu sadece elektrik taşımaz; aynı zamanda hareket eden ve kayması gereken bir dokudur"
+    - "Glider egzersizleri siniri germek için değil, rayında daha rahat kaymasını sağlamak içindir"
+    - "Kısa süreli hafif artışlar normal olabilir; kalıcı ve diz altına inen artış uyarı işaretidir"
+  self_care:
+    - "Ağrı penceresini takip edin; 0–3/10 güvenli, 4–5 dikkatli, 6+ durdur işareti"
+    - "Gün içinde glider’ları kısa ama sık uygulamak, tek seferde yüklenmekten daha güvenlidir"
+    - "Uzun süre aynı pozisyonda kalmaktan kaçının; kısa yürüme–dinlenme aralıkları planlayın"
+  expectations:
+    - "Genellikle 1–3 hafta içinde sinir hassasiyetinde ve yürüyüş toleransında ölçülebilir değişiklik beklenebilir"
+    - "Bazı günler dalgalanma olabilir; trendin genel olarak iyileşme yönünde olması önemlidir"
+    - "Sonraki aşamada, güce ve kontrole yönelik egzersizler eklenmesi beklenir"
+
+outcomes:
+  primary:
+    - "SLR/slump açısında artış (aynı veya daha düşük ağrı seviyesinde)"
+    - "Distal ağrı şiddetinde azalma"
+    - "Yürüme toleransında artış"
+  secondary:
+    - "ODI skorunda iyileşme"
+    - "Hastanın hareket korkusunda azalma"
+    - "Gece ağrı epizotlarının sayısında azalma"
+
+safety_notes:
+  - "Yeni motor güçsüzlüğü, idrar/büyük abdest bozukluğu veya saddle anestezi gelişirse acil tıbbi değerlendirme gerekir"
+  - "Glider sonrası 24 saat süren belirgin distal artış, dozun fazla olduğuna işaret eder"
+  - "Egzersiz sırasında nefes tutmaktan ve valsalva manevrasından kaçınılmalıdır"
+  - "Şiddetli nörolojik tablo değişikliklerinde nöral mobilizasyon kesilmeli ve hekimle iletişime geçilmelidir"
+
+documentation:
+  required_fields:
+    - "Başlangıç ve takip SLR/slump açıları ve semptom seviyeleri"
+    - "Kullanılan glider tipleri (slump, SLR, fonksiyonel) ve dozları"
+    - "Glider sonrası 24 saatlik semptom yanıtı"
+    - "Yürüme toleransı ve günlük aktivite seviyesi"
+    - "Her seansta güç/duyu/refleks durumu"
+    - "MDT yön protokolleriyle kombinasyon yapıldıysa hangi yönde"
+
+audit_quality:
+  checkpoints:
+    - "Glider ilkeleri (slider > tensioner, 0–3/10 pencere) hastaya açıklanmış mı?"
+    - "SLR/slump yanıtlarının değişimi düzenli kaydedilmiş mi?"
+    - "Doz artırımı objektif kriterlere göre mi yapılmış?"
+    - "Distal semptom artışında protokol uygun şekilde geriye çekilmiş mi?"

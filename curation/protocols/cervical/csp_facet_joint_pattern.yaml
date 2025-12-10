@@ -1,0 +1,186 @@
+id: csp_facet_joint_pattern.v1.3
+
+title: Cervical – Facet Closing Pattern (Unilateral Local Neck Pain)
+
+region: cervical
+phase: acute_or_subacute_or_chronic
+intended_user: physiotherapist
+
+metadata:
+  sources:
+    - APTA_CPG_2017_NeckPain_MobilityDeficits
+    - Zygapophyseal_Joint_Pain_Studies
+    - McKenzie_May_Cervical
+    - Maitland_Manual_Therapy_Cervical
+  evidence_level: "Moderate – Klinik pattern + provokasyon testleri ile tutarlı facet kaynaklı ağrı"
+  notes: >
+    Bu protokol, lokal veya hafif refer eden unilateral boyun ağrısında
+    “closing pattern” gösteren (extension + ipsilateral rotation/lateral flexion ile artan,
+    karşı tarafa açan yönlerle azalan) klinik tabloyu hedefler.
+    Sinir kökü irritasyonu minimaldir veya yoktur; radiküler tablo ve myelopati dışlanmalıdır.
+    Tedavi; açıcı yönlerde mobilizasyon, segmental stabilizasyon ve postür eğitimine dayanır.
+
+indications:
+  - Unilateral lokal boyun ağrısı (parmakla gösterilebilir)
+  - Extension + ipsilateral rotation/lateral flexion ile ağrı artışı (closing pattern)
+  - Karşı tarafa rotation/lateral flexion veya hafif flexion ile ağrı azalması (opening)
+  - Sıklıkla “kilitlenme”, “batma”, “sıkışma” hissi tariflenir
+  - SLR/ULNT1 negatif veya sadece hafif gerginlik
+  - Radiküler bulgu (distal parestezi, motor kayıp) minimal veya yok
+
+contraindications:
+  absolute:
+    - Myelopati bulguları (denge, el becerisi, yürüme bozukluğu)
+    - Şiddetli travma öyküsü (kırık/ligamentöz instabilite şüphesi)
+    - Vertebral arter / VBI bulguları
+    - İlerleyici nörolojik defisit
+  relative:
+    - Yüksek irritabilite (VAS 8–10, gece uyandırcı ağrı)
+    - Radiküler semptomun baskın olduğu tablolar
+    - Osteoporoz (yüksek hızlı manipülasyonlardan kaçınma)
+    - Şiddetli baş ağrısı / atipik pattern (önce ek değerlendirme)
+
+decision_rules:
+  classification: cervical_facet_closing_pattern
+  require_radicular_absent_or_minimal: true
+  proceed_if:
+    - "Extension + ipsilateral rotation/lateral flexion ile lokal ağrı provokasyonu"
+    - "Opening yönleri (karşı tarafa eğilme veya hafif flexion) ile rahatlama"
+    - "Segmental palpasyonda lokal facet hassasiyeti"
+  regress_if:
+    - "Tedavi sonrası distal parestezi ortaya çıkıyor"
+    - "Ağrı daha yaygın / radiküler hâle geliyor"
+    - "Gece ağrısı veya nörolojik bulgu belirgin artıyor"
+  combination:
+    - "Cervical–thoracic junction mobilizasyonu"
+    - "Scapular stabilizasyon egzersizleri"
+    - "Postür ve ergonomi modifikasyonu"
+
+session_goals:
+  - Lokal facet eklem irritasyonunu azaltmak
+  - Closing pattern provokasyonunu azaltmak
+  - Opening yönlerinde hareket açıklığını artırmak
+  - Boyun–skapular kompleksin yük dağılımını düzeltmek
+  - Günlük fonksiyonlarda (çevreye bakma, araba kullanma, bilgisayar başı) ağrısız hareket alanı sağlamak
+
+dose:
+  opening_mobilization_active:
+    reps: "8–12"
+    sets: "2–3"
+    freq_per_day: "3–5"
+    cues:
+      - "Ağrılı tarafa zıt yöne hafif rotation/lateral flexion"
+      - "0–3/10 rahatlama penceresi"
+      - "End-range değil, kontrollü aralık"
+
+  segmental_snags_mulligan_style:
+    provider_applied: true
+    reps: "6–10"
+    sets: "1–2"
+    notes:
+      - "Ağrısız veya minimum ağrılı aralıkta"
+      - "Immediate relief hedeflenir; yoksa doz azaltılır"
+
+  cervical_retraction_extension_low_dose:
+    reps: "6–10"
+    sets: "2–3"
+    freq_per_day: "2–4"
+    notes: "Sadece periferilizasyon yoksa; daha çok lokal ağrı için"
+
+  scapular_stabilization:
+    items:
+      - "Scapular setting (hafif retraksiyon + depression)"
+      - "Wall slide"
+      - "Serratus punch"
+    reps: "10–15"
+    sets: "2–3"
+    freq_per_week: "3–5"
+
+progression:
+  criteria:
+    - "Closing hareketlerde ağrı azalması"
+    - "Opening ROM artışı"
+    - "Günlük fonksiyonlarda rahatlama (araba kullanma, bakış hareketleri)"
+    - "Gece ağrısında azalma"
+  progression_rules:
+    - "İrritabilite azaldıkça aktif opening hareketleri genişletilebilir"
+    - "Skapular yüklenme ve core entegrasyonu artırılabilir"
+    - "Periferilizasyon veya yayılma olursa bir önceki seviyeye dön"
+
+steps:
+  - level: 1
+    name: "Pain Modulation & Opening Direction Awareness"
+    items:
+      - "Ağrısız veya az ağrılı opening yönünün bulunması"
+      - "Hafif rotation/lateral flexion ile self-opening hareketleri"
+      - "Cervical nötral + retraction (düşük doz)"
+
+  - level: 2
+    name: "Segmental Mobilization & SNAGs"
+    items:
+      - "Manuel veya band destekli segmental mobilizasyon"
+      - "SNAG (sustained natural apophyseal glide) teknikleri"
+      - "Mobilizasyon sonrası active ROM tekrar testi"
+
+  - level: 3
+    name: "Scapular & Thoracic Integration"
+    items:
+      - "Thoracic extension over towel/foam roller"
+      - "Wall slides + scapular control"
+      - "Neck–thoracic–scapular koordinasyon egzersizleri"
+
+  - level: 4
+    name: "Functional Closing/Opening Control"
+    items:
+      - "Araba kullanma simülasyonu (omuz + boyun koordinasyonu)"
+      - "Ofis postürü ile baş–boyun rotasyonları"
+      - "Spor/işe özgü hareketlerde segmental kontrol"
+
+education:
+  key_points:
+    - "Facet kaynaklı ağrılar çoğu zaman lokal ve closing pattern ile ilişkilidir."
+    - "Ağrıyı açan ve kapatan yönleri anlamak, doğru egzersiz seçimi için kritiktir."
+    - "Hedef; eklemi zorlamak değil, açıcı yönlerde hareketi yeniden öğretmektir."
+    - "Skapular stabilite, boyuna binen yükü önemli ölçüde azaltır."
+  self_care:
+    - "Uzun süre aynı pozisyonda kalmaktan kaçın"
+    - "Ofis/ekran hizasını baş–boyun nötr pozisyonu koruyacak şekilde ayarla"
+    - "Gün içinde 2–3 kez hafif opening hareket bloğu uygula"
+    - "Ani, hızlı boyun hareketlerinden ilk dönemde kaçın"
+
+  expectations:
+    - "Genellikle 1–3 hafta içinde closing hareketlerde belirgin rahatlama"
+    - "4–6 hafta içinde fonksiyonel hareketlerde (bakış, araba kullanma) rahatlama"
+    - "Tekrarlayan yüklenmelerde hafif alevlenmeler olabilir fakat süre ve şiddet azalmalıdır"
+
+outcomes:
+  primary:
+    - "Closing vs opening ağrı farkı"
+    - "Unilateral lokal ağrı şiddeti (NRS)"
+    - "Neck Disability Index (NDI)"
+  secondary:
+    - "Cervical ROM (extension, rotation, lateral flexion)"
+    - "Scapular kontrol değerlendirmesi"
+    - "Günlük fonksiyonel görevler (araba, bilgisayar, uyku pozisyonu)"
+
+safety_notes:
+  - "Yeni distal parestezi veya güç kaybı → radiküler/myelopati değerlendirmesi"
+  - "SNAG/manipülasyon sonrası vertigo, dengesizlik veya görme bozukluğu olursa VBI/acil değerlendirme"
+  - "Osteoporozda yüksek hızlı thrust tekniklerinden kaçınılmalı"
+  - "Her seansta nörolojik tarama (dermatom/myotom/refleks) gözden geçirilmeli"
+
+documentation:
+  required_fields:
+    - "Pain map (lokalizasyon ve yayılım)"
+    - "Closing vs opening hareket testi sonucu"
+    - "Segmental palpasyon bulguları"
+    - "Nörolojik tarama (motor, duyu, refleks)"
+    - "Tedavi sonrası immediate response"
+    - "24 saatlik yanıt (flare-up var mı?)"
+
+audit_quality:
+  checklists:
+    - "Radiküler/myelopatik tablo yeterince dışlandı mı?"
+    - "Closing–opening pattern net olarak belgelenmiş mi?"
+    - "SNAG/mobilizasyon sonrası yeniden değerlendirme yapılmış mı?"
+    - "Postür ve scapular eğitim notları kaydedilmiş mi?"

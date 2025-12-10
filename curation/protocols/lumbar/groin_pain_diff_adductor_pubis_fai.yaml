@@ -1,0 +1,200 @@
+id: groin_pain_diff_adductor_pubis_fai.v1.3
+title: Adductor Tendinopathy vs Pubic Symphysis Pain vs Hip FAI — Groin Pain Differentiation
+region: groin_hip
+phase: assessment_and_treatment_selection
+intended_user: physiotherapist
+
+metadata:
+  sources:
+    - Doha_GroinClassification_2015
+    - Weir_AdductorGuideline
+    - Martin_HipFAI_CPG
+    - APTA_HipPain_2021
+  evidence_level: "High (Doha groin classification + FAI test evidence + adductor tendinopathy loading)"
+  notes: >
+    Kasık ağrısı 6 majör kategoriye ayrılır. Bu protokol,
+    üç ana tabloyu (adductor tendinopati, pubic symphysis pain,
+    FAI kaynaklı kasık ağrısı) yüksek doğrulukla ayırır.
+
+differentiation_logic:
+  adductor_tendinopathy:
+    signs:
+      - "Adductor longus origin (ramus inferior) üzerinde noktasal ağrı"
+      - "Dirençli addüksiyon ile ağrı artışı"
+      - "Side-lying squeeze test (+)"
+      - "Sprint, cutting, direction change ile kötüleşme"
+      - "Gece ağrısı minimal"
+  pubic_symphysis_pain:
+    signs:
+      - "Pubic symphysis üzerinde derin ağrı"
+      - "Tek bacak yüklenmede ağrı"
+      - "Hızlı yön değiştirme ve tek bacak pivot hareketlerinde artış"
+      - "Adductor + abdominal co-contraction ile provokasyon"
+      - "Uzun yürüyüş ve rotasyonel kuvvetlerle kötüleşme"
+      - "Adductor palpasyonu yaygın hassas ama daha derin hissedilir"
+  hip_fai_related_groin_pain:
+    signs:
+      - "Kasıkta pinch pain (FAI hallmark)"
+      - "FADIR (+) → kasıkta pinch pain"
+      - "Kalça fleksiyon + internal rotasyon kısıtlı"
+      - "Squat ve pivot hareketlerde kasık ağrısı"
+      - "Uzun oturmada kasık sıkışması"
+      - "Running acceleration değil, hip flexion pozisyonları ile tetiklenme"
+
+key_tests:
+  adductor_tests:
+    resisted_adduction:
+      positive: "Dirençli addüksiyonda ağrı ve/veya güçsüzlük"
+    squeeze_test_0deg:
+      positive: "0° bacak pozisyonunda kasık ağrısı"
+    squeeze_test_45deg:
+      positive: "45° abduction’da ağrı daha net (yük aktarımı artar)"
+    palpation:
+      positive: "Adductor longus origin üzerinde noktasal ağrı"
+  pubic_symphysis_tests:
+    single_leg_stance:
+      positive: "Tek bacak duruşta kasık/pubic ağrısı"
+    resisted_situp:
+      positive: "Pubik bölgede ağrı"
+    adductor_abdominal_coactivation:
+      positive: "Simfizis üzerinde derin ağrı"
+    palpation:
+      positive: "Pubic symphysis kemik hattında lokal hassasiyet"
+  hip_fai_tests:
+    FADIR:
+      positive: "Kalça fleksiyon–addüksiyon–IR’de kasıkta pinch pain"
+    FABER:
+      positive: "Anterior pinch veya lateral kalça ağrısı"
+    hip_flexion_IR_ROM:
+      limited: "<10° IR"
+    squat_test:
+      positive: "Squat sırasında kasıkta pinch pain"
+
+session_goals:
+  - "Kasık ağrısının primer kaynağını belirlemek (adductor vs pubis vs FAI)"
+  - "Squeeze vs FADIR vs symphysis palpasyon farklarını netleştirmek"
+  - "Yük aktarımı mekanizmasını analiz etmek"
+  - "Doğru müdahale yolunu seçmek (tendon / pubic / FAI)"
+
+decision_rules:
+  if_adductor_tendinopathy:
+    route:
+      description: "Adductor Loading Protocol (isometric → isotonic → Copenhagen progressions)"
+      next_protocol_ids: []
+    rationale: "Adductor tendinopatide temel tedavi kontrollü, kademeli loading’dir."
+  if_pubic_symphysis:
+    route:
+      description: "Pubic Stability + Co-contraction Protocol (adductor–abdominal synergy)"
+      next_protocol_ids: []
+    rationale: "Pubic symphysis ağrısında esas problem stabilite ve yük aktarımıdır."
+  if_hip_fai_related:
+    route:
+      description: "FAI Mobility + Load Management Protocol (hip flexion/IR management)"
+      next_protocol_ids: []
+    rationale: "FAI paterninde sıkışmayı azaltmak için mobilite + yük yönetimi gerekir."
+  if_mixed:
+    notes: >
+      Pubic symphysis + adductor tendinopati birlikteliği çok sık görülür.
+      Öneri: önce pubic stabilite ve co-contraction → ardından adductor loading.
+
+adductor_tendinopathy_intervention:
+  isometric_loading:
+    holds: "30–45 sn"
+    reps: "3–4"
+    positions:
+      - "Long lever adductor squeeze"
+      - "Side-lying adductor izometrik hold"
+  isotonic_loading:
+    exercises:
+      - "Copenhagen adduction (partial → full)"
+      - "Standing cable adduction"
+    reps: "10–12"
+    sets: "2–3"
+  mobility:
+    - "Kalça abduction gentle ROM"
+    - "Posterior chain gentle mobility"
+  avoid:
+    - "Derin adductor stretching (iritabilite yüksekken)"
+    - "Ani sprint / cutting başlangıç döneminde"
+
+pubic_symphysis_intervention:
+  co_contraction_training:
+    - "Adductor + lower abdominal bracing"
+    - "Dead bug with adductor squeeze (10–12 tekrar)"
+    - "Marching with ball squeeze (10–12 tekrar)"
+  pelvic_stability:
+    - "Side plank knee bent (10–15 sn × 3–5)"
+    - "Glute med izometrik yüklenme"
+  load_management:
+    - "Koşu volümünü geçici olarak azalt"
+    - "Cutting/pivot hareketlerini 2–3 hafta sınırlama"
+    - "Tek bacak yüksek yük aktivitelerinden kaçınma (erken fazda)"
+  mobility:
+    - "Kalça IR/ER gentle ROM"
+    - "Lumbopelvik rotasyon ağrısız aralıkta"
+  avoid:
+    - "Wide-stance squat"
+    - "Aşırı abduction pozisyonları"
+    - "Burpee / agresif pivot tarzı rotasyonel yükler"
+
+hip_fai_intervention:
+  mobility:
+    hip_flexion:
+      notes: "Pinch pain sınırında, provokatif end-range’e zorlanmaz."
+    hip_internal_rotation:
+      goal: "IR 10–15° düzeyine ulaşmayı hedefle."
+  posterior_hip_capsule_mob:
+    duration: "60–90 sn"
+  strengthening:
+    - "Glute med/min güçlendirme (yan yatış, miniband yürüyüş vb.)"
+    - "Kalça external rotator loading"
+  reps: "10–15"
+  gait_retraining:
+    cues:
+      - "Adım uzunluğunu kısalt"
+      - "Aşırı hip flexion’dan kaçın"
+      - "Anterior pelvic tilt’i azalt"
+  avoid:
+    - "Derin squat"
+    - "Hip flexion + IR end-range"
+    - "Uzun süreli oturma (pinch pain artışı varsa)"
+
+progression_rules:
+  adductor:
+    - "Dirençli addüksiyon ağrısında azalma"
+    - "Copenhagen egzersiz toleransında artış"
+  pubic:
+    - "Tek bacak stabilitesinde artış"
+    - "Squeeze test ağrısında azalma"
+  fai:
+    - "FADIR ağrısının azalması"
+    - "Hip IR ROM’unun artması"
+
+education:
+  key_points:
+    - "Kasık ağrısı tek bir problem değildir; farklı kategorilere ayrılır."
+    - "Adductor tendinopati = yükleme problemidir; tedavisi kontrollü loading’dir."
+    - "Pubic symphysis ağrısı = stabilite ve yük aktarımı problemidir."
+    - "FAI = sıkışma paternidir; mobilite + kompanzasyon yönetimi gerekir."
+
+outcomes:
+  primary:
+    - "Squeeze test ağrı skoru"
+    - "FADIR provokasyon yanıtı"
+    - "Pubic palpasyon hassasiyeti"
+  secondary:
+    - "Tek bacak stabilitesi"
+    - "Running tolerance ve yön değiştirme toleransı"
+
+safety_notes:
+  - "Kasıkta ani, keskin ağrı → adductor tear ayırıcı tanısı düşünülmeli."
+  - "Kasık + yaygın uyluk ağrısı → radiküler veya diğer kaynaklar için değerlendirme."
+  - "FAI semptomlarında şiddet artışı → ortopedik görüş gerekebilir."
+
+documentation:
+  required_fields:
+    - "Dirençli addüksiyon ağrı ve güç bulguları"
+    - "Pubic symphysis palpasyon bulguları"
+    - "FADIR/FABER sonuçları ve ROM"
+    - "Sınıflandırma: adductor / pubic / FAI / mixed"
+    - "Seçilen tedavi protokolü ve ev programı ana hatları"

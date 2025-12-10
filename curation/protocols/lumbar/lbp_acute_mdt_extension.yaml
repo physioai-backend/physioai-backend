@@ -1,0 +1,203 @@
+id: lbp_acute_mdt_extension.v1.3
+
+title: MDT – Acute Lumbar Extension Protocol (High-Irritability Derangement)
+
+region: lumbar
+phase: acute
+intended_user: physiotherapist
+
+metadata:
+  sources:
+    - McKenzie_May_Vol1
+    - APTA_CPG_2021
+    - Hefford_2008
+    - Long_2004
+  evidence_level: "High – Acute extension-based derangement with centralization has strong prognosis"
+  notes: >
+    Bu protokol, ani başlayan veya ilk 0–6 hafta içindeki akut bel +/− radiküler ağrılarda,
+    extension yönüne belirgin mekanik yanıt (centralization) veren hastalar için tasarlanmıştır.
+    Extension DP genel protokolüne göre daha düşük doz, daha sık aralık ve irritabilite odaklı
+    güvenlik sınırları içerir.
+    Amaç: derangement’i erken dönemde azaltmak, radiküler yükü düşürmek ve günlük fonksiyonu
+    (yürüme, uyku, oturma) mümkün olan en güvenli biçimde geri kazandırmaktır.
+
+indications:
+  - Ani veya subakut başlangıçlı LBP (0–6 hafta)
+  - Öne eğilme ile artan, geriye yaslanma veya REIL ile azalan ağrı
+  - Repeated extension ile centralization veya belirgin ağrı lokalizasyonu
+  - Sabah sertliği + extension ile açılma
+  - Diz üstüne kadar inen radiküler semptomlar (proximal radiculopathy)
+  - Flexion-provoked, extension-relieved mekanik patern
+
+contraindications:
+  absolute:
+    - Yeni veya progresif motor defisit (dorsifleksiyon / plantar fleksiyon / kuadriseps zayıflığı)
+    - Cauda equina bulguları (idrar/büyük abdest tutamama, saddle anestezi)
+    - Akut ciddi travma, tümör, enfeksiyon şüphesi
+  relative:
+    - Çok yüksek irritabilite (VAS 8–10) ve hiçbir pozisyonda rahatlama olmaması
+    - Extension ile diz altına inen yayılım (periferilizasyon)
+    - SLR < 30° ve şiddetli radiküler ağrı
+    - Osteoporozda agresif end-range extension
+    - Akut facet entrapment şüphesi (REIL ile “klik” + locking)
+
+decision_rules:
+  mdt_direction: extension
+  require_centralization: true
+  proceed_if:
+    - "Prone lying / prone on elbows ile ağrı azalıyor veya lokalize oluyor"
+    - "REIL sırasında distal semptomlar proksimale doğru çekiliyor"
+    - "Flexion (oturma, öne eğilme) ile ağrı belirgin artıyor"
+  regress_if:
+    - "REIL veya REIS ile 2–3 set içinde diz altına yeni yayılım"
+    - "30° üstünde yeni radiküler ağrı gelişimi"
+    - "24 saat içinde belirgin rebound kötüleşme"
+  combination:
+    - "Lateral bileşen varsa önce lateral düzeltim protokolü ile kombine edilir"
+    - "Radiküler semptom kontrollü hale geldikten sonra düşük doz sinir slider (NOI) eklenebilir"
+    - "Akut dönemde flexion aktiviteleri minimuma indirilir, toleransa göre kademeli eklenir"
+
+session_goals:
+  - Centralization veya semptom lokalizasyonu sağlamak
+  - Ağrı şiddetini tolere edilebilir pencereye çekmek (0–3/10 hedef)
+  - Mekanik yön duyarlılığını netleştirmek (extension DP doğrulama)
+  - Yürüme ve ayakta kalma toleransını artırmak
+  - Gece uykusunu ve kısa oturma dönemlerini daha tolere hale getirmek
+
+dose:
+  prone_lying_acute:
+    position: "Prone lying, gerekirse pelvis altına küçük yastık"
+    hold: "2–5 dakika"
+    freq_per_day: "4–8"
+    cues:
+      - "Önce en rahat yüzüstü pozisyonu bul"
+      - "Nefesini tutma, doğal nefes"
+      - "Ağrı 0–3/10 aralığına çekiliyorsa doğru yöndesin"
+
+  prone_on_elbows_acute:
+    hold: "15–30 saniye"
+    reps: "6–10"
+    freq_per_day: "3–5"
+    notes: "Statik, düşük doz extension adaptasyonu – irritabiliteye göre ayarlanır"
+    cues:
+      - "Dirsekler omuzların altında"
+      - "Bel bölgesinde hafif gerilme normal; bacağa ani elektriklenme olmamalı"
+
+  reil_acute:
+    reps: "8–10"
+    sets: "3–4"
+    freq_per_day: "3–5"
+    cues:
+      - "Dirseklerden başlayarak kolları yavaşça aç, gövdeyi end-range’e getir"
+      - "End-range’de 1–2 saniye bekle, sonra kontrollü geri dön"
+      - "Distal semptomlar proksimale çekiliyorsa doğru yöndesin"
+      - "Diz altına yeni yayılım başlarsa, seti durdur ve bir önceki tolere edilen seviyeye dön"
+
+  early_walking:
+    bouts: "5–10 dakika"
+    freq_per_day: "2–4"
+    notes: "Yürüme çoğu extension DP hastasında nötr ve güvenli – adım adım artırılır"
+
+progression:
+  criteria:
+    - "REIL sonrası ağrı daha proksimal ve/veya daha az şiddetli"
+    - "Sabah sertliği ve ilk adım ağrısı azalıyor"
+    - "Oturma ve kısa eğilme aktiviteleri daha tolere edilebilir"
+    - "Gece uykusu bölünmeleri azalıyor"
+
+steps:
+  - level: 1
+    name: "Comfort Prone Lying – Akut Pozisyonlama"
+    items:
+      - "Yüzüstü yatışta, bel altına gerekirse küçük yastık ile rahat pozisyon bulma"
+      - "2–5 dakika kalma, günde 4–8 kez"
+    progress_if:
+      - "Ağrı hafifçe azalıyor veya bel bölgesine doğru toplanıyor"
+    regress_if:
+      - "Bu pozisyonda bile ağrı dramatik artıyorsa"
+
+  - level: 2
+    name: "Prone on Elbows – Düşük Doz Extension"
+    items:
+      - "Dirsekler omuz altında, gövde hafifçe kalkık"
+      - "15–30 saniye, 6–10 tekrar"
+    progress_if:
+      - "Bel ağrısı azalıyor veya daha lokal hale geliyor"
+    regress_if:
+      - "Önceden olmayan bacak ağrısı ortaya çıkıyorsa"
+
+  - level: 3
+    name: "REIL – Acute Range"
+    items:
+      - "8–10 tekrar × 3–4 set"
+      - "End-range, ama tolerans sınırında (0–3/10 ağrı penceresi)"
+    progress_if:
+      - "Centralization veya ağrı lokalizasyonu"
+    regress_if:
+      - "Diz altına yayılım veya 24 saat rebound kötüleşme"
+
+  - level: 4
+    name: "Early Functional Extension & Walking"
+    items:
+      - "Kısa yürüme araları (5–10 dakika, günde 2–4 kez)"
+      - "Ayakta hafif extension (loaded REIS) sadece irritabilite azaldıktan sonra"
+    regress_if:
+      - "Loaded extension ile periferilizasyon"
+
+progression_rules:
+  - "Centralization varsa aynı gün içinde set sayısı veya end-range miktarı hafifçe artırılabilir."
+  - "Periferilizasyon varsa hemen bir önceki tolere edilen seviyeye geri dönülür."
+  - "Akut dönemde uzun süreli flexion (yer işleri, ağır öne eğilme) minimum seviyede tutulur."
+  - "İrritabilite azaldıkça extension DP genel protokolüne (lbp_extension_preference) kademeli geçiş yapılır."
+  - "Her seans sonunda ve 24 saat sonra yanıt mutlaka yeniden değerlendirilir."
+
+education:
+  key_points:
+    - "Ani başlayan bel/bacak ağrısında, bazı kişilerde omurganın belirli bir yöne 'kaçması' mekanik sıkışma yaratabilir."
+    - "Extension yönü bu sıkışmayı bazı hastalarda azaltır ve sinir kökü üzerindeki baskıyı hafifletebilir."
+    - "Centralization (bacak ağrısının bele doğru çekilmesi) genelde olumlu bir klinik işarettir."
+    - "Ağrının tamamen yok olması zaman alabilir; ilk hedef, yön duyarlılığını bulmak ve yükü doğru yöne almak."
+
+  self_care:
+    - "Uzun süre öne eğik kalmaktan kaçının (yerden bir şey alırken, lavaboda uzun eğilme vb.)."
+    - "Masabaşında otururken belinizi destekleyecek küçük bir yastık veya lumbar roll kullanın."
+    - "Gün içinde çok kısa ve sık yürüyüş araları planlayın."
+    - "0–3/10 ağrı penceresinde kalmaya çalışın; bu seviyenin üzerine çıkıyorsa egzersiz dozunu azaltın."
+
+  expectations:
+    - "Doğru yön bulunduysa ilk 24–72 saat içinde ağrı dağılımında (lokalizasyon, centralization) değişiklik beklenir."
+    - "Ağrı tamamen geçmese bile, yürüme ve oturma toleransında kademeli artış hedeflenir."
+    - "Bazı günler dalgalanma olabilir; önemli olan genel trendin yukarı yönde olmasıdır."
+
+outcomes:
+  primary:
+    - "Centralization var/yok"
+    - "Pain intensity (NRS) ve dağılımında değişim"
+    - "Yürüme ve ayakta durma toleransı"
+  secondary:
+    - "ODI değişimi"
+    - "Uyku bölünme sayısı"
+    - "Flexion provokasyonuna verilen yanıt"
+
+safety_notes:
+  - "Yeni gelişen motor kayıp, düşme, idrar/büyük abdest tutamama, saddle anestezi gibi bulgular acil sevk gerektirir."
+  - "REIL sonrasında diz altına inen yeni radiküler ağrı, yanlış yön veya fazla doz anlamına gelebilir."
+  - "Osteoporoz, ileri yaş ve eşlik eden ciddi komorbiditelerde end-range yüklemeler çok daha temkinli yapılmalıdır."
+  - "Her seansta nörolojik tarama (motor/duyu/refleks) kısaca gözden geçirilmelidir."
+
+documentation:
+  required_fields:
+    - "Ağrının başlangıç zamanı ve mekanizması"
+    - "Baseline pain map (lokalizasyon + yayılım)"
+    - "Extension vs flexion test sonuçları"
+    - "Prone lying / POE / REIL yanıtı (centralization kaydı)"
+    - "SLR ve nörolojik muayene bulguları"
+    - "24 saat sonrası yanıt ve rebound değerlendirmesi"
+
+audit_quality:
+  checkpoints:
+    - "Extension DP doğru şekilde test edilmiş mi?"
+    - "Centralization var/yok net olarak kaydedilmiş mi?"
+    - "Periferilizasyon olduğunda doz/pozisyon geriye çekilmiş mi?"
+    - "Kırmızı bayrak taraması her vizitte yapılmış mı?"
+    - "Akut dönemden extension DP genel protokolüne geçiş kriterleri belgelendirilmiş mi?"

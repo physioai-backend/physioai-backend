@@ -1,0 +1,218 @@
+id: lbp_chronic_stabilization_mdt_hybrid.v1.3
+
+title: Chronic LBP – Stabilization & MDT Hybrid (Motor Control Impairment)
+
+region: lumbar
+phase: chronic
+intended_user: physiotherapist
+
+metadata:
+  sources:
+    - APTA_CPG_2021
+    - O'Sullivan_2020_Movement_System
+    - Panjabi_Spinal_Stability_Theory
+    - McKenzie_May_Vol1
+    - Falla_2004_Deep_Core_Dysfunction
+  evidence_level: "High for chronic LBP with motor control impairment"
+  notes: >
+    Bu protokol, kronik (>12 hafta), segmental instabilite şüphesi,
+    motor kontrol bozukluğu (poor lumbopelvic control),
+    hiperlordoz/hipomobilite kompansasyonları olan hastalar içindir.
+    MDT directional preference net değildir veya yalnızca kısmi yanıt verir.
+    Ana hedef: core stabilizasyon, motor kontrol, yük dağılımı ve günlük
+    hareket stratejilerinin yeniden öğretimi.
+
+indications:
+  - 12+ haftalık kronik bel ağrısı
+  - Repeated movement testlerinde belirgin DP yok veya parsiyel yanıt
+  - Hyperlordotic pattern / anterior pelvic tilt
+  - Motor kontrol kaybı (pelvis kaçışı, lumbar hinging)
+  - Segmental instabilite belirtileri:
+      - Giving way hissi
+      - Crack-pop rahatlama alışkanlığı
+      - Uzun süre ayakta duramama
+  - Lokal paraspinal aşırı aktivite, gluteal inhibitör pattern
+
+contraindications:
+  absolute:
+    - Progresif motor kayıp
+    - Cauda equina
+    - Akut radiküler ağır tablo (önce radicular protokol)
+  relative:
+    - Yüksek irritabilite (VAS 7+)
+    - Ağrı geniş alana yayıldıysa → önce chronic graded exposure
+    - Aktif inflamatuvar spondyloartrit şüphesi
+
+decision_rules:
+  classification: chronic_stabilization_motor_control
+  require_centralization: false
+  proceed_if:
+    - "Directional preference net değil veya kısmi"
+    - "Hareket sırasında kompansasyon (excessive lordosis / pelvis kaçışı) gözleniyor"
+    - "Deep core (TA, multifidus) aktivasyonu zayıf"
+    - "Gluteus-medius inhibisyon belirtileri"
+  regress_if:
+    - "Egzersiz sonrası 24 saat rebound 4/10+"
+    - "Kompansasyonlar kontrol edilemiyorsa"
+  combination:
+    - "MDT low-dose monitoring (pain response)"
+    - "Motor kontrol + gluteal aktivasyon + TA-multifidus eğitim"
+    - "Ergonomi + yük yönetimi"
+
+session_goals:
+  - Segmental stabiliteyi artırmak
+  - Lumbopelvik motor kontrolü yeniden öğretmek
+  - Hiperlordotik / hinge paternini düzeltmek
+  - Gluteal aktivasyonu geliştirmek
+  - Paraspinal overactivity'yi azaltmak
+  - Günlük hareketlerde yük transferini optimize etmek
+
+tests:
+  motor_control_tests:
+    - "Active Straight Leg Raise (ASLR)"
+    - "Prone instability test"
+    - "Tek bacak yüklemede pelvis kaçışı"
+    - "Hip hinge sırasında lumbar hinge gözlemi"
+    - "TA activation test (hooklying drawing-in)"
+
+dose:
+  deep_core_activation:
+    items:
+      - "TA drawing in (submaximal, nefesle uyumlu)"
+      - "Multifidus isolated activation (prone/sitting)"
+    reps: "8–12"
+    sets: "2–3"
+    freq_per_week: 3–4
+    cues:
+      - "Karın içeri değil, yanlara genişlesin"
+      - "Kaburga aşağı – pelvis nötral"
+
+  gluteal_activation:
+    items:
+      - "Glute set"
+      - "Bridge progression"
+      - "Clamshell (anti-hip flexor)"
+    reps: "10–15"
+    sets: "2–3"
+    freq_per_week: 3
+    notes: "Hedef: paraspinal baskınlığı azaltıp gluteal yük transferi sağlamak"
+
+  movement_retraining:
+    items:
+      - "Hip hinge eğitimi"
+      - "Sit-to-stand kontrolü"
+      - "Step-down pelvis kontrolü"
+      - "Single-leg balance + pelvis kontrolü"
+    reps: "8–12"
+    sets: "2–3"
+
+  stabilization_progression:
+    phase_1:
+      - "Dead-bug regression"
+      - "Bridge single-leg prep"
+      - "Side plank modified"
+    phase_2:
+      - "Bird-dog"
+      - "Standing Pallof press"
+      - "Split squat control"
+    phase_3:
+      - "Farmers carry (light)"
+      - "Single-leg RDL practice"
+      - "Loaded hinge under supervision"
+
+progression:
+  criteria:
+    - "Pelvis kontrolü artıyor"
+    - "Kompansasyon azalıyor"
+    - "Glute aktivasyonu belirginleşiyor"
+    - "Oturma/ayakta durma toleransı artıyor"
+
+progression_rules:
+  - "Ağrı 0–3/10 toleranslıdır"
+  - "Form bozulursa ağırlık/tekrar azaltılır"
+  - "Excessive hinging gözlenirse bir önceki seviyeye dönülür"
+  - "Eğer DP belirginleşirse ilgili MDT protokolüne geçilir"
+
+steps:
+  - level: 1
+    name: "Deep Core + Breathing"
+    items:
+      - "TA breathing"
+      - "Multifidus activation"
+      - "Supine pelvic control"
+
+  - level: 2
+    name: "Glute Activation + Anti-Lordosis Control"
+    items:
+      - "Bridge"
+      - "Clamshell"
+      - "Hip extension without lumbar hinge"
+
+  - level: 3
+    name: "Movement Retraining"
+    items:
+      - "Hip hinge"
+      - "Sit-to-stand kontrolü"
+      - "Step-down pelvis kontrolü"
+
+  - level: 4
+    name: "Functional Stabilization"
+    items:
+      - "Dead-bug"
+      - "Side plank modified"
+      - "Bird-dog"
+
+  - level: 5
+    name: "Loaded Integration"
+    items:
+      - "Split squat"
+      - "Farmers carry"
+      - "Light kettlebell hinge"
+
+education:
+  key_points:
+    - "Ağrı her zaman instabilite demek değildir; hareket stratejisi bozukluğu da katkıda bulunur."
+    - "Aşırı lordoz ve paraspinal dominant patern ağrıyı sürdürebilir."
+    - "Amaç: güçlü değil; kontrollü hareket."
+    - "TA ve multifidus gibi küçük kaslar → büyük fark yaratır."
+
+  self_care:
+    - "Ayakta dururken pelvis nötral kontrol"
+    - "Uzun süre lordotik pozisyonda kalmaktan kaçınma"
+    - "Gün içinde kısa hareket molaları"
+    - "Hinge tekniğini günlük hayatta kullanma"
+
+  expectations:
+    - "2–3 hafta içinde motor kontrol gelişmeye başlar"
+    - "4–6 hafta içinde fonksiyonel stabilite artar"
+    - "8–12 hafta içinde belirgin dayanıklılık kazanımı"
+
+outcomes:
+  primary:
+    - "Motor kontrol kalitesi"
+    - "Pelvis stabilitesi"
+    - "Functional movement score"
+  secondary:
+    - "ODI / core endurance"
+    - "Glute activation"
+    - "ASLR / Prone Instability test gelişimi"
+
+safety_notes:
+  - "Her seans lordotik kompansasyon gözlenmeli"
+  - "Egzersiz sırasında radiküler belirti gelişirse → radicular protokole yönlendir"
+  - "Ağrı formu bozuyorsa ağırlık azaltılır"
+
+documentation:
+  required_fields:
+    - "Motor kontrol testleri"
+    - "TA/multifidus aktivasyon seviyesi"
+    - "Pelvis kontrolü"
+    - "Glute vs paraspinal dominance"
+    - "Fonksiyonel görevlerde kompansasyon analizi"
+
+audit_quality:
+  checkpoints:
+    - "DP testi düzgün yapılmış mı?"
+    - "Motor kontrol paternleri kaydedilmiş mi?"
+    - "Egzersiz ilerlemesi ölçülebilir şekilde yazılmış mı?"
+    - "Kompansasyonlar her seansta değerlendirilmiş mi?"

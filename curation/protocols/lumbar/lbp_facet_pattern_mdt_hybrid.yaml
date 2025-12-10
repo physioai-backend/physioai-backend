@@ -1,0 +1,187 @@
+id: lbp_facet_pattern_mdt_hybrid.v1.3
+
+title: MDT + Facet Pattern Hybrid (Extension-Rotation Closing Pain)
+
+region: lumbar
+phase: acute_or_subacute_or_chronic
+intended_user: physiotherapist
+
+metadata:
+  sources:
+    - McKenzie_May_Vol1
+    - APTA_CPG_2021
+    - Schwarzer_Facet_1994
+    - Laslett_2005
+  evidence_level: "Low–Moderate – Facet pain pattern + MDT directional loading kombinasyonu"
+  notes: >
+    Bu protokol, lumbar facet eklem kaynaklı olduğu düşünülen “closing pattern”
+    (extension + ipsilateral lateral flexion / rotation ile artan, açıcı yönde azalan ağrı)
+    için MDT ve segmental stabilizasyonun hibrit kullanıldığı bir çerçevedir.
+    Amaç, derangement/radiküler tablodan ayırmak, lokal facet irritasyonunu
+    kontrollü loading ve stabilizasyon ile yönetmek.
+
+indications:
+  - Unilateral lokalize bel ağrısı (çoğunlukla PSIS üstü / paraspinal)
+  - Extension + aynı tarafa lateral flexion/rotation ile artan ağrı
+  - Açıcı yönde (flexion veya karşı tarafa lateral flexion) ağrı azalması
+  - Bacağa yayılımın minimal veya yok olması (non-radicular pattern)
+  - Nöral tension testleri (SLR/Slump) çoğunlukla negatif veya sadece kas gerilmesi
+  - Palpasyonla ilgili segmentte lokal hassasiyet
+
+contraindications:
+  absolute:
+    - Progresif motor defisit
+    - Cauda equina bulguları
+    - Aktif radiküler periferilizasyon (diz altına inen sinir kökü ağrısı)
+    - Akut travma, tümör, enfeksiyon
+  relative:
+    - Yüksek irritabilite (VAS 7–10)
+    - Extension ile hemen distale yayılan ağrı
+    - Osteoporoz / spondilolistezis (end-range extension dikkatli)
+    - Son dönem inflamatuar artrit alevlenmesi
+
+decision_rules:
+  pattern: facet_closing_pattern
+  require_centralization: false
+  proceed_if:
+    - "Ağrı lokal, çoğunlukla belde ve aynı segment çevresinde"
+    - "Extension + ipsilateral lateral flexion/rotation ile artış"
+    - "Karşı tarafa veya flexion yönüne açınca azalma"
+    - "Nöral tension testleri negatif veya net radiküler değil"
+  regress_if:
+    - "Yüklemelerle bacağı geçen radiküler ağrı başlıyorsa"
+    - "Gece uykudan uyandıran, sistemik bulgular eklenirse"
+    - "Yeni motor/duyu defisiti gelişirse"
+  combination:
+    - "MDT tarzı kontrollü extension + segmental stabilizasyon"
+    - "Glute med / core stabilizasyon ile kombine edilebilir"
+    - "Ağrı modüle olunca graded functional loading"
+
+session_goals:
+  - Facet closing pain’i kontrollü hale getirmek
+  - Lokal segmental stabiliteyi artırmak
+  - Extension + rotation toleransını güvenli şekilde artırmak
+  - Günlük aktivitelerde lokal bel ağrısını azaltmak
+
+dose:
+  opening_mobilization:
+    direction: "Ağrılı segmentin karşı tarafına lateral flexion / hafif flexion"
+    reps: "10–15"
+    sets: "2–3"
+    freq_per_day: "3–4"
+    cues:
+      - "Ağrılı segmenti açan yönde hafif sallanma / hareket"
+      - "0–3/10 arası kabul edilebilir ağrı"
+      - "Distale yayılım olmamalı"
+
+  gentle_extension_controlled:
+    position: "Prone → küçük aralıklı extension"
+    reps: "8–10"
+    sets: "2–3"
+    freq_per_day: "2–3"
+    notes: >
+      MDT mantığıyla, sadece lokal hafif ağrı toleransı içinde,
+      distale yayılım olmadan extension loading uygulanır.
+
+  segmental_stabilization:
+    exercises:
+      - "Dead bug modifiye"
+      - "Side plank modifiye"
+      - "Bird-dog kısa menzil"
+    freq_per_week: "3–5"
+    notes: "Lokal kontrol + hareket segmentine aşırı yük bindirmeden stabilizasyon."
+
+progression:
+  criteria:
+    - "Opening manevraları ile lokal ağrı ve kas koruması azalıyor"
+    - "Extension + rotation toleransı seanslar arasında kademeli artıyor"
+    - "Günlük aktivitelerde (özellikle ayakta durma ve hafif extension içeren işler) ağrı şiddeti/ süresi azalıyor"
+  notes: >
+    Progression; önce açıcı yönün iyi tolere edilmesi, ardından kontrollü
+    extension ve fonksiyonel lateral yüklenmenin eklenmesi şeklinde planlanır.
+
+progression_rules:
+  - "Önce açıcı yönde (flexion / karşı tarafa lateral flexion) rahatlama sağlanmadan agresif extension verilmez."
+  - "Opening mobilization sonrası 24+saatlik alevlenme yoksa, kontrollü extension dozları artırılabilir."
+  - "0–3/10 lokal ağrı kabul edilebilir; diz altına inen yeni ağrı veya elektriklenme olursa extension dozu azaltılır veya durdurulur."
+  - "Stabilizasyon egzersizleri, lokal ağrı pencere içinde kaldığı sürece set/tekrar bazında artırılır."
+  - "Eğer pattern lokal facet ağrısından radiküler paterne kaymaya başlarsa, router derhal lumbar derangement/radicular protokollere yönlendirmelidir."
+
+steps:
+  - level: 1
+    name: "Pattern Confirmation + Opening Direction"
+    items:
+      - "Extension + same-side lateral flexion/rotation ile artış var mı?"
+      - "Karşı tarafa lateral flexion / hafif flexion ile azalma var mı?"
+      - "Nöral testler negatif mi?"
+    progress_if:
+      - "Açıcı yönde belirgin rahatlama"
+    regress_if:
+      - "Radiküler semptomlar ortaya çıkarsa"
+
+  - level: 2
+    name: "Opening Mobilization Repetitions"
+    items:
+      - "Ağrılı segmenti açan yönlerde 10–15 tekrar"
+      - "Günde 3–4 seans"
+    notes: "Amaç, facet kapsülü üzerindeki basıncı azaltmak ve hareket kabını artırmak."
+
+  - level: 3
+    name: "Controlled Extension & Functional Loading"
+    items:
+      - "Prone küçük aralıklı extension"
+      - "Standing mini-extension, ağrısız menzil"
+      - "Günlük aktivitelerde extension’a yumuşak dönüş"
+    regress_if:
+      - "Extension ile lateralized/radicular ağrı gelişirse"
+
+  - level: 4
+    name: "Segmental Stabilization & Hip Strategy"
+    items:
+      - "Hip hinge eğitimi (bel yerine kalça kullanımı)"
+      - "Glute med / core low-load stabilizasyon"
+      - "Walking & stairs toleransı"
+
+education:
+  key_points:
+    - "Facet kaynaklı ağrı genelde lokal ve closing pozisyonlarda artar."
+    - "Hedef, eklemi zorlamadan hareketi açmak ve çevre kasları güçlendirmektir."
+    - "Sinir kökü ağrısından farklı olarak, bacak boyunca elektriklenme genelde yoktur."
+  self_care:
+    - "Uzun süre aynı tarafta yük taşıyıp lateral closing yapan duruşlardan kaçınma"
+    - "Ayakta dururken ağırlığı iki bacağa eşit dağıtma"
+    - "Oturuşta hafif simetri + zaman zaman açıcı mikro hareketler"
+  expectations:
+    - "İlk 1–2 haftada lokal ağrıda dalgalanma olabilir."
+    - "2–4 hafta içinde günlük fonksiyonda artış beklenir."
+    - "Tam kronik vakalarda süreç daha uzun sürebilir."
+
+outcomes:
+  primary:
+    - "Lokal bel ağrısında azalma"
+    - "Extension + rotation toleransında artış"
+    - "Functional tasks (yürüme, merdiven, hafif lifting) sırasında rahatlama"
+  secondary:
+    - "ODI"
+    - "Tek taraflı yüklenme toleransı"
+    - "Hasta raporlu ağrı haritası değişimi"
+
+safety_notes:
+  - "Yeni radiküler ağrı veya diz altına inen elektriklenme derhal yeniden değerlendirilmelidir."
+  - "Motor kayıp, saddle anestezi, sfinkter disfonksiyonu → acil sevk."
+  - "Osteoporoz / spondilolistezis şüphesi varsa agresif extension’dan kaçınılmalıdır."
+
+documentation:
+  required_fields:
+    - "Facet closing pattern var mı? (extension + same-side lateral flexion/rotation)"
+    - "Opening direction yanıtı"
+    - "Nöral tension test sonuçları"
+    - "Palpasyonla lokal hassasiyet seviyesi"
+    - "Stabilizasyon egzersizi progresyonu"
+
+audit_quality:
+  checkpoints:
+    - "Facet vs radiküler ayrımı net yapılmış mı?"
+    - "Pattern (closing vs opening) doğru kaydedilmiş mi?"
+    - "Nöral testler ve kırmızı bayraklar dokümante edilmiş mi?"
+    - "Stabilizasyon ile sadece lokal yüke izin verilmiş mi?"

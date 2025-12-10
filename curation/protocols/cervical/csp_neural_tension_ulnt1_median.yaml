@@ -1,0 +1,198 @@
+id: csp_neural_tension_ulnt1_median.v1.0
+
+title: Cervical – Neural Tension (ULNT1 Median Bias) – NOI/MDT Hybrid
+
+region: cervical
+phase: acute_or_subacute_or_chronic
+intended_user: physiotherapist
+
+metadata:
+  sources:
+    - Shacklock_Clinical_Neurodynamics
+    - Butler_Sensitive_Nervous_System
+    - APTA_CPG_2017_NeckPain_RadiatingPain
+    - Wainner_Cervical_Radiculopathy_Cluster
+    - McKenzie_May_Cervical
+  evidence_level: "Moderate – Strong conceptual evidence for neural sliders; tensioners only low irritability"
+  notes: >
+    Bu protokol “saf neural tension” paternini hedefler:
+    ULNT1 (median nerve) pozitif, ancak radiküler bulgular minimal veya yoktur.
+    Cervical radiculopathy’den farklı olarak motor/refleks kaybı yoktur.
+    Amaç sinirin gliding kapasitesini artırmak, sensitizasyonu azaltmak ve sinirin
+    çevresel dokularla olan mekanik ilişkisini normalize etmektir.
+    Yüksek irritabilitede SLIDER, düşük irritabilitede kısa tensioner uygulanabilir.
+
+indications:
+  - ULNT1 (median nerve) testi pozitif
+  - Sinir çekilmesi tarzı ağrı: ön kol, el radial tarafı, 1–3. parmak hattı
+  - Cervical lateral flexion karşı tarafa → artış
+  - Cervical ipsilateral lateral flexion → azalma
+  - Dermatom/myotom normal (radikülopatiden farkı)
+  - Sabah sertliği veya pozisyon değiştirince azalan nöral gerginlik
+  - Bilgisayar kullanımı / uzun oturma sonrası artan kol–el parestezisi
+
+contraindications:
+  absolute:
+    - Radiküler motor kayıp
+    - Myelopati bulguları (denge, el becerisi bozuklukları)
+    - İki kollu parestezi / bilateral bulgu
+    - Ciddi nörolojik red flag (VBI, CA, enfeksiyon)
+  relative:
+    - Çok yüksek irritabilite (VAS 8–10)
+    - Akut inflamasyon
+    - Şiddetli nociplastik komponent
+    - Distale yayılan keskin elektriklenme (tensioner kontrendike)
+
+decision_rules:
+  classification: cervical_neural_tension_ulnt1
+  require_ulnt1_positive: true
+  proceed_if:
+    - "ULNT1 pozitif ama motor/refleks kaybı yok"
+    - "Cervical lateral flexion karşı tarafa provokatif"
+    - "Sinir kaydırma manevraları ile rahatlama oluyor"
+  regress_if:
+    - "Slider sonrası 24 saat artış"
+    - "Distal elektriklenme artıyor"
+    - "Yeni uyuşma veya güçsüzlük oluşuyor"
+  combination:
+    - "Cervical retraction + thoracic extension ile sinir kökü baskısı azaltılır"
+    - "Skapular stabilizasyon ile yük toleransı artırılır"
+    - "Postür düzeltme ile periferik sensitizasyon azaltılır"
+
+session_goals:
+  - Sinir mobilitesini güvenli aralıkta artırmak
+  - Sensitizasyonu azaltmak (hiperaljezi kontrolü)
+  - Lokal kas koruma yanıtını (guarding) azaltmak
+  - Proksimal segmentlerde (cervical–thoracic) yükü yeniden dağıtmak
+  - Günlük ağrı/parestezi süresini azaltmak
+
+dose:
+  neural_slider_ulnt1:
+    reps: "5–15"
+    sets: "1–3"
+    freq_per_day: "1–3"
+    cues:
+      - "Siniri germek değil, hareket ettirmek"
+      - "Gerginlik %20–30 penceresinde"
+      - "Ağrı yerine hafif çekilme hissi hedef"
+
+  tensioner_low_dose:
+    allowed_if: "İrritabilite düşükse (VAS 0–4)"
+    reps: "3–5"
+    sets: "1"
+    freq_per_day: "0–1"
+    notes:
+      - "Sadece kısa aralıklı"
+      - "Belirti 24 saat stabil kalıyorsa artırılabilir"
+
+  cervical_retraction:
+    reps: 10
+    sets: "3–5"
+    freq_per_day: "3–6"
+    notes: "Sinir kökü üzerindeki basıyı azaltmaya yardımcı"
+
+  thoracic_mobility:
+    reps: "8–12"
+    sets: "2–3"
+    notes: "Upper thoracic extension / rotation cervical yükü azaltır"
+
+  scapular_activation:
+    items:
+      - "Serratus punch"
+      - "Lower trapezius set"
+      - "Wall slide"
+    reps: "10–15"
+    sets: "2–3"
+    notes: "Sinir gerilimini azaltan postural destek"
+
+progression:
+  criteria:
+    - "Slider sonrası rahatlama"
+    - "Parestezi süresinde azalma"
+    - "Cervical lateral flexion toleransı artıyor"
+    - "Gece ağrısı azalıyor"
+  progression_rules:
+    - "Slider → daha geniş hareket aralığı"
+    - "Düşük irritabilitede kısa tensioner"
+    - "Postür düzeltimi stabilize oldukça yük artırılabilir"
+    - "Semptom artışı varsa geri adım"
+
+steps:
+  - level: 1
+    name: "Pain Modulation & Unloading"
+    items:
+      - "Cervical nötral pozisyon"
+      - "Yastık desteği"
+      - "Cervical retraction (low-load)"
+      - "Short-range thoracic extension"
+
+  - level: 2
+    name: "Neural Slider – Median Bias"
+    items:
+      - "Scapula elevasyon + dirsek fleksiyon başlangıç pozisyonu"
+      - "Dirsek açılırken scapula nötral; el bileğinde hafif gerilme"
+      - "Tüm hareket boyunca ağrı değil ‘mobilite hissi’ hedef"
+
+  - level: 3
+    name: "Postural Reset + Thoracic Mobility"
+    items:
+      - "Thoracic extension over towel"
+      - "Open book"
+      - "Scapular upward rotation pattern"
+
+  - level: 4
+    name: "Functional Neural Mobility"
+    items:
+      - "Typing / mouse kullanım molaları"
+      - "Yüksek pozisyon farkındalığı (neck-neutral)"
+
+education:
+  key_points:
+    - "Sinir ağrısı = sinirin gerildiği değil, sürtündüğü ve hassaslaştığı durumdur."
+    - "Slider = siniri nazikçe kaydırmak, tensioner = siniri germek."
+    - "Yüksek irritabilitede slider dışında hiçbir teknik uygulanmaz."
+    - "Cervical retraction + thoracic mobilite sinir kökü baskısını azaltır."
+    - "Amaç ağrıyı provoke etmek değil, dolaşımı artırmaktır."
+
+  self_care:
+    - "Bilgisayar molaları: her 20–30 dk mini reset"
+    - "Telefonu göz hizasında tut"
+    - "Siniri yoklayan pozisyonlarda kalma süresini azalt"
+    - "Evde düşük doz slider uygulaması"
+
+  expectations:
+    - "1–2 hafta içinde nöral gerginlikte azalma"
+    - "Parmak uçlarındaki parestezi zamanla azalır"
+    - "Tam iyileşme 4–12 hafta sürebilir"
+    - "Stabilizasyon ve postür kontrolü uzun dönemli koruyucu etki sağlar"
+
+outcomes:
+  primary:
+    - "ULNT1 range (karşılaştırmalı)"
+    - "Parestezi süresi ve yoğunluğu"
+    - "NDI iyileşmesi"
+  secondary:
+    - "Cervical ROM (lateral flexion + retraction)"
+    - "Thoracic mobility"
+    - "Günlük ofis toleransı"
+
+safety_notes:
+  - "Yeni motor kayıp → acil sevk"
+  - "ULNT1 sonrası 24 saat süren dramatik alevlenme → tensioner bırakılır"
+  - "Tensioner yalnızca çok düşük irritabilitede uygulanır"
+  - "Baş dönmesi / görme bozukuğu → VBI değerlendirilir"
+
+documentation:
+  required_fields:
+    - "ULNT1 semptom başlangıç açısı"
+    - "Cervical lateral flexion yanıtı"
+    - "Slider/tensioner doz ve provokasyon"
+    - "24 saatlik yanıt"
+    - "Postür analizi"
+
+audit_quality:
+  checkpoints:
+    - "Gerçek neural tension vs radiküler tablo ayrıldı mı?"
+    - "Motor/refleks bulguları belgelenmiş mi?"
+    - "Slider → tensioner geçiş kriterleri kayıtlı mı?"
+    - "Workstation/postür eğitim notları yazılmış mı?"

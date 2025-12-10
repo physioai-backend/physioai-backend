@@ -1,0 +1,50 @@
+def retrieve_evidence(query: str, top_k: int = 4) -> List[Dict[str, Any]]:
+    try:
+        model = get_embedding_model()
+        client = get_qdrant_client()
+    except Exception as e:
+        print("Embedding/Qdrant init error:", e)
+        return []
+
+    try:
+        emb = model.encode(query).tolist()
+        res = client.search(
+            collection_name=COLLECTION_NAME,
+            query_vector=emb,
+            limit=top_k,
+            with_payload=True
+        )
+    except Exception as e:
+        print("Qdrant search error:", e)
+        return []
+
+    hits = []
+    for p in res:
+        hits.append({
+            "score": p.score,
+            "text": p.payload.get("text", ""),
+            "source_id": p.payload.get("kaynak_id"),
+            "body_region": p.payload.get("vucut_bolgesi"),
+            "year": p.payload.get("yayin_yili"),
+            "evidence_level": p.payload.get("kanit_duzeyi")
+        })
+    return hits
+
+
+
+
+
+
+
+
+QDRAN OLMADIĞI MOCK
+
+
+def retrieve_evidence(query: str, top_k: int = 4) -> List[Dict[str, Any]]:
+    """
+    GEÇİCİ MOD:
+    Qdrant kapalıyken router + mock sistemini test edebilmek için
+    hiçbir şey aramadan boş liste döndürüyoruz.
+    """
+    return []
+

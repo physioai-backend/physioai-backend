@@ -1,0 +1,187 @@
+id: lbp_neural_tension_femoral.v1.3
+
+title: Neural Tension – Femoral Nerve Bias (Prone Knee Bend / PKB)
+
+region: lumbar
+phase: acute_or_subacute_or_chronic
+intended_user: physiotherapist
+
+metadata:
+  sources:
+    - Shacklock_Clinical_Neurodynamics
+    - Butler_Sensitive_Nervous_System
+    - APTA_CPG_2021
+    - McKenzie_May_Vol1
+  evidence_level: "Moderate – Femoral nerve mobility improves L2–L4 radicular and anterior thigh pain"
+  notes: >
+    Femoral sinir bias, anterior uyluk – diz önü – kasığa yayılan sinir tipi ağrılarda
+    kullanılan özel bir nörodinamik yaklaşımdır.
+    Prone knee bend (PKB) testi ile belirgin provokasyon görülür.
+    Sliders ilk basamaktır; irritabilite düşükse mini tensioners eklenebilir.
+    L2–L4 köklerine binen yük femoral sinir mobilizasyonu ile azaltılabilir.
+
+indications:
+  - PKB (prone knee bend) sırasında anterior thigh / diz önünde sinir tipi gerilme
+  - L2–L4 radiküler bulgular (ön uyluk dominant ağrı)
+  - Yürürken veya ayakta durmada artan ön uyluk gerilmesi
+  - Extension ile provoke olan anterior thigh tension
+  - Slump / SLR negatif → PKB pozitif olan tablolar (femoral bias pattern)
+  - Anterior thigh pain without distal tibial radiation
+
+contraindications:
+  absolute:
+    - Yeni motor kayıp (quadriceps zayıflığı, patellar refleks kaybı)
+    - Cauda equina bulguları
+    - Akut travma, tümör veya enfeksiyon şüphesi
+  relative:
+    - VAS 8–10 irritabilite (önce unloading/settling)
+    - PKB ile hızlı elektriklenme
+    - Psoas veya rectus femoris tendinopathy (differential dikkat)
+    - Aşırı end-range extension intoleransı
+
+decision_rules:
+  neural_category: femoral_bias
+  proceed_if:
+    - "Basic sliders ile anterior gerilme azalıyor"
+    - "PKB toleransı 5–15° artıyor"
+    - "Extension-provoked anterior thigh tension modüle oluyor"
+  regress_if:
+    - "PKB sırasında yeni distal yanma/elektriklenme"
+    - "Mini tensioner sonrası 24 saat rebound"
+    - "Lumbar extension ile keskin anterior thigh pain"
+  combination:
+    - "MDT flexion DP varsa önce flexion ile rahatlat → sonra glider"
+    - "Hip-flexor dominance varsa core–hip dissociation eğitimi ile kombine edilebilir"
+
+session_goals:
+  - Femoral sinir irritabilitesini azaltmak
+  - Neural gliding + interface mobilitesi artırmak
+  - PKB provokasyonunu azaltmak (L2–L4 kökleri)
+  - Lumbar extension toleransının artması
+  - Anterior thigh pain’in modüle edilmesi
+
+dose:
+  pkb_basic_slider:
+    reps: "10–15"
+    sets: "2–3"
+    freq_per_day: "2–4"
+    cues:
+      - "Yüzüstü → topuğu kalçaya doğru yavaşça yaklaştır"
+      - "End-range’e gitme, rahatlama penceresinde kal"
+      - "0–3/10 semptom penceresi"
+      - "‘Gerilme’ normaldir; yanma/elektriklenme normal değildir"
+
+  side_lying_femoral_slider:
+    reps: "10–12"
+    sets: "1–2"
+    freq_per_day: "1–2"
+    notes: >
+      Yüzüstü pozisyon intoleransı olan hastalar için daha güvenli varyanttır.
+      Lumbar extension yükü daha düşüktür.
+
+  pkb_mini_tensioner:
+    stage: "Low irritability (VAS 0–4)"
+    reps: "6–10"
+    sets: "1"
+    freq_per_day: "1"
+    cues:
+      - "End-range’e yakın 1 saniyelik kısa duraklama"
+      - "Anterior shin/diz önünde elektriklenme yoksa ilerletilir"
+      - "Distal belirti olursa hemen kes"
+
+  prone_extension_breaks:
+    freq_per_hour: "1–2"
+    notes: "Psoas + femoral sinir yükünü azaltmak için kısa rahatlama araları"
+
+progression:
+  criteria:
+    - "PKB toleransı 10–20° artıyor"
+    - "Anterior thigh tension daha yüzeysel hale geliyor"
+    - "Lumbar extension provokasyonu azalıyor"
+  tensioner_progression:
+    - "Sliders iyi tolere edildi"
+    - "Anterior shin burning yok"
+    - "24 saat rebound minimal"
+
+steps:
+  - level: 1
+    name: "Basic PKB Slider"
+    items:
+      - "Yüzüstü → diz bük → topuğu kalçaya yaklaştır (küçük menzil)"
+      - "Dönüşü kontrollü yap"
+    progress_if:
+      - "Anterior gerilme azalıyor"
+    regress_if:
+      - "Distal yanma/elektriklenme"
+
+  - level: 2
+    name: "Side-Lying Femoral Slider"
+    items:
+      - "Yan yatış pozisyonunda diz fleksiyonu ile slider"
+    notes: "Çok irritabl hastalarda başlangıç varyantı"
+
+  - level: 3
+    name: "PKB Mini Tensioners"
+    items:
+      - "End-range’e yakın 1 saniyelik durak"
+    regress_if:
+      - "Anterior tibial yayılım"
+      - "24 saatlik ağrı artışı"
+
+  - level: 4
+    name: "Functional Anterior Chain Load Control"
+    items:
+      - "Step-up / step-down kontrollü"
+      - "Split-stance hip hinge"
+      - "Core–hip dissociation eğitimi"
+    notes: >
+      Amaç: anterior chain yükünü kontrollü artırmak ve femoral sinir + psoas koordinasyonunu geliştirmek.
+
+progression_rules:
+  - "Sliders tolere edilmeden tensioners eklenmez"
+  - "Anterior tibia’ya yayılan yanma → hemen regresyon"
+  - "Extension toleransı femoral sinir yüklemesi için ana göstergedir"
+  - "Aynı gün içinde hem yeni slider hem yeni tensioner ekleme"
+
+education:
+  key_points:
+    - "Femoral sinir mobilizasyonu, anterior thigh dominant radicular ağrıda etkilidir."
+    - "PKB testi sinir yükünü artırır; slider ile bu yük kontrollü azalabilir."
+    - "Flexion birçok hastada anında rahatlama sağlayabilir."
+  self_care:
+    - "Uzun ayakta durma/yürüme sonrası kısa slider setleri"
+    - "Oturmada core-nötr pozisyon"
+    - "Aşırı extension pozisyonlarından kaçınma"
+  expectations:
+    - "48–96 saat içinde semptom modülasyonu"
+    - "PKB toleransı kademeli olarak artar"
+    - "Anterior thigh pain daha yüzeysel ve daha az yoğun hale gelir"
+
+outcomes:
+  primary:
+    - "PKB provokasyonunda azalma"
+    - "Anterior thigh pain reduction"
+    - "Lumbar extension toleransı artışı"
+  secondary:
+    - "Walking tolerance artışı"
+    - "Quadriceps strength symmetry"
+
+safety_notes:
+  - "Quadriceps güç kaybı → acil değerlendirme"
+  - "Yeni anterior tibial yayılan yanma → yanlış yük"
+  - "Tensioner yüksek irritabilitede kullanılmaz"
+
+documentation:
+  required_fields:
+    - "PKB başlangıç açısı ve provokasyon düzeyi"
+    - "Anterior thigh symptom map"
+    - "Slider ve tensioner toleransı"
+    - "24 saatlik yanıt profili"
+    - "Lumbar extension provokasyonuna verilen yanıt"
+
+audit_quality:
+  checkpoints:
+    - "Femoral vs psoas ayrımı doğru yapıldı mı?"
+    - "PKB toleransı ölçüldü mü?"
+    - "Periferilizasyon kaydı tutuldu mu?"
+    - "Slider → tensioner sıralaması doğru izlendi mi?"

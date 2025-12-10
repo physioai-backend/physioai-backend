@@ -1,0 +1,166 @@
+id: lbp_mdt_postural_syndrome.v1.3
+
+title: MDT – Postural Syndrome (Sustained Loading Pain Without Movement Loss)
+
+region: lumbar
+phase: chronic_or_subacute
+intended_user: physiotherapist
+
+metadata:
+  sources:
+    - McKenzie_May_Vol1
+    - APTA_CPG_2021
+    - Hefford_2008
+  evidence_level: "Moderate – Clear MDT classification; responds strongly to posture modification"
+  notes: >
+    MDT Postural Syndrome, mekanik doku deformasyonu (prolonged loading) ile oluşan,
+    hareketle değişmeyen, yalnızca “süreye bağlı” ortaya çıkan ağrı tipidir.
+    Hareket kaybı, yön tercihi, radiküler bulgu veya sinir gerilimi yoktur.
+    Tedavisi: postür eğitimi, yük modifikasyonu, duruş düzeltimi, kısa extension işlemleri.
+
+indications:
+  - Uzun süre oturunca/ayakta durunca ortaya çıkan bel ağrısı
+  - Hareketle değil süreyle ilişkili ağrı
+  - ROM tam ve ağrısız
+  - Repeated movements provokatif değil (no derangement)
+  - Sabah sertliği minimal
+  - Genellikle genç/orta yaş profesyonellerde görülür
+
+contraindications:
+  absolute:
+    - Motor kayıp
+    - Radiküler aktif semptom
+    - Cauda equina
+    - Akut travma
+  relative:
+    - Şiddetli irritabilite (VAS 7+)
+    - Flexion-provoked pattern varsa önce DP test edilmeli
+    - Uzun süreli desk-job + derangement şüphesi varsa derangement dışlanmalı
+
+decision_rules:
+  mdt_classification: postural_syndrome
+  require_centralization: false
+  proceed_if:
+    - "Ağrı sadece prolonged loading ile geliyor"
+    - "ROM tamamen normal"
+    - "Repeated movements ağrıyı değiştirmiyor"
+  regress_if:
+    - "Ağrı artık harekete bağlı gelmeye başladıysa → dysfunction/derangement yönüne yeniden sınıflandır"
+    - "Oturma sonrası yayılım veya nöral belirti oluşursa"
+  combination:
+    - "Gün içi mini-extension + postür eğitimi"
+    - "Desk setup modifikasyonu"
+    - "Abdominal bracing low-dose"
+
+session_goals:
+  - Postür kaynaklı doku stresini azaltmak
+  - Yük dağılımını düzeltmek
+  - Gün içi postür kontrolünü öğretmek
+  - Lumbopelvik farkındalık kazandırmak
+  - Kısa extension unload manevralarını öğretmek
+
+dose:
+  posture_correction:
+    items:
+      - "Lumbar roll / kürek kemikleri geride uzun oturuş"
+      - "Her 20–30 dakikada duruş değiştir"
+    freq_per_day: "Sürekli farkındalık + 8–10 mini düzeltme"
+    cues:
+      - "Nötral pelvis"
+      - "Diyafram nefesi"
+      - "Göğüs kafesi üstten değil alttan genişlesin"
+
+  mini_extension_breaks:
+    reps: "10"
+    sets: "Her 30–45 dakikada 1 set"
+    technique:
+      - "Ayakta hafif extension"
+      - "End-range değil, rahatlatıcı doz"
+
+  thoracic_opening:
+    reps: "8–12"
+    sets: "2–3"
+    notes: "Göğüs kifozu yüksekse lumbar yük azalması sağlar"
+
+progression:
+  criteria:
+    - "Gün içi ağrı süresi azalıyor"
+    - "Daha uzun oturabiliyor"
+    - "Mini-extension sonrası rahatlama artıyor"
+
+progression_rules:
+  - "Egzersiz ve postür düzeltmeleri 0–3/10 ağrı penceresinde tutulur; üzerinde ise doz veya süre azaltılır."
+  - "Eğer ağrı artık harekete bağlı provokatif hâle gelirse, dysfunction veya derangement için yeniden MDT sınıflaması yapılır."
+  - "Uzun süreli oturma toleransı arttıkça, mini-extension ve yürüme araları arasındaki süre kademeli uzatılabilir."
+  - "Yeni yayılım, uyuşma veya nöral bulgu gelişirse radiküler/derangement protokollerine yönlenmek için router yeniden çalıştırılır."
+
+steps:
+  - level: 1
+    name: "Posture Awareness + Lumbar Roll"
+    items:
+      - "Oturma yüksekliği, ekran hizası"
+      - "Nötral pelvis – bel boşluğu koruma"
+
+  - level: 2
+    name: "Mini-Extension Breaks"
+    items:
+      - "Ayakta arkaya hafif eğilme"
+      - "10 tekrar × her 30–40 dakika"
+
+  - level: 3
+    name: "Thoracic Mobility + Hip Hinge Basics"
+    items:
+      - "Cat–camel (mobilizasyon)"
+      - "Hip hinge eğitim"
+      - "Oturup kalkmada lumbopelvik ritim"
+
+  - level: 4
+    name: "Functional Posture Integration"
+    items:
+      - "Desk ergonomisi"
+      - "Long sitting vs stance cycles"
+      - "Walking intervals"
+
+education:
+  key_points:
+    - "Bu ağrı hareketle değil süreyle ilişkili"
+    - "Doku deformasyonu 15–30 dakika içinde başlar"
+    - "Sık postür değişimi en güçlü tedavidir"
+    - "Zayıflık değil; yük yönetimi problemidir"
+
+  self_care:
+    - "Bilgisayar başında lumbar roll"
+    - "Her 20–30 dakikada pozisyon değiştir"
+    - "Ayakta mini-extension tekrarı"
+    - "Aşırı yumuşak koltuklardan kaçın"
+
+  expectations:
+    - "5–7 gün içinde günlük ağrı süresinde belirgin azalma"
+    - "4–6 hafta içinde tam kontrol"
+
+outcomes:
+  primary:
+    - "Gün içi ağrı süresi"
+    - "Postural tolerance"
+  secondary:
+    - "ODI düşüşü"
+    - "Workstation ergonomisi iyileşmesi"
+
+safety_notes:
+  - "Yeni yayılım veya uyuşma → derangement/radicular yeniden değerlendirme"
+  - "Mini-extension periferilize ederse yön testi yapılmalı"
+
+documentation:
+  required_fields:
+    - "Baseline postural tolerance"
+    - "Süre provokasyonu (kaç dakika?)"
+    - "Repeated movement test sonucu"
+    - "Postür düzeltme yanıtı"
+    - "Gün içi mini-extension yanıtı"
+
+audit_quality:
+  checkpoints:
+    - "Derangement dışlandı mı?"
+    - "ROM tam mı?"
+    - "Posture testleri yapılmış mı?"
+    - "Workstation önerileri kaydedilmiş mi?"

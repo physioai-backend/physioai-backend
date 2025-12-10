@@ -1,0 +1,431 @@
+id: shoulder_instability_master.v1.0
+
+title: >
+  Shoulder Instability – Traumatic Anterior, Atraumatic Multidirectional
+  and Overhead Athlete Microinstability – Comprehensive Rehabilitation Protocol (Master Version)
+
+region: shoulder
+phase: acute_or_subacute_or_chronic
+language: tr
+intended_user: physiotherapist
+
+metadata:
+  sources:
+    - APTA_Shoulder_Stability_and_Movement_Coordination_CPG_2013
+    - Jobe_Throwing_Shoulder_Instability
+    - Wilk_2015_Shoulder_Rehab_Overhead_Athlete
+    - Burkhart_Labral_Tear_and_Instability
+    - Kibler_2012_ScapularDyskinesis_JAAOS
+    - Cools_2013_ScapularRehab_BJSM
+    - APTA_CPG_2025_RotatorCuffTendinopathy
+  evidence_level: "Moderate–High – CPG + klinik seri + sporcu literatürü entegrasyonu"
+  notes: >
+    Bu protokol, omuz instabilitesinin üç ana klinik alt tipini kapsar:
+    (1) Travmatik anterior instabilite (TUBS tipi),
+    (2) Atravmatik multidireksiyonel instabilite (AMBRI),
+    (3) Overhead sporcuda mikroinstabilite / internal impingement.
+    Amaç; cerrahi gerektiren ağır instabiliteyi tespit edip yönlendirmek,
+    konservatif fizyoterapi ile yönetilebilecek tablolar için fazlı, yükleme ve
+    motor kontrol odaklı bir program oluşturmaktır.
+
+instability_classification:
+  traumatic_anterior:
+    acronym: "TUBS – Traumatic, Unidirectional, Bankart, Surgery"
+    typical_profile:
+      - "Genç erkek sporcu (özellikle temas sporları)"
+      - "Kol abdüksiyon + dış rotasyon pozisyonunda travma"
+      - "Çıkık hikayesi, acilde redüksiyon"
+    clinical_implications:
+      - "İlk fazda doku korunumu ve kapsül iyileşmesi ön plandadır."
+      - "Aşırı dış rotasyon ve abdüksiyondan erken dönemde kaçınılır."
+  atraumatic_multidirectional:
+    acronym: "AMBRI – Atraumatic, Multidirectional, Bilateral, Rehab, Inferior capsular shift (cerrahi seçeneği)"
+    typical_profile:
+      - "Genç kadın veya hipermobil birey"
+      - "Net travma yok, tekrarlayan subluksasyon hissi"
+      - "Beighton skoru yüksek olabilir"
+    clinical_implications:
+      - "Kapsül sıkıştırma değil, kas–kontrol stabilitesi ana hedeftir."
+      - "Scapular ve RC dayanıklılığı kritik önemdedir."
+  overhead_microinstability:
+    description: >
+      Overhead sporcuda tekrarlayan yüksek hızda dış rotasyon ve abdüksiyon
+      sonucu gelişen mikroinstabilite / internal impingement paterni.
+    typical_profile:
+      - "Tenisçi, voleybolcu, hentbolcu, yüzücü"
+      - "Atışın geç fazında posterior omuz ağrısı"
+      - "Gevşeklik hissi, performans düşüklüğü"
+    clinical_implications:
+      - "Posterior kapsül sıkılığı + anterior kapsül laxity kombinasyonu olabilir."
+      - "Kinetik zincir, core ve scapular kontrol kritik."
+
+indications:
+  - "Kol üstte, yana açılmış ve dış rotasyondayken omuzda kaçma / kayma hissi"
+  - "Atış, servis veya geriye doğru hamlelerde subluksasyon hissi"
+  - "Şiddetli travma sonrası çıkık öyküsü"
+  - "Genel eklem gevşekliği ile birlikte omuzda güvensizlik hissi"
+
+contraindications:
+  absolute:
+    - "Akut çıkık sonrası redüksiyon yapılmamış omuz"
+    - "Şüpheli fraktür"
+    - "Yeni cerrahi sonrası cerrah protokolüne aykırı yükleme"
+  relative:
+    - "Çok tekrarlayan çıkık, cerrahi endikasyon düşünülmüş vakalar"
+    - "Ağrı 7/10 üzeri ve her harekette belirgin instabilite"
+    - "Nörolojik defisit (aksiller sinir hasarı şüphesi)"
+
+red_flags:
+  - "Travma sonrası belirgin deformite ve hareket kaybı"
+  - "Çıkık sonrası aksiller sinir belirtileri (deltoid duyu–kuvvet kaybı)"
+  - "Gece istirahat ağrısı + sistemik semptomlar"
+  - "Kontrolsüz nörolojik bulgular"
+
+differential_diagnosis:
+  primary_instability:
+    clues:
+      - "Spesifik pozisyonlarda (abd + ER) kaçma hissi"
+      - "Apprehension test pozitif, relocation ile rahatlama"
+      - "Spor sırasında tekrarlayan subluksasyon/click hissi"
+  rotator_cuff_tear:
+    clues:
+      - "Aktif elevasyon güçsüzlüğü"
+      - "Yaş > 40 ve travma sonrası ani güç kaybı"
+      - "Gece ağrısı ve kas testlerinde ciddi kuvvet kaybı"
+  labral_pathology_without_instability:
+    clues:
+      - "Derin klik/atak hissi"
+      - "Belirli hareketlerde kilitlenme hissi"
+      - "O’Brien / crank test pozitif, instabilite testleri negatif/şüpheli"
+  frozen_shoulder:
+    clues:
+      - "Aktif + pasif ROM ciddi kısıtlı"
+      - "Hareket kısıtlılığı multipl düzlemde"
+      - "Çıkma/kaçma değil, kilitlenme–sertlik hissi baskın"
+
+assessment:
+  subjective_history:
+    key_points:
+      - "İlk semptom ne zaman başladı? Travma var mı?"
+      - "Çıkık veya subluksasyon hikayesi – kaç kez, nasıl oldu?"
+      - "Hangi hareket/pozisyon instabilite hissini tetikliyor?"
+      - "Gece ağrısı var mı, pozisyonla ilişkili mi?"
+      - "Spor türü: overhead, temas sporu, fitness vb."
+      - "Genel eklem gevşekliği öyküsü (diğer eklemlerde gevşeklik?)"
+  instability_sensations:
+    descriptors:
+      - "Omuzum yerinden çıkacak gibi oluyor."
+      - "Sanki boşluk var, tam oturmuyor."
+      - "Bazı hareketlerde kolum kaçıyor / kilitleniyor."
+  observation:
+    posture:
+      - "Scapular pozisyon (protraksiyon, depresyon, kanatlanma)"
+      - "Asimetri – dominant tarafta kas bulk farkı"
+    dynamic:
+      - "Kol elevasyonu sırasında scapular kontrol"
+      - "Overhead ve abd + ER sırasında kompansasyonlar"
+
+  palpation:
+    key_areas:
+      - "Anterior humeral baş bölgesi"
+      - "Posterior kapsül"
+      - "Long head biceps groove"
+      - "Supraspinatus tendon hattı"
+
+special_tests:
+  apprehension_test:
+    position: "Supine, 90° abdüksiyon + dış rotasyon"
+    positive_sign: "Kaçma korkusu, instabilite hissi, ağrı"
+  relocation_test:
+    position: "Aynı pozisyon, posterior yönlü kuvvet uygulama"
+    positive_sign: "Semptomlarda belirgin azalma"
+  surprise_test:
+    position: "Relocation uygulanırken posterior kuvvetin ani bırakılması"
+    positive_sign: "Semptomların geri dönmesi"
+  load_and_shift:
+    purpose: "Anterior–posterior çevirme ile humeral başın glenoid içindeki stabilitesini değerlendirme"
+  sulcus_sign:
+    purpose: "İnferior laxity değerlendirmesi (multidireksiyonel instabilite lehine)"
+  jerk_test:
+    purpose: "Posterior instabilite / posterior labral lezyon"
+  kim_test:
+    purpose: "Posterior-inferior labral patoloji"
+
+hypermobility_screen:
+  beighton_score:
+    description: "Genel eklem gevşekliği değerlendirmesi"
+    threshold: "≥ 4/9 → hipermobilite şüphesi"
+
+range_of_motion:
+  focus:
+    - "Aktif ve pasif abdüksiyon, dış rotasyon, iç rotasyon"
+    - "ER/IR asimetrisi (özellikle overhead sporcu)"
+    - "Posterior kapsül sıkılığı (horizontal adduction, IR in side-lying)"
+
+strength_testing:
+  muscles:
+    - "Rotator cuff (özellikle ER gücü – infraspinatus/teres minor)"
+    - "Serratus anterior"
+    - "Lower trapezius"
+    - "Middle trapezius"
+    - "Biceps ve deltoid"
+
+scapular_control:
+  key_points:
+    - "Kibler tipi (I–III) var mı?"
+    - "Scapular kanatlanma, timing bozukluğu"
+    - "Overhead pozisyonda scapular posterior tilt ve upward rotation yeterli mi?"
+
+irritability_staging:
+  high:
+    description: >
+      Akut travmatik instabilite veya sık tekrarlayan subluksasyon sonrası dönem.
+      Ağrı 6–10/10, korku ve kaçma hissi belirgin, hareketler ciddi kısıtlı.
+    clinical_signs:
+      - "Apprehension test çok erken pozisyonda pozitif"
+      - "Aktif hareketten kaçınma"
+      - "Gece ağrısı ve kas spazmı"
+    rehab_focus:
+      - "Ağrı kontrolü ve dokuların korunması"
+      - "Koruyucu pozisyonlar ve brace/askı kullanımı (endikasyon varsa)"
+      - "İzometrik RC, scapular set ve nöromusküler kontrol"
+  moderate:
+    description: >
+      Ağrı 3–6/10, instabilite hissi var ama kontrol edilebilir.
+      Hareket açıklığı artmış, fonksiyonel hareketler yapılabiliyor.
+    clinical_signs:
+      - "Apprehension testi geç aralıkta pozitif"
+      - "Kontrollü adım adım yüklenme tolere edilebiliyor"
+    rehab_focus:
+      - "RC ve scapular kaslarda dayanıklılık ve güç"
+      - "Proprioseptif drills ve kapalı kinetik zincir stabilizasyon"
+  low:
+    description: >
+      Ağrı 0–3/10, güvensizlik hissi minimal, fonksiyonel hareketler
+      büyük ölçüde tolere edilebiliyor. Spor dönüşü hedeflenir.
+    clinical_signs:
+      - "Apprehension minimal veya negatif"
+      - "Üst düzey kuvvet ve plyometrik yüklemeler tolere ediliyor"
+    rehab_focus:
+      - "Yüksek hızda kontrol, plyometrik stabilite"
+      - "Sport-specific atış/servis mekaniği düzeltme"
+
+treatment_pillars:
+  pain_and_protection:
+    strategies:
+      - "Akut dönemde askı (cerrah önerisi doğrultusunda)"
+      - "Ağrı provokasyonundan kaçınarak aktif-assist ROM"
+      - "Submaximal izometrik RC kontraksiyonları"
+      - "Scapular setting ve hafif kapalı zincir destek"
+  mobility:
+    focus:
+      - "Kapsül ve kapsül dışı yapılar için güvenli aralık ROM"
+      - "Posterior kapsül sıkılığı var ise kontrollü germe"
+      - "Thoracic mobilite (özellikle overhead sporcu)"
+  motor_control_and_stability:
+    focus:
+      - "Rotator cuff – özellikle dış rotasyon dayanıklılığı"
+      - "Scapular upward rotation ve posterior tilt"
+      - "Kapalı zincir stabilizasyon (plank varyasyonları, weight-bearing drills)"
+      - "Perturbasyon ve propriosepsiyon"
+  strength_and_power:
+    progression:
+      - "ER/IR güçlendirme (izometrik → konsantrik/eksantrik → dayanıklılık)"
+      - "Çok düzlemli kapalı zincir yüklenme"
+      - "Kettlebell/halter ile kontrollü taşıma egzersizleri"
+  kinetic_chain:
+    items:
+      - "Core stabilitesi"
+      - "Kalça ve gövde rotasyon kontrolü"
+      - "Alt ekstremite ile entegrasyon (lunge + throw, step + press vb.)"
+
+exercise_progression:
+
+  phase_1_protection_and_neuromodulation:
+    goals:
+      - "Ağrıyı azaltmak ve instabilite korkusunu yönetmek"
+      - "Temel RC ve scapular aktivasyon"
+      - "Koruyucu ROM içinde mobiliteyi korumak"
+    examples:
+      - "Pendulum (ağrı toleransına göre)"
+      - "Isometric ER/IR 5×10–15sn"
+      - "Scapular setting (retraction + depression) 3×10"
+      - "Table slide / cane-assisted flexion kısa aralık"
+      - "Thoracic extension drill 2×45sn"
+
+  phase_2_endurance_and_motor_control:
+    goals:
+      - "RC dayanıklılığını artırmak"
+      - "Scapular kontrolü dinamik hareketlere entegre etmek"
+      - "Kapalı zincir stabilizasyon başlatmak"
+    examples:
+      - "Sidelying ER 3×12–15"
+      - "Row + ER combo 3×12"
+      - "Serratus wall slide 3×10"
+      - "Quadruped weight shift drills 3×30sn"
+      - "Plank on table/wall 3×20–30sn"
+
+  phase_3_strength_and_dynamic_control:
+    goals:
+      - "Çok düzlemli stabilite"
+      - "Yüksek fonksiyonel yükleri tolere etmek"
+    examples:
+      - "Standing ER/IR band 3×15 (orta–yüksek direnç)"
+      - "Push-up plus (knee → full) 3×10–12"
+      - "Dynamic stabilization with perturbation (ball on wall, rhythmic stabilizations)"
+      - "Farmer carry / suitcase carry 3×20–30m"
+      - "Lunge + overhead press (hafif–orta yük)"
+
+  phase_4_return_to_sport_and_high_speed_control:
+    goals:
+      - "Yüksek hız ve yüksek kuvvette stabil omuz"
+      - "Sport-specific hareketlerde güven"
+    examples:
+      - "Plyometric band ER/IR 3×15"
+      - "Medicine ball chest pass / overhead throw 3×10–12"
+      - "Shadow throwing / serving 3×10"
+      - "Step + throw / hop + throw entegrasyonu"
+      - "Reactive perturbation drills (partner taps, ball catch–release)"
+
+session_templates:
+
+  session_template_acute_traumatic:
+    description: "Akut travmatik instabilite sonrası koruyucu ve ağrı modülasyonuna odaklı seans"
+    components:
+      - "Education: korunması gereken pozisyonlar (abd + max ER’den kaçınma)"
+      - "Isometric ER/IR 5×10sn"
+      - "Scapular setting 3×10"
+      - "Table slide / limited flexion 3×8"
+      - "Thoracic mobilite hafif 2×30–45sn"
+      - "Nefes ve gevşeme egzersizleri"
+
+  session_template_multidirectional:
+    description: "Atravmatik multidireksiyonel instabilite odaklı kas kontrol ve dayanıklılık seansı"
+    components:
+      - "Row + ER combo 3×12–15"
+      - "Serratus wall slide + lift-off 3×10"
+      - "Quadruped weight shifts 3×30sn"
+      - "Plank varyasyonları 3×20–30sn"
+      - "Farmer carry hafif–orta yük 3×20m"
+
+  session_template_overhead_athlete:
+    description: "Overhead sporcuda mikroinstabilite / internal impingement için fonksiyonel seans"
+    components:
+      - "Posterior kapsül mobility 3×30sn"
+      - "ER endurance 3×15"
+      - "Dynamic stabilization ball-on-wall 3×30sn"
+      - "Shadow throwing/serving 3×8–10"
+      - "Core–hip–scapula entegre drill (lunge + rotational press) 3×10"
+
+return_to_sport_criteria:
+  general:
+    - "Apprehension test negatif veya çok hafif, hastanın güveni yüksek"
+    - "ER/IR kuvveti karşı taraftan en az %90 seviyesinde"
+    - "Kapalı zincir stabilizasyon (plank, push-up plus) kompansasyonsuz"
+    - "Sport-specific hareketlerde (servis, atış, spike) ertesi gün flare-up yok"
+  overhead_athlete:
+    - "Throwing programı aşamalı tamamlanmış"
+    - "Tek taraflı yorgunluk/asimetri minimal"
+    - "Full training session sonra ağrı ≤ 2–3/10 ve kısa sürede kayboluyor"
+
+return_to_function:
+  daily:
+    - "Giyinme, saç tarama, baş üstü erişim sorunsuz"
+    - "Günlük yüklenmelerde kaçma/boşluk hissi yok"
+    - "Kaldırma–taşıma aktiviteleri ağrı ve instabilite hissi olmadan yapılabiliyor"
+
+surgery_referral_criteria:
+  description: >
+    Aşağıdaki durumlar cerrahi değerlendirme ihtimalini artırır; hasta
+    ortopedi/omuz cerrahisine yönlendirilmelidir.
+  criteria:
+    traumatic_anterior:
+      - "Genç sporcuda ilk travmatik çıkık sonrası tekrarlayan çıkık/subluksasyon"
+      - "Apprehension çok erken aralıkta pozitif ve rehabilitasyona rağmen düzelmiyor"
+      - "MR/BT’da belirgin Bankart / kemik kaybı bulguları"
+    multidirectional:
+      - "Yoğun, uzun süreli rehabilitasyona rağmen instabilite hissi devam ediyor"
+      - "Günlük aktivitelerde bile tekrarlayan kaçma/boşluk hissi"
+      - "Genel hipermobilite + fonksiyonel instabilite kombinasyonu"
+    overhead_microinstability:
+      - "Üst düzey sporcuda uzun süreli performans kaybı ve stabilite eksikliği"
+      - "Görüntülemede anlamlı labral/kapsüler patoloji bulguları"
+      - "Yüksek seviye spora dönüş hedefi ve konservatif rehabilitasyonla yetersiz stabilite"
+
+decision_rules:
+  subtype_decision_logic:
+    traumatic_anterior_suspected:
+      criteria_any:
+        - "Net travma öyküsü + çıkık hikayesi"
+        - "Apprehension/relocation klasik pozitif"
+        - "Abd + ER pozisyonunda belirgin kaçma korkusu"
+      label: "TUBS tip travmatik anterior instabilite baskın"
+    atraumatic_multidirectional_suspected:
+      criteria_any:
+        - "Belirgin travma olmadan tekrarlayan kaçma hissi"
+        - "Sulcus sign pozitif ve/veya load-and-shift çok gevşek"
+        - "Beighton skoru yüksek (≥ 4/9)"
+      label: "AMBRI tip atraumatik multidireksiyonel instabilite baskın"
+    overhead_microinstability_suspected:
+      criteria_any:
+        - "Overhead sporcu, atışın geç fazında posterior omuz ağrısı"
+        - "ER ROM artmış, IR ROM kısıtlı (GIRD paterni)"
+        - "Internal impingement hissi, performans düşüklüğü"
+      label: "Overhead atlet mikroinstabilitesi / internal impingement paterni"
+
+  primary_use:
+    description: "İnstabilite hissi ve pozisyonel kaçma hissi baskın olduğunda ana protokoldür."
+    criteria:
+      - "Apprehension/relocation testlerinden en az biri pozitif"
+      - "Tekrarlayan subluksasyon/çıkık veya belirgin kaçma hissi öyküsü"
+      - "Pozisyonel güvensizlik baskın (özellikle abd + ER)"
+    action: "shoulder_instability_master protokolü ana program olarak kullanılır."
+
+  secondary_use:
+    description: "RC veya scapular patern baskın olsa da instabilite komponenti eşlik ettiğinde alt-modül olarak kullanılır."
+    scenarios:
+      - "RC tendinopatisi + mikroinstabilite bulguları"
+      - "Scapular dyskinesis + multidireksiyonel gevşeklik"
+      - "Cervicothoracic problemler çözülmesine rağmen devam eden kaçma hissi"
+
+router_mapping:
+  primary_route_id: "shoulder_instability_route"
+  region: "shoulder"
+  intent: "program"
+  typical_phase: "acute_or_subacute_or_chronic"
+  conflicts_with:
+    - "shoulder_adhesive_capsulitis_route"
+    - "shoulder_ac_joint_pathology_route"
+  can_be_secondary_in:
+    - "shoulder_impingement_rc_tendinopathy.v1.0"
+    - "shoulder_scapular_dyskinesis.v1.0"
+    - "overhead_athlete_shoulder_program"
+
+audit_quality:
+  metrics:
+    - id: instability_type_documented
+      description: "TUBS / AMBRI / mikroinstabilite alt tipinin dosyada belirtilme oranı"
+      target: "≥ %90"
+    - id: apprehension_relocation_recorded
+      description: "Apprehension–relocation testinin yapılıp kaydedildiği vaka oranı"
+      target: "≥ %85"
+    - id: irritability_phase_tracked
+      description: "High/moderate/low irritability fazının notlara işlenme oranı"
+      target: "≥ %80"
+    - id: return_to_sport_criteria_used
+      description: "Spor dönüşünde objektif kriterlerin kullanıldığı vaka oranı"
+      target: "≥ %70"
+
+expanded_audit:
+  metrics:
+    stability:
+      - "Apprehension test derecesi (0–10)"
+      - "Subjektif güven skoru (0–10)"
+      - "Subluksasyon/çıkık tekrar sıklığı"
+    performance:
+      - "ER/IR kuvvet oranı"
+      - "Yorgunluk başlangıç zamanı"
+      - "Sport-specific performans seviyesi (subjektif/objektif)"
+    documentation:
+      - "İnstabilite tipi, testler, fazlar ve RTS kararının kaydı"
+      - "Ev programı uyumu"

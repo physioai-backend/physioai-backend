@@ -1,0 +1,172 @@
+id: info_shoulder_pain_general.v1.0
+
+title: >
+  Omuz Ağrısı – Genel Bilgilendirme, Sık Nedenler,
+  Kırmızı Bayraklar ve Fizyoterapi Yaklaşımı (Bilgi Modu)
+
+region: shoulder
+phase: any
+language: tr
+intended_user: public
+mode: info_only
+
+metadata:
+  sources:
+    - APTA_CPG_2025_RotatorCuffTendinopathy
+    - APTA_CPG_AdhesiveCapsulitis_2013
+    - APTA_CPG_NeckPain_2017
+    - JOSPT_Shoulder_Pain_Reviews
+  evidence_level: "High – CPG ve sistematik derleme düzeyinde genel omuz ağrısı verileri"
+  notes: >
+    Bu protokol, omuz ağrısı yaşayan ancak ayrıntılı tanı/rehabilitasyon programı
+    istemeyip "önce genel bilgi almak" isteyen kullanıcılar içindir.
+    Amaç; omuz ağrısının sık nedenlerini, kendi kendine yönetim stratejilerini
+    ve ne zaman mutlaka doktora/fizyoterapiste başvurulması gerektiğini
+    basit ve anlaşılır bir dille özetlemektir.
+    Bu protokol program oluşturmaz, sadece eğitim/bilgi sunar.
+
+education_scope:
+  goals:
+    - "Omuz ağrısının her zaman ciddi bir hasar anlamına gelmediğini açıklamak"
+    - "Hangi durumlarda ev egzersizi ve yük yönetimi ile düzelebileceğini anlatmak"
+    - "Hangi bulguların acil/öncelikli değerlendirme gerektirdiğini netleştirmek"
+    - "Fizyoterapi sürecinin omuz ağrısında nasıl işlediğini özetlemek"
+
+common_causes:
+  mechanical:
+    - id: rotator_cuff_related_shoulder_pain
+      label: "Rotator cuff tendinopatisi / subakromiyal ağrı"
+      description: >
+        Özellikle kolu yana ve yukarı kaldırırken omuzun yan tarafında hissedilen,
+        hareketle artıp dinlenince azalan, çoğu zaman gece üstüne yatınca artan ağrı.
+        Tekrarlı kullanım, uzun süreli masa başı, ani yüklenme ve yaşla birlikte
+        tendon dayanıklılığının azalması rol oynar.
+    - id: adhesive_capsulitis
+      label: "Donuk omuz (Adhesive Capsulitis)"
+      description: >
+        Hem aktif hem pasif hareketin kısıtlandığı, özellikle dış rotasyon ve
+        yana açmanın zorlaştığı, gece ağrısının belirgin olduğu tablo.
+        Genellikle yavaş başlar ve aylar içinde ilerler.
+    - id: ac_joint_pain
+      label: "AC eklem kaynaklı ağrı"
+      description: >
+        Omuzun tam üst noktasında, eklem üzerinde lokal ve parmakla gösterilebilen ağrı.
+        Cross-body hareketler (kolu göğüse doğru çekme), bench press, push-up gibi
+        hareketlerle artar, yan yatınca da hassas olabilir.
+    - id: scapular_dyskinesis
+      label: "Scapular (kürek kemiği) kontrol bozukluğu"
+      description: >
+        Omuz hareketi sırasında kürek kemiğinin bir tarafa doğru fırlaması, kanat gibi
+        görünmesi veya sırtın bir tarafında yorgunluk/yanma hissi ile giden durum.
+        Uzun süreli oturma, postür bozukluğu ve kas dengesizlikleri rol oynar.
+
+  referred:
+    - id: cervicothoracic_referred_pain
+      label: "Boyun ve üst sırt kaynaklı yansıyan omuz ağrısı"
+      description: >
+        Boyun hareketleri ile omuz ağrısının değiştiği, bazen kola kadar yayılan,
+        uyuşma/karıncalanma ile birlikte olabilen ağrı. Omuzdaki yapı sağlam olsa bile
+        sinir kökü veya faset eklem kaynaklı yansıma olabilir.
+
+  others:
+    - id: degenerative_osteoarthritis
+      label: "Dejeneratif eklem problemleri"
+      description: >
+        Özellikle ileri yaşta, sabah tutukluğu ve hareketle açılma hissi,
+        yüklenince artan, dinlenince azalan ağrı şeklinde görülebilir.
+    - id: other_serious_pathology_rare
+      label: "Nadir ama ciddi nedenler"
+      description: >
+        Omuz çevresinde enfeksiyon, kırık, tümör gibi ciddi tablolar nadirdir;
+        ancak şiddetli gece ağrısı, açıklanamayan kilo kaybı, travma sonrası
+        deformite gibi bulgular varsa mutlaka tıbbi değerlendirme gerektirir.
+
+red_flags:
+  description: >
+    Aşağıdaki durumlardan biri varsa, sadece egzersiz veya evde bakım yeterli
+    olmayabilir. En kısa sürede doktor/fizyoterapist değerlendirmesi önerilir.
+  items:
+    - "Omuz bölgesine ciddi darbe, düşme veya trafik kazası sonrası şekil bozukluğu"
+    - "Kolu neredeyse hiç kaldıramama + ani başlayan şiddetli ağrı"
+    - "Gece uykudan uyandıran, pozisyon değiştirmeye rağmen azalmayan ağrı"
+    - "Omuzla birlikte ateş, titreme, genel halsizlik"
+    - "Son aylarda belirgin kilo kaybı + dinlenmekle geçmeyen omuz-sırt ağrısı"
+    - "Kola doğru yayılan, uyuşma/karıncalanma ve güçsüzlükle birlikte omuz ağrısı"
+    - "Her küçük hareketle bile 8–10/10 şiddetinde ani bıçak saplanır tarzda ağrı"
+
+self_management_principles:
+  load_management:
+    - "Ağrıyı 0–10 skalasında 0–3 aralığında tutacak şekilde yüklenmek çoğu zaman güvenlidir."
+    - "Ani ve ağır yüklenmeler (yüksek ağırlık, yoğun temizlik, ağır taşıma) geçici olarak azaltılabilir."
+    - "Gece ağrısı varsa ağrıyan tarafın üzerine yatmaktan kaçınmak, kolun altına küçük yastık koymak faydalı olabilir."
+  movement_principles:
+    - "Omuzu tamamen hareketsiz tutmak, çoğu durumda iyileşmeyi yavaşlatır; hafif kontrollü hareket genelde yararlıdır."
+    - "Ağrı eşiğini biraz hissederek ama dayanılmayacak seviyeye getirmeden hareket etmek, dokuların kanlanmasına yardımcı olur."
+    - "Uzun süreli masa başı çalışanlarda her 30–45 dakikada bir kısa omuz–kürek kemiği mobilizasyonu iyi gelir."
+  simple_exercise_ideas:
+    - "Omuzları hafifçe geriye–aşağıya çekme (postür düzeltme) egzersizi"
+    - "Ağrısız aralıkta öne–yana sallama hareketleri"
+    - "Kürek kemiklerini arkada birleştirmeye çalışır gibi sıkıp bırakma (3×10)"
+    - "Göğüs ön kaslarını hafif germeler (kapı eşiğinde, kontrollü)"
+
+physiotherapy_role:
+  what_physio_does:
+    - "Ağrının omuzdan mı, boyundan mı, yoksa her ikisinden mi kaynaklandığını ayrıntılı değerlendirme"
+    - "Kas kuvveti, hareket açıklığı, scapula kontrolü ve postür analizini birlikte ele alma"
+    - "Gerektiğinde manuel terapi, eklem mobilizasyonu, yumuşak doku teknikleri ile ağrıyı düzenleme"
+    - "Kişiye özel egzersiz programı (günlük yaşam, spor, iş yüküne göre)"
+    - "Yük planlaması (ne zaman, ne kadar, nasıl zorlanılacağı) konusunda rehberlik"
+  what_to_expect_from_rehab:
+    - "İlk haftalarda çoğunlukla ağrı kontrolü + hareket kazanımı hedeflenir."
+    - "Sonraki dönemde kas dayanıklılığı ve kontrolü artar, günlük işlerde rahatlama olur."
+    - "İleri aşamada spor veya daha ağır aktiviteler için fonksiyonel egzersizler eklenir."
+    - "İyileşme süresi; problem türüne, süresine ve eşlik eden faktörlere göre haftalar–aylar arasında değişebilir."
+
+faq:
+  - question: "Omuz ağrısı hep ciddi bir hasar olduğu anlamına mı gelir?"
+    answer: >
+      Hayır. Omuz ağrılarının önemli bir kısmı kas-tendon yüklenmesi, postür ve
+      hareketsizlikle ilişkilidir ve uygun egzersiz–yük yönetimi ile düzelebilir.
+      Ancak kırmızı bayrak bulguları varsa tıbbi değerlendirme gerekir.
+  - question: "Ağrı varken egzersiz yapmak zararlı mı?"
+    answer: >
+      Doğru dozda ve doğru yönde yapıldığında, hafif–orta düzey ağrı ile yapılan
+      egzersizler genellikle dokuların iyileşmesini destekler.
+      Önemli olan, ağrı düzeyini kontrol altında tutmak ve sonrasında şiddetli
+      alevlenme oluşturmamaktır.
+  - question: "Ne kadar süre bekleyip profesyonel yardım almalıyım?"
+    answer: >
+      Eğer birkaç hafta içinde hafif egzersiz ve yük yönetimiyle belirgin bir
+      iyileşme görmüyorsanız veya ağrı giderek artıyorsa, bir fizyoterapist
+      veya doktora başvurmak uygundur.
+      Travma, şiddetli gece ağrısı, kuvvet kaybı gibi bulgular varsa daha erken
+      başvurmak gerekir.
+  - question: "Görüntüleme (MR, röntgen) her omuz ağrısında şart mı?"
+    answer: >
+      Hayır. Çoğu omuz ağrısında iyi bir klinik değerlendirme ile güvenli biçimde
+      tedavi planlanabilir. MR veya röntgen, genellikle cerrahi ihtimalini
+      değerlendirmek veya ciddi yapısal sorunlardan şüphelenildiğinde istenir.
+
+safety_notes:
+  - "Bu bilgiler tanı koymak için değil, genel bilgilendirme içindir."
+  - "Kendi kendine tedavi sürecinde ağrı hızla kötüleşiyorsa, hareketler çok kısıtlanıyorsa veya kırmızı bayrak belirtileri varsa mutlaka sağlık profesyoneline başvurulmalıdır."
+  - "Özellikle diyabet, romatolojik hastalıklar, kalp-damar problemleri gibi ek durumlar varsa, egzersiz programı bireysel olarak uyarlanmalıdır."
+
+router_mapping:
+  primary_route_id: "info_shoulder_pain_general_route"
+  intent: "info"
+  region: "shoulder"
+  typical_use: "Sadece genel eğitim/bilgi talep eden, program istemeyen kullanıcı"
+  triggers_examples:
+    - "Omuz agrisi neden olur?"
+    - "Omuz agrisinda nelere dikkat etmeliyim?"
+    - "Omuz agrim var, ne zaman doktora gitmeliyim?"
+    - "Omuz agrisi icin fizik tedavi ne yapar?"
+  action: "education_only"
+
+audit_quality:
+  metrics:
+    - id: info_block_delivered
+      description: "Kullanıcı omuz ağrısının ana nedenleri ve kırmızı bayraklar hakkında bilgilendirildi mi?"
+    - id: safety_message_included
+      description: "Bilginin tanı/tedavi yerine genel bilgilendirme olduğu net ifade edildi mi?"

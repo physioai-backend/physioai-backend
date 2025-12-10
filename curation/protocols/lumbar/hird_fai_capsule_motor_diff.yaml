@@ -1,0 +1,205 @@
+id: hird_fai_capsule_motor_diff.v1.3
+
+title: Hip Internal Rotation Deficit (HIRD) – FAI / Capsular Pattern / Motor Control Differentiation
+
+region: hip_lumbar_complex
+phase: subacute_or_chronic
+intended_user: physiotherapist
+
+metadata:
+  sources:
+    - Martin_HipPain_CPG_2017
+    - APTA_CPG_2021_LowBackPain
+    - Reiman_2015_FAI_DiagnosticAccuracy
+    - Nepple_2013_FAI_Mechanics
+    - Sahrmann_MovementImpairment_Syndromes
+    - Cook_Musculoskeletal_2019
+  evidence_level: "Moderate–High for clinical differentiation of hip vs lumbar origin"
+  notes: >
+    Bu protokol, lumbar kaynaklı referral ağrı ile FAI (femoroacetabular impingement),
+    kapsüler kısıtlılık (capsular pattern), motor kontrol kaybı ve gluteal tendon problemleri arasındaki
+    ayrımı yapmak için tasarlanmıştır.
+
+    Temel ayırıcı paternler:
+    - FAI → fleksiyon + IR + ADD kombinasyonunda ağrı
+    - Capsular pattern → IR > Flexion > ABD kaybı (kapsül kısıtlı)
+    - Motor control → squat/tek ayak görevlerde dinamik valgus + glute med zayıflığı
+    - Lumbar referral → kalça ROM normal, lumbar yön testi pozitif
+
+indications:
+  - Kasık ağrısı (inguinal fold)
+  - Derin kalça ağrısı
+  - Tek ayak yüklenmede batma
+  - Squat/lunge sırasında kalça sıkışması
+  - IR (internal rotation) kaybı
+  - Uzun süre oturma ile kasık/kalça derin ağrısı
+  - Yanlış hinge / motor kontrol bozukluğu
+  - Bel ağrısı + kalça testlerinde şüphe
+
+contraindications:
+  absolute:
+    - Akut kırık
+    - Akut avasküler nekroz şüphesi
+    - İleri derecede aktif inflamatuvar artrit
+  relative:
+    - Yüksek irritabilite (VAS 8+)
+    - Akut flare-up FAI
+    - Radiküler bulgu varsa önce lumbar sınıflama
+
+decision_rules:
+  classification: hip_differentiation_HIRD
+  require_centralization: false
+
+  proceed_if:
+    - "IR kısıtlı"
+    - "FADIR test pozitif"
+    - "Squat/lunge’da kasık sıkışması"
+    - "Capsular pattern şüphesi"
+    - "Tek ayak duruş bozukluğu"
+
+  regress_if:
+    - "24 saat > 4/10 ağrı artışı"
+    - "Kasık bölgesinde gece ağrısı"
+    - "Lateral kalça yayılımında gluteal tendinopatiye dönüş"
+
+tests:
+  hip_specific:
+    - "FADIR (FAI için yüksek sensitivite)"
+    - "FABER (SIJ/hip ayrımı)"
+    - "Capsular Pattern: IR > Flexion > ABD kaybı"
+    - "Log roll test"
+    - "Scour test"
+    - "Passive IR measurement (goniometric)"
+
+  motor_control:
+    - "Single-leg squat (dynamic valgus?)"
+    - "Step-down test"
+    - "Hinge pattern"
+    - "Gait analysis (toe-in / hip drop?)"
+
+  lumbar_screening:
+    - "Repeated extension / flexion"
+    - "SLR/slump ile sinir dışlama"
+    - "Lumbar referral pattern"
+
+session_goals:
+  - FAI vs kapsül kısıtlılığı vs motor kontrol bozukluğu ayrımını yapmak
+  - IR ROM’u değerlendirmek ve yönetmek
+  - Kompansasyonları tanımak
+  - Doğru alt protokole yönlendirmek
+
+dose:
+  hip_mobility:
+    items:
+      - "Posterior–inferior hip capsule mobilization"
+      - "Quadruped rock-back (hip-dominant)"
+      - "Hip 90/90 IR mobilization"
+    reps: "10–15"
+    sets: "2–3"
+    freq_per_week: 3
+    cues:
+      - "Kasık sıkışması olmamalı"
+      - "Bel nötral"
+
+  fai_friendly_mods:
+    items:
+      - "Hinge pattern"
+      - "Step-back lunge (FADIR'den uzak)"
+      - "Foot-forward stance"
+    notes: "Kasık sıkışması azaltılır"
+
+  motor_control_training:
+    items:
+      - "Glute med activation (clam, side plank modifiye)"
+      - "Single-leg RDL (çok düşük yük)"
+      - "Lateral step-down"
+    reps: "8–12"
+    sets: "2–3"
+
+progression:
+  criteria:
+    - "IR ROM artışı"
+    - "Squat/lunge’da sıkışma azalması"
+    - "Tek ayak kontrol artışı"
+    - "FADIR daha az provoke edici"
+
+progression_rules:
+  - "Kasık sıkışması > 3/10 olursa regres"
+  - "IR artıyorsa yük artır"
+  - "Dynamic valgus varsa motor kontrol öncelenir"
+
+steps:
+  - level: 1
+    name: "Screening & Pattern Identification"
+    items:
+      - "FADIR/FABER"
+      - "IR ölçümü"
+      - "Lumbar direction test"
+
+  - level: 2
+    name: "Capsule / FAI Mobility Management"
+    items:
+      - "90/90 IR mobilization"
+      - "Rock-back hip dominant"
+      - "Capsule opening techniques"
+
+  - level: 3
+    name: "Motor Control & Gluteal Strength"
+    items:
+      - "Side plank"
+      - "Clam → hip abduction"
+      - "Step-down control"
+
+  - level: 4
+    name: "Functional Hip Strategy"
+    items:
+      - "Hinge pattern"
+      - "Lunge modification"
+      - "Walking gait re-training"
+
+education:
+  key_points:
+    - "Kasık sıkışması çoğunlukla FAI/capsule kaynaklı"
+    - "IR kaybı lumbar referral değildir"
+    - "Dinamik valgus → kalça kontrol bozukluğudur"
+    - "Sıkışma + klik varsa flexion-adduction kombinasyonlarından kaçın"
+
+  self_care:
+    - "Derin squat erken dönemde sınırlı"
+    - "Uzun oturuş → hip flexion sıkışması"
+    - "Koşuda kadans artırmak"
+    - "Günlük kısa IR mobilizasyonu"
+
+  expectations:
+    - "2–4 haftada IR artışı"
+    - "Kasık sıkışması azalması"
+    - "6–8 haftada fonksiyonel iyileşme"
+
+outcomes:
+  primary:
+    - "IR ROM"
+    - "FADIR provokasyonu"
+    - "Single-leg control"
+  secondary:
+    - "Squat/lunge pattern"
+    - "Walking biomechanics"
+
+safety_notes:
+  - "Gece ağrısı varsa hekim değerlendirmesi"
+  - "Sharp catching pain → yük azalt"
+  - "Radiküler bulgu varsa lumbar router yeniden çalışır"
+
+documentation:
+  required_fields:
+    - "IR ölçümü"
+    - "FADIR/FABER sonuçları"
+    - "Lumbar yön testi"
+    - "Motor kontrol bulguları"
+    - "Fonksiyonel testler (squat/lunge)"
+
+audit_quality:
+  checkpoints:
+    - "Lumbar referral kesin dışlandı mı?"
+    - "IR kaybı doğru ölçüldü mü?"
+    - "FAI provoke testleri kaydedildi mi?"
+    - "Motor kontrol testleri değerlendirildi mi?"

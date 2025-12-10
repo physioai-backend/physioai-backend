@@ -1,0 +1,200 @@
+id: lbp_radicular_high_irritability.v1.3
+
+title: Lumbar Radicular Pain – High Irritability (Unloading + Symptom Settling Phase)
+
+region: lumbar
+phase: acute_high_irritability
+intended_user: physiotherapist
+
+metadata:
+  sources:
+    - McKenzie_May_Vol1
+    - APTA_CPG_2021
+    - Hefford_2008
+    - Butler_Sensitive_Nervous_System
+  evidence_level: "Moderate–High – Radicular pain management with unloading + graded movement"
+  notes: >
+    Bu protokol, bacak-dominant radiküler ağrısı olan ve yüksek irritabilite gösteren
+    (VAS genellikle 7–10, kısa tolerans, gece uykusuzluk, ağırlık verme kısıtlı) hastalar içindir.
+    Amaç, sinir kökü irritabilitesini hızlıca modüle etmek, tolere edilebilir pozisyonlar bulmak
+    ve daha sonra MDT yön testine / nöral glider protokollerine güvenle geçiş yapmaktır.
+    Yüksek irritabilite döneminde agresif repeated loading ve end-range manevralardan kaçınmak esastır.
+
+indications:
+  - Bacak-dominant radiküler ağrı (diz altına inen, elektriklenme/yanma)
+  - Yük verince (yürüme, ayakta durma) belirgin şiddetlenme
+  - Gece uykusuzluk, rahat pozisyon bulamama
+  - SLR / slump testlerinde düşük açıda belirgin provokasyon
+  - Oturma, 90/90 pozisyonu veya hafif flexion ile semptom modülasyonu
+  - MRI veya klinik değerlendirmede radikülopati şüphesi (DH, foraminal stenoz)
+  - Hafif pozisyon değişimlerinde bile 24 saat süren “after-burn” ağrı artışı (yüksek irritabilite göstergesi)
+
+contraindications:
+  absolute:
+    - Progresif motor defisit (foot drop, ani güç kaybı)
+    - Cauda equina bulguları (idrar/büyük abdest tutamama, saddle anestezi)
+    - Akut ciddi travma, tümör, enfeksiyon
+  relative:
+    - VAS 9–10 ve hafif dokunma ile bile aşırı ağrı (allodini)
+    - Ciddi sistemik hastalıklar (ileri diyabetik nöropati, inflamatuar hastalıklar)
+    - Ev ortamında güvenli mobilizasyon sağlanamaması
+
+decision_rules:
+  mdt_direction: unknown_or_mixed
+  require_centralization: false
+  proceed_if:
+    - "Unloaded pozisyonlarda (supine 90/90, yan yatış) ağrı kısmen azalıyor"
+    - "Çok düşük amplitüdlü mikro hareketlerden sonra rebound artış yok"
+  regress_if:
+    - "Pozisyon değişimi veya mikro hareketlerle VAS belirgin artıyorsa"
+    - "24 saat içinde yeni/artan nörolojik bulgu gelişiyorsa"
+  combination:
+    - "İrritabilite azalınca extension/flexion/lateral DP yön testi yapılabilir"
+    - "Nöral glider protokolü düşük dozda eklenebilir (lbp_radicular_noi_glider)"
+
+session_goals:
+  - Ağrıyı tolere edilebilir seviyeye çekmek (VAS 7–10 → 4–6)
+  - Hastanın kendine güvenli ve rahat pozisyonlar bulmasını sağlamak
+  - Sinir kökü üzerindeki kimyasal/mechanik irritasyonu azaltmak
+  - Yürüme ve uyku toleransını kademeli artırmak
+  - Sonraki aşamada MDT yön testi ve glider’a güvenle geçiş için temel oluşturmak
+  - Hastanın kendi kendine ağrıyı modüle edebildiği en az 1–2 güvenli pozisyon bulması
+
+dose:
+  unload_positions:
+    supine_90_90:
+      position: "Sırtüstü, kalça ve dizler 90/90 (bacaklar sandalye/sehpa üzerinde)"
+      hold: "3–5 dakika"
+      freq_per_day: "4–6"
+      cues:
+        - "Karın ve bel bölgesini serbest bırak"
+        - "Ağrı azalınca gün içinde sık kullan"
+        - "Distal yayılım artarsa pozisyon değiştir"
+    side_lying:
+      position: "Yan yatış; üstteki diz hafif karına çekili, yastık desteği ile"
+      hold: "5–10 dakika"
+      freq_per_day: "3–5"
+      notes: "Stenoz paterninde flexion-yan yatış hızlı rahatlatabilir"
+
+  micro_movement:
+    pelvic_tilt_small:
+      reps: "8–10"
+      sets: "1–2"
+      freq_per_day: "2–3"
+      cues:
+        - "Hareketi çok küçük tut"
+        - "Amaç germek değil, bölgeyi nöromodüle etmek"
+    ankle_pumps:
+      reps: "15–20"
+      freq_per_day: "3–5"
+      notes: "Venöz dönüşü ve dolaşımı destekler"
+
+  early_glider_intro:
+    note: >
+      Sadece irritabilite belirgin azaldığında uygulanır.
+      Slider kullanılır; tensioner (iki ucu birden gerdirme) yapılmaz.
+    slump_slider:
+      reps: "5–8"
+      sets: "1–2"
+      freq_per_day: "1–2"
+      cues:
+        - "Bir ucu gererken diğer ucu gevşet"
+        - "Provokatif seviyeye çıkma"
+
+steps:
+  - level: 1
+    name: "Pozisyon Bulma ve Ağrı Modülasyonu (Unloading Phase)"
+    items:
+      - "Supine 90/90, yan yatış, hafif flexion pozisyonları"
+      - "3–5 dakikalık kısa seanslar; gün içinde sık tekrar"
+      - "Hastayla birlikte en rahat pozisyonlar belirlenir"
+    progress_if:
+      - "1–2 gün içinde rahatlatan 1–2 pozisyon bulunması"
+      - "Gece uykusunun kısmen düzelmesi"
+    regress_if:
+      - "Tüm pozisyonlarda belirgin VAS artışı"
+
+  - level: 2
+    name: "Mikro Hareket ve Nöromodülasyon"
+    items:
+      - "Supine 90/90 pozisyonunda çok küçük pelvik tilt"
+      - "Ayak bileği pompaları ve hafif izometrik aktivasyonlar"
+      - "Nefes eşliğinde gevşeme"
+    progress_if:
+      - "Rebound ağrı yok"
+      - "Hareket korkusunda azalma"
+    regress_if:
+      - "Her küçük hareketten sonra 24 saat süren kötüleşme"
+
+  - level: 3
+    name: "Erken Yürüme ve Kısa Süreli Load Toleransı"
+    items:
+      - "Ev içinde 1–3 dakikalık kısa yürüyüşler"
+      - "Aralarda tekrar unloading pozisyonlarına dönme"
+      - "Hafif öne eğik postür bazı hastalarda daha tolere edilebilir"
+    progress_if:
+      - "Yürüme süresinin yavaşça artması"
+    regress_if:
+      - "Yürüme sonrası bacak ağrısında belirgin artış"
+
+  - level: 4
+    name: "İrritabilite Azalınca Yön Testine / Glider’a Geçiş"
+    items:
+      - "VAS 4–6 aralığına düştüğünde MDT yön testi planlanır"
+      - "Düşük doz nöral glider eklenebilir"
+      - "Rahatlatan yön bulunursa ilgili DP’ye geçilir"
+    regress_if:
+      - "Yön testleri/glider sonrası distal semptom belirgin artıyorsa"
+
+progression_rules:
+  - "Önce pozisyon → sonra mikro hareket → en son yön testi"
+  - "İrritabilite azalmadan repeated loading yapılmaz"
+  - "Yeni motor kayıp gelişirse acil tıbbi değerlendirme önerilir"
+  - "Glider sadece distal yayılım artmıyorsa yapılır"
+
+education:
+  key_points:
+    - "Radiküler ağrı sinir kökü tahrişiyle ilişkilidir; bacak-dominant olabilir"
+    - "Amaç siniri germek değil, onu koruyan ve sakinleştiren pozisyonlar bulmaktır"
+    - "Kısa vadede tam ağrısızlık beklenmez; küçük azalmalar bile anlamlıdır"
+  self_care:
+    - "Gün içinde sık sık rahat pozisyonları kullanmak"
+    - "Uzun süre aynı pozisyonda kalmamak"
+    - "Ani manipülasyon veya agresif germe denemelerinden kaçınmak"
+  expectations:
+    - "İlk 3–7 gün içinde pozisyonla modülasyonda ilerleme"
+    - "Yürüme ve uykuda küçük ama anlamlı iyileşme"
+    - "İrritabilite azaldıkça yön egzersizleri ve glider eklenir"
+
+outcomes:
+  primary:
+    - "VAS skorunda belirgin düşüş (≥2 puan)"
+    - "Gece uykusunun düzelmesi"
+    - "Günlük yürüme toleransının artması"
+    - "En rahatlatan pozisyonu bulma süresinin kısalması"
+  secondary:
+    - "ODI skorunda iyileşme"
+    - "Pozisyon bulma süresinin kısalması"
+    - "Kinesiophobia (hareket korkusu) azalması"
+
+safety_notes:
+  - "Yeni motor kayıp, idrar/büyük abdest kontrolü kaybı, saddle anestezi → acil sevk"
+  - "Çift taraflı yaygın bulgular veya dengesizlik → nörolojik değerlendirme"
+  - "Ev egzersizleri sırasında VAS mümkünse 0–3 penceresini geçmemeli"
+  - "Her seansta motor/duyu/refleks kontrol edilmeli"
+
+documentation:
+  required_fields:
+    - "Başlangıç ağrı dağılım haritası"
+    - "SLR/slump açı ve irritabilite derecesi"
+    - "Rahatlatan pozisyonlar ve süreleri"
+    - "Gece uykusu ve yürüme toleransı"
+    - "Mikro hareket sonrası 24 saatlik yanıt profili"
+    - "Yeni nörolojik bulgular"
+
+audit_quality:
+  checkpoints:
+    - "İlk 72 saatte en az bir unloading stratejisi uygulanmış mı?"
+    - "SLR/slump irritabilitesi kaydedilmiş mi?"
+    - "Rahatlatan & provoke eden pozisyonlar dokümante edilmiş mi?"
+    - "Yön testi/glider geçişi ve yanıtı kayıtlı mı?"

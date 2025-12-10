@@ -1,0 +1,164 @@
+id: lbp_mdt_dysfunction_syndrome.v1.3
+
+title: MDT – Dysfunction Syndrome (End-Range Pain With Loss of Movement)
+
+region: lumbar
+phase: chronic_or_subacute
+intended_user: physiotherapist
+
+metadata:
+  sources:
+    - McKenzie_May_Vol1
+    - APTA_CPG_2021
+    - Hefford_2008
+  evidence_level: "Moderate – Consistent MDT response to repeated end-range loading"
+  notes: >
+    MDT Dysfunction Syndrome, doku adaptasyon kaybına bağlı (kısalmış, fibröz, skar)
+    end-range ağrı ile karakterizedir. Ağrı hareketle gelir; tekrarlayan
+    end-range loading ile zamanla azalır. Centralization beklenmez.
+    Bu bir “tekrarlı mobilizasyon ve remodeling” sendromudur, derangement değildir.
+
+indications:
+  - Kronik (>6–8 hafta) sınırlı hareket + end-range ağrı
+  - Repeated movement test → “her tekrar aynı ağrı, artmıyor”
+  - Sabah sertliği (hafif–orta)
+  - Flexion veya extension’da belirgin ROM kaybı
+  - Ağrı “end-range’de” oluşuyor, range içinde yok
+  - Centralization yok, periferilizasyon yok
+
+contraindications:
+  absolute:
+    - Akut derangement şüphesi
+    - Motor kayıp
+    - Cauda equina bulguları
+    - Aktif periferilize radiküler ağrı
+  relative:
+    - Yüksek irritabilite (VAS 7–10)
+    - Yeni başlayan yayılım
+    - End-range loading ile geçici rebound çok artıyorsa
+
+decision_rules:
+  mdt_classification: dysfunction
+  require_centralization: false
+  proceed_if:
+    - "Ağrı yalnızca end-range pozisyonda oluşuyor"
+    - "Tekrarlayan hareketlerde ağrı değişmiyor (kabaca aynı)"
+    - "ROM kısıtlı"
+  regress_if:
+    - "Ağrı artık range içinde gelmeye başlarsa"
+    - "Periferilize olmaya başlarsa"
+    - "İrritabilite artarsa"
+  combination:
+    - "End-range loading + self-mobilization"
+    - "Scar tissue remodeling için 4–6 hafta süre"
+
+session_goals:
+  - End-range ROM kazanımı
+  - Kısalmış dokuların remodeling’i
+  - Sabit paternde end-range ağrısının azaltılması
+  - Günlük fonksiyonlara adaptasyon
+  - Tek yönlü loading toleransı artırmak
+
+dose:
+  repeated_end_range_loading:
+    reps: "10–12"
+    sets: "3–5"
+    freq_per_day: "3–5"
+    cues:
+      - "End-range’e ulaş → kısa bekle (1–2 sn)"
+      - "Ağrı varsa normal, artmamalı"
+      - "Her gün aynı açıyı biraz daha açmak hedef"
+    notes: >
+      Directional preference yönü yoktur; hangi hareket kısıtlıysa o yönde loading yapılır
+      (flexion dysfunction / extension dysfunction / lateral dysfunction).
+
+  sustained_end_range_stretch:
+    hold: "30–45 saniye"
+    sets: "2–4"
+    freq_per_day: "2–3"
+    notes: "Docking + sustained deformasyon doku remodeling sürecini hızlandırır."
+
+progression:
+  criteria:
+    - "End-range ağrısı azalıyor"
+    - "ROM artıyor"
+    - "Fonksiyonel aktivitelerde stiffness azalıyor"
+
+progression_rules:
+  - "End-range loading ağrıyı provokatif değil, stabil yapıda tutmalıdır; 0–4/10 kabul edilir."
+  - "ROM her hafta az da olsa artmalıdır; artmıyorsa loading yönü/dozu yeniden değerlendirilir."
+  - "Range içinde ağrı oluşursa → irritabilite arttı, set/sayı azaltılır."
+  - "Yeni yayılım/periferizasyon olursa → derangement sınıflaması için router tekrar çalıştırılır."
+  - "4–6 hafta boyunca tutarlı loading yapıldığında doku remodeling beklenir; ilerleme yoksa başka kategori düşünülür."
+
+steps:
+  - level: 1
+    name: "Identification of Directional Loss"
+    items:
+      - "Hangi yönde ROM sınırlı → o yönde loading"
+      - "Flexion / Extension / Lateral"
+
+  - level: 2
+    name: "Repeated End-Range Loading"
+    items:
+      - "10–12 tekrar × 3–5 set"
+      - "1–2 saniye end-range bekleme"
+
+  - level: 3
+    name: "Sustained End-Range Stretch"
+    items:
+      - "30–45 saniye statik yükleme"
+      - "Doku remodeling"
+
+  - level: 4
+    name: "Functional Integration"
+    items:
+      - "Flexion loss → hip hinge education"
+      - "Extension loss → standing extension"
+      - "Lateral loss → side-glide"
+
+education:
+  key_points:
+    - "Bu ağrı end-range’de gelir → normaldir"
+    - "Loading ile zamanla azalır → doğru yoldasın"
+    - "Bu tedavi 4–6 hafta sürer (remodeling)"
+    - "Her seans küçük ROM kazanımı hedef"
+
+  self_care:
+    - "Evde 3–5 kez tekrar yönünde loading"
+    - "Ergonomi → kaybedilen yönü koruyacak rutinler"
+    - "Sabah stiffness’e mini-mobilizasyon"
+
+  expectations:
+    - "2–3 hafta: ROM’da belirgin artış"
+    - "4–6 hafta: end-range ağrısında azalma"
+    - "Kronik vakalarda süreç daha uzun olabilir"
+
+outcomes:
+  primary:
+    - "End-range ağrısının azalması"
+    - "ROM artışı"
+    - "Directional stiffness’in çözülmesi"
+  secondary:
+    - "ODI"
+    - "Functional tolerance"
+
+safety_notes:
+  - "Yeni periferilize ağrı → derangement yeniden değerlendirme"
+  - "Range içinde ağrı oluşursa irritabilite artışı var"
+  - "Motor kayıp gelişirse acil sevk"
+
+documentation:
+  required_fields:
+    - "Directional loss"
+    - "End-range ağrısı"
+    - "Repeated movement yanıtı"
+    - "ROM ölçümleri"
+    - "Daily loading adherence"
+
+audit_quality:
+  checkpoints:
+    - "Doğru MDT sınıflaması yapılmış mı?"
+    - "Derangement dışlanmış mı?"
+    - "Directional loss doğru kaydedilmiş mi?"
+    - "4–6 haftalık remodeling planı oluşturulmuş mu?"

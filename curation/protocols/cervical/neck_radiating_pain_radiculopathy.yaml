@@ -1,0 +1,200 @@
+id: neck_radiating_pain_radiculopathy.v1.3
+
+title: Neck – Radiating Pain / Cervical Radiculopathy (APTA CPG + MDT Hybrid)
+
+region: cervical
+phase: acute_or_subacute_or_chronic
+intended_user: physiotherapist
+
+metadata:
+  sources:
+    - APTA_CPG_2017_NeckPain_RadiatingPain
+    - Wainner_Cervical_Radiculopathy_Cluster
+    - Cleland_ManualTherapy_Traction_Exercise
+    - McKenzie_May_Cervical
+    - Butler_Sensitive_Nervous_System
+  evidence_level: "High – Strong evidence for manual therapy + traction + exercise + neural mobilization"
+  notes: >
+    Bu protokol, APTA Neck Pain CPG’deki “Neck Pain with Radiating Pain (Radicular)” sınıfını,
+    MDT ve nöral mobilizasyon (NOI) prensipleriyle birleştiren bir çerçevedir.
+    Wainner test kümesi (ULNT1, cervical rotation <60°, distraction relief, Spurling) ile
+    klinik tanılama yapılır. Amaç: radiküler ağrıyı azaltmak, merkezi ciddiyeti değerlendirmek,
+    mekanik + nöral yükü kontrollü olarak modüle etmek ve kırmızı bayrakları yakalamaktır.
+
+indications:
+  - Unilateral boyun + kol ağrısı (çoğu zaman kol ağrısı boyundan daha şiddetli)
+  - Dermatomal dağılım gösteren ağrı, parestezi veya uyuşma
+  - Myotom zayıflığı veya refleks değişikliği şüphesi
+  - Wainner cluster testlerinden ≥3 pozitif:
+    - ULNT1 (median) pozitif
+    - Cervical rotation < 60° (semptomatik tarafa)
+    - Spurling test pozitif
+    - Cervical distraction ile semptom azalması
+  - Flexion / protraksiyon ile kötüleşen, retraction/traction ile rahatlayan patern
+  - Gece artan veya uzun süre aynı pozisyonda kalmakla kötüleşen kol ağrısı
+
+contraindications:
+  absolute:
+    - Progressive neurological deficit (güç kaybı artışı)
+    - Myelopathy bulguları (denge bozukluğu, yürüme problemi, el becerisinde belirgin bozulma)
+    - Bilateral nörolojik semptom (iki kolda yaygın parestezi)
+    - Şiddetli travma öyküsü, instabilite şüphesi
+    - CA, enfeksiyon, sistemik hastalık şüphesi
+  relative:
+    - Çok yüksek irritabilite (VAS 8–10, istirahat ağrısı)
+    - Şiddetli nociplastik bileşen (uyku bozukluğu, yaygın ağrı)
+    - Dizziness, görme bulanıklığı, VBI bulguları
+    - Uncontrolled hypertension (mekanik traksiyon öncesi dikkat)
+
+decision_rules:
+  cpg_classification: neck_pain_with_radiating_pain_radiculopathy
+  mdt_overlap: possible_derangement_cervical
+  require_neural_cluster: true
+  proceed_if:
+    - "Wainner kümesinde en az 3 test pozitif"
+    - "Kol ağrısı boyun ağrısından daha baskın"
+    - "Distraksiyon ile semptom azalması veya retraction ile rahatlama"
+  regress_if:
+    - "Motor kayıp artıyorsa"
+    - "Gece ağrısı ve istirahatte bile kötüleşme belirginse"
+    - "Tedavi sonrası 24–48 saatte dramatik kötüleşme"
+  combination:
+    - "Cervical retraction/extension test edilir, centralization varsa MDT derangement protokolü ile kombine edilebilir"
+    - "Nöral mobilizasyon (ULNT1 slider) düşük dozda eklenebilir"
+    - "Thoracic mobilizasyon + scapular stabilizasyon ile desteklenir"
+
+session_goals:
+  - Kol ağrısı şiddetini ve yayılımını azaltmak (distal → proksimal)
+  - Nörolojik bulguları takip etmek ve progresyonu erken saptamak
+  - Cervical ROM’u güvenli sınırlar içinde artırmak
+  - Boyun + üst ekstremite yüklenmesini modüle etmek
+  - Ev egzersizi ve pozisyonlama ile self-management öğretmek
+
+dose:
+  cervical_traction:
+    mode: "manual_or_mechanical"
+    hold_time: "15–30 sn (intermittent) veya 30–60 sn (sustained), irritabiliteye göre"
+    total_time: "10–15 dk"
+    freq_per_week: "2–3 seans (klinik)"
+    cues:
+      - "Ağrı distale gitmemeli, mümkünse daha proksimale çekilmeli"
+      - "Başlangıçta düşük kuvvet, toleransa göre arttır"
+      - "Baş dönmesi veya görme bozukluğu olursa hemen durdur"
+
+  retraction_extension:
+    reps: 10
+    sets: "Günde 4–6 set"
+    notes: "Eğer retraction ile kol ağrısı azalıyorsa MDT derangement ile overlapanır"
+
+  neural_slider_ulnt1:
+    reps: "5–10"
+    sets: "1–2"
+    freq_per_day: "1–2"
+    cues:
+      - "Slider (sinir uçları değil çevre dokular hareket eder gibi) – high irritability’de toplanma yok"
+      - "Maksimum provokatif pozisyona gitme; hafif gerilme penceresinde kal"
+
+  thoracic_mobility:
+    reps: "8–12"
+    sets: "2–3"
+    notes: "Thoracic extension + rotation, cervical yükü azaltır"
+
+  scapular_stabilization:
+    reps: "10–15"
+    sets: "2–3"
+    notes: "Low load, endurance odaklı (serratus, lower trapezius)"
+
+progression:
+  criteria:
+    - "Kol ağrısında distal → proksimal değişim"
+    - "Gece ağrısında azalma"
+    - "Nörolojik bulgularda kötüleşme olmaması"
+    - "Cervical ROM’da kontrollü artış"
+
+progression_rules:
+  - "İrritabilite azaldıkça traksiyon süresi ve kuvveti kademeli artırılır"
+  - "Kol ağrısı belirgin azaldığında scapular ve üst ekstremite güçlendirme artırılır"
+  - "Nöral slider → daha sonra kısa süreli tensioner’a geçilebilir (sadece iyi tolere edilirse)"
+  - "Her seans öncesi ve sonrası Wainner test yanıtları ve myotom/dermatom kontrol edilir"
+
+steps:
+  - level: 1
+    name: "Pain Modulation & Unloading"
+    items:
+      - "Cervical pozisyonlama: hafif fleksiyon / nötral, semptom rahatlayan yastık yüksekliği"
+      - "Intermittent manual veya mekanik traksiyon (düşük kuvvet)"
+      - "Kol için rahatlatıcı pozisyon (yastıkla destek, dirsek bükülü)"
+
+  - level: 2
+    name: "Sagittal Plane Correction + Gentle Retraction"
+    items:
+      - "Chin tuck (ağrı toleransına göre)"
+      - "Postür düzeltimi: öne kaymış baş pozisyonunu azaltma"
+      - "Kısa aralıklarla gün içine dağıtılmış mini retraction setleri"
+
+  - level: 3
+    name: "Neural Mobilization + Thoracic Mobility"
+    items:
+      - "ULNT1 slider (low amplitude)"
+      - "Thoracic extension over towel/foam roller"
+      - "Gentle thoracic rotation egzersizleri"
+
+  - level: 4
+    name: "Scapular Stabilization & Functional Loading"
+    items:
+      - "Serratus punches, wall slides"
+      - "Low load row / band egzersizleri"
+      - "Uzun süreli oturma/ekran kullanımında postür döngüleri"
+
+education:
+  key_points:
+    - "Radiküler ağrı, sinir kökü seviyesinde sıkışma/iritasyon olduğunda kola yansıyan ağrıdır."
+    - "Amaç siniri zorlamak değil; üzerindeki baskıyı, kimyasal irritasyonu ve mekanik gerilimi yavaşça azaltmaktır."
+    - "Traksiyon ve uygun pozisyonlama sinir kökü üzerindeki baskıyı azaltabilir."
+    - "Centralization (kol ağrısının boyuna doğru çekilmesi) genellikle olumlu bir işarettir."
+
+  self_care:
+    - "Uzun süre baş öne eğik (telefon, laptop) pozisyondan kaçın"
+    - "Ekranı göz hizasına getir, sırtı destekle"
+    - "Ağrının arttığı pozisyonları kısa süreli kullan, rahatlatan pozisyonları gün içine yay"
+    - "Evde hafif retraction ve, uygun ise, nöral slider egzersizlerini düşük dozda uygula"
+
+  expectations:
+    - "İlk 1–2 hafta içinde şiddetli ağrıda azalma beklenebilir."
+    - "Kol ağrısının boyuna doğru çekilmesi iyiye işaret olabilir (centralization)."
+    - "Tam sinir iyileşmesi (örneğin duyuda tam düzelme) haftalar–aylar alabilir."
+    - "Gidişat her seans nörolojik muayene ile takip edilmelidir."
+
+outcomes:
+  primary:
+    - "Kol ağrısı şiddeti (NRS/VAS)"
+    - "Ağrı yayılımı (distal → proximal değişim)"
+    - "NDI (Neck Disability Index) iyileşmesi"
+  secondary:
+    - "Cervical ROM (özellikle rotation ve retraction)"
+    - "Wainner cluster test yanıtları"
+    - "Uyku kalitesi ve günlük işlev"
+
+safety_notes:
+  - "Yeni veya artan motor kayıp, iki kolda yaygın uyuşma, yürüme güçlüğü → acil hekim değerlendirmesi"
+  - "Traksiyon sırasında baş dönmesi, görme bozukluğu, bulantı → işlemi hemen durdur ve VBI/myelopati açısından değerlendir"
+  - "Nöral mobilizasyon, şiddetli çekilme veya 24 saatten uzun süren alevlenme yapıyorsa doz azaltılmalı veya kesilmeli"
+  - "Her seansta myotom/dermatom/refleks kontrolü zorunludur"
+
+documentation:
+  required_fields:
+    - "Wainner cluster sonucu (pozitif test sayısı)"
+    - "Dermatom, myotom ve refleks bulguları"
+    - "Kol ağrısının dağılım haritası"
+    - "Traksiyon parametreleri ve yanıtı"
+    - "Retraction / posture düzeltme yanıtı"
+    - "Nöral mobilizasyon uygulandıysa doz ve semptom tepkisi"
+    - "24–48 saatlik post-session yanıt"
+
+audit_quality:
+  checkpoints:
+    - "Radiküler tablo CPG kriterlerine göre doğrulandı mı?"
+    - "Myelopati ve ciddi nörolojik red flag’ler dışlandı mı?"
+    - "Traksiyon, egzersiz ve nöral mobilizasyon dozları kayıt altına alındı mı?"
+    - "Her ziyarette nörolojik muayene güncellendi mi?"
+    - "Centralization / distal-proksimal değişim belgeleniyor mu?"

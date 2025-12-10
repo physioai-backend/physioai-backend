@@ -1,0 +1,198 @@
+id: ql_glute_med_sij_diff.v1.3
+
+title: QL – Glute Med – SIJ Lateral LBP / Pelvis Differentiation
+
+region: lumbopelvic_sij
+phase: subacute_or_chronic
+intended_user: physiotherapist
+
+metadata:
+  sources:
+    - APTA_CPG_2021
+    - Lumbopelvic_Pain_Differential_Reviews
+    - SIJ_Provocation_Tests_Cluster_Study
+    - QL_Muscle_Pain_Patterns
+    - Glute_Med_Tendinopathy_Clinical_Guides
+  evidence_level: "Moderate – Klinik test kümeleri ve ağrı paterni ile ayırıcı değerlendirme"
+  notes: >
+    Bu protokol, lumbopelvik bölgede lateral yerleşimli ağrılarda
+    quadratus lumborum (QL), gluteus medius/minimus ve sakroiliak eklem (SIJ)
+    kaynaklı olabilecek ağrı paternlerini birbirinden ayırmaya yöneliktir.
+    Amaç; bel diski / radiküler ağrı, saf kalça eklemi patolojisi ve saf
+    hamstring problemlerinden ayrımı desteklemek ve uygun alt protokole
+    yönlendirecek bir çerçeve oluşturmaktır.
+
+indications:
+  - Tek taraflı bel–kalça yan tarafında ve/veya posterior kalça çevresinde ağrı
+  - Yürürken, tek ayak üzerinde dururken veya merdiven çıkarken lateral pelvis/bel ağrısının artması
+  - Uzun süre ayakta durma ile artan, oturunca kısmen azalan lateral lumbopelvic ağrı
+  - Lokal palpasyonla QL, glute med/min veya SIJ hattında belirgin nokta hassasiyeti
+  - Net dermatomal nöral pattern olmadan lokal / refer eden ağrı paternleri
+  - Flexion/extension directional preference manevralarında sınırlı veya karma yanıt
+
+contraindications:
+  absolute:
+    - Progresif motor defisit (özellikle alt ekstremite)
+    - Cauda equina bulguları
+    - Akut ciddi travma, tümör, enfeksiyon şüphesi
+  relative:
+    - Sistemik inflamatuar hastalık bulguları (gece ağrısı, multi-joint tutulum, sabah tutukluğu)
+    - Son dönemde pelvis/kalça cerrahisi
+    - Yüksek irritabilite (VAS 8–10, küçük yüklemelerde bile alevlenme)
+
+decision_rules:
+  classification: ql_glute_med_sij_differential
+  proceed_if:
+    - "Ağrı lateral bel–kalça hattında, tek taraflı ve yüklenmeye duyarlı"
+    - "Bel hareketleri ağrıyı modüle ediyor ama tipik radiküler dermatomal pattern yok"
+    - "Palpasyonla QL, glute med/min ve/veya SIJ hattında anlamlı hassasiyet"
+  regress_if:
+    - "Nörolojik muayenede yeni motor/duyu/refleks defisiti"
+    - "Çoklu SIJ provokasyon testinde şiddetli ağrı + sistemik bulgular"
+    - "Test–retest sırasında küçük yüklemelerle bile 24+süreli alevlenme"
+
+  decision_branches:
+    suggest_ql_dominant_if:
+      - "Yan eğilme ve yük altında lateral flexion ile artan lateral bel ağrısı"
+      - "QL palpasyonunda yukarıya / yan tarafa refer eden nokta hassasiyeti"
+      - "Uzun süre oturma/ayakta durma ile bel yan tarafında band şeklinde ağrı"
+    suggest_glute_med_dominant_if:
+      - "Tek ayak üzerinde duruş, yürüme ve merdivenle artan lateral kalça ağrısı"
+      - "Glute med/min tendon–insertio hattında lokal palpasyon hassasiyeti"
+      - "Trendelenburg veya single-leg squat ile ağrı + kontrol bozulması"
+    suggest_sij_dominant_if:
+      - "Belden ziyade PSIS çevresinde, hafif inferiorda, derin lokal ağrı"
+      - "SIJ provokasyon test kümesinden (FABER, thigh thrust, Gaenslen vb.) en az 3 pozitif"
+      - "Uzun süre ayakta durma veya tek tarafta yüklenme ile artan sakroiliak bölge ağrısı"
+
+  combination:
+    - "Radiküler bulgular belirginleşirse ilgili lumbar radicular / neural tension protokollerine yönlenilir (lbp_radicular_high_irritability, lbp_neural_tension_slr/slump/femoral vb.)."
+    - "Posterior uyluk ve ischial bölge baskınsa high_hamstring_region_diff ve hamstring_vs_neural_tension_diff protokolleriyle birlikte değerlendirilir."
+    - "Kalça derin ağrısı ve FAIR pozitifliği baskınsa piriformis_gluteal_sciatic_entrapment / deep gluteal protokollerle kombine edilir."
+    - "Bel directional preference paternine güçlü yanıt varsa ilgili MDT lumbar yön protokollerine (extension/flexion/lateral DP) öncelik verilir."
+
+session_goals:
+  - QL, glute med/min ve SIJ kaynaklı paternleri klinik olarak ayrıştırmak
+  - Doğru alt tedavi protokolüne (stabilizasyon, tendon yükleme, SIJ motor kontrol vb.) yönlendirmek
+  - Yüklenme ve postür paternlerini tanımlayarak ağrıyı modüle edebilen stratejiler geliştirmek
+
+dose:
+  screening_block:
+    tests:
+      - "Lumbar flexion/extension + lateral flexion test–retest"
+      - "Tek ayak üzerinde duruş (30 sn) – ağrı ve kontrol gözlemi"
+      - "Single-leg squat veya step-down – glute kontrol ve ağrı"
+      - "SIJ provokasyon test kümesi (FABER, thigh thrust, compression, distraction, Gaenslen)"
+    notes: >
+      Bu blok, baskın kaynağa göre (QL vs glute med vs SIJ) alt protokole
+      yönlendirme amacıyla kullanılır. Yük dozları irritabiliteye göre ayarlanmalıdır.
+
+  ql_release_activation:
+    reps: "8–12"
+    sets: "1–2"
+    freq_per_day: "1–2"
+    notes: "QL için yumuşak germe + düşük doz yan plank varyasyonları (dominant QL tablosunda)"
+
+  glute_med_activation:
+    reps: "8–15"
+    sets: "2–3"
+    freq_per_week: "3"
+    notes: "Yan yatış abduction, clam shell, standing hip abduction – irritabiliteye göre"
+
+  sij_motor_control:
+    reps: "6–10"
+    sets: "2–3"
+    freq_per_week: "3"
+    notes: "Lumbopelvik stabilizasyon, tek ayak yüklenme kontrollü egzersizler"
+
+steps:
+  - level: 1
+    name: "Kapsamlı Lumbopelvic Değerlendirme – Test–Retest"
+    items:
+      - "Ağrı haritası: lateral bel, PSIS çevresi, trokanter çevresi; nereye, ne zaman, hangi aktivitelerle artıyor?"
+      - "Lumbar ROM ve directional preference (ext/flex/lateral) – radiküler patern dışlama"
+      - "Kalça ROM (IR/ER, flex/ext) – primer kalça eklem patolojisini ayırt etme"
+      - "QL, glute med/min ve SIJ palpasyon: lokal vs refer eden ağrı paternleri"
+      - "SIJ provokasyon test kümesi (FABER, thigh thrust, compression, distraction, Gaenslen) – en az 3/5 pozitif ise SIJ baskınlığı düşün"
+      - "Tek ayak duruş, single-leg squat/step-down – glute med kontrol ve ağrı"
+    progress_if:
+      - "Baskın tablo (QL vs glute med vs SIJ) netleşiyor"
+    regress_if:
+      - "Red flag veya ileri nörolojik bulgu"
+
+  - level: 2
+    name: "Baskın Kaynağa Göre Başlangıç Modülasyonu"
+    items:
+      - "QL baskın: yumuşak QL stretching, lateral kaydırma ile ağrı modülasyonu, düşük doz yan plank"
+      - "Glute med baskın: yan yatış abduction, clam shell, band ile hip abduction – 0–3/10 ağrı penceresinde"
+      - "SIJ baskın: çift bacak yükleme, hafif lumbopelvik stabilizasyon (bridge, dead bug varyasyonları)"
+      - "Oturma/ayakta durma sürelerini kayıt altına al ve pacing stratejileri planla"
+    notes: "Bu aşamada hedef, ağrıyı kısmen kontrol altına almak ve irritabiliteyi düşürmektir."
+
+  - level: 3
+    name: "Tek Ayak Yüklenme ve Fonksiyonel Stabilizasyon"
+    items:
+      - "Glute med için tek ayak duruş, lateral step, step-down varyasyonları (kontrol odaklı)"
+      - "SIJ için kontrollü tek ayak yük transferi – yürüyüş, merdiven, step-up"
+      - "QL için kontrollü lateral yüklenme (carry, side plank progression) – irritabiliteye göre"
+    progress_if:
+      - "Yürüme ve merdiven toleransı artıyor"
+      - "Tek ayak duruş süresi ve kalite iyileşiyor"
+
+  - level: 4
+    name: "Spesifik Spor / İş Yüküne Dönüş"
+    items:
+      - "Koşu, kesme/dönme gerektiren sporlar için lumbopelvic kontrol programı"
+      - "Uzun süre ayakta çalışma gerektiren işler için mikro-mola ve yük dağıtım stratejileri"
+      - "Lateral yüklenme gerektiren hareketlerde (yan adım, lateral lunge) kontrollü progresyon"
+    regress_if:
+      - "Artan aktiviteler sonrası 24+saat süren belirgin alevlenme"
+
+progression_rules:
+  - "Her seans öncesi ve sonrası lateral ağrı (NRS) ve tek ayak duruş/merdiven toleransı kayıt altına alınır"
+  - "Egzersiz progresyonu, 0–3/10 ağrı penceresi korunarak yapılır"
+  - "Baskın kaynak değişiyorsa (örneğin başlangıçta SIJ, sonra glute med), alt protokol buna göre revize edilir"
+  - "Radiküler bulgular belirginleşirse ilgili lumbar MDT/radiküler protokollere yönlenilir"
+
+education:
+  key_points:
+    - "Lateral bel–kalça hattındaki ağrı tek bir yapıdan değil; QL, glute med/min ve SIJ kombinasyonundan kaynaklanabilir"
+    - "Amaç; hangi yapının baskın katkı sağladığını anlamak ve yükü o yapıya uygun dozda ayarlamaktır"
+    - "Yürüme, merdiven ve tek ayak yüklenme paternleri bu bölgeyi özellikle zorlayabilir"
+  self_care:
+    - "Uzun süre aynı pozisyonda kalmamak (30–40 dakikada bir küçük molalar)"
+    - "Tek tarafta yük taşımamaya çalışmak (çanta, ağır market poşeti vb.)"
+    - "Yürüyüş mesafesini yavaşça artırmak, alevlenme olursa bir önceki toleranslı seviyeye dönmek"
+  expectations:
+    - "Doğru hedeflenmiş egzersiz ve yük yönetimi ile 4–8 hafta içinde fonksiyonel iyileşme beklenebilir"
+    - "Bazen QL, glute med ve SIJ kombinasyon halinde rol oynar; süreç içinde baskın yapı değişebilir"
+
+outcomes:
+  primary:
+    - "Lateral bel–kalça ağrısında azalma"
+    - "Tek ayak duruş ve merdiven toleransında artış"
+    - "Yürüme ve ayakta durma sürelerinde artış"
+  secondary:
+    - "ODI / LEFS gibi fonksiyonel skorlar"
+    - "SIJ provokasyon test sayısında azalma"
+    - "Trendelenburg/tek ayak squat kalitesinde artış"
+
+safety_notes:
+  - "Yeni veya kötüleşen motor defisit, idrar/büyük abdest kontrol kaybı, saddle anestezi → acil sevk"
+  - "Lateral yüklenme egzersizleri sonrası 24+saat süren belirgin alevlenme varsa doz azaltılmalı"
+  - "Şiddetli, gece ve sabaha karşı artan sistemik ağrı tablolarında inflamatuar/sistemik hastalık için hekim değerlendirmesi önceliklidir"
+
+documentation:
+  required_fields:
+    - "Baseline pain map (lateral bel, PSIS, trokanter çevresi)"
+    - "Lumbar ROM ve directional preference yanıtları"
+    - "QL, glute med/min ve SIJ palpasyon bulguları"
+    - "SIJ provokasyon testleri sayısı ve şiddeti"
+    - "Tek ayak duruş, merdiven ve yürüyüş tolerans değerleri"
+    - "Seans bazlı egzersiz içeriği ve 24s yanıtı"
+
+audit_quality:
+  checkpoints:
+    - "Baskın kaynak (QL vs glute med vs SIJ) klinik gerekçeyle kayıt altına alınmış mı?"
+    - "SIJ test kümesinden en az 3 pozitif test var mı, yoksa başka kaynak mı düşünülmüş?"
+    - "Tek ayak yüklenme ve fonksiyonel testler süreç içinde objektif olarak takip edilmiş mi?"

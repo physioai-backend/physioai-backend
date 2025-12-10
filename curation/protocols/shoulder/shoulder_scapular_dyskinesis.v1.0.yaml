@@ -1,0 +1,388 @@
+id: shoulder_scapular_dyskinesis.v1.0
+
+title: >
+  Scapular Dyskinesis – Kibler Tipleri, Klinik Değerlendirme ve
+  Cools Tabanlı Motor Kontrol Rehabilitasyon Protokolü (Master Version)
+
+region: shoulder
+phase: subacute_or_chronic
+language: tr
+intended_user: physiotherapist
+
+metadata:
+  sources:
+    - Kibler_2012_ScapularDyskinesis_JAAOS
+    - Kibler_2003_ScapularDyskinesis_Overview
+    - Cools_2013_ScapularRehab_BJSM
+    - Ludewig_2009_ScapularKinematics
+    - APTA_CPG_2025_RotatorCuffTendinopathy
+    - Thoomes_2015_CervicalContributionToShoulderPain
+    - Thoracic_Manipulation_Shoulder_Pain_RCTs
+    - MDT_Cervical_Thoracic_McKenzie_May
+  evidence_level: "Moderate–High – Çoklu klinik rehber, EMG çalışmaları ve biomekanik analizler"
+  notes: >
+    Bu protokol, omuz ağrısında primer veya sekonder scapular dyskinesis’in
+    (Kibler Tip I–IV) değerlendirilmesi ve motor kontrol odaklı rehabilitasyonu için tasarlanmıştır.
+    Çoğu vakada rotator cuff tendinopatisi, subakromiyal ağrı sendromu, frozen shoulder
+    ve/veya cervicothoracic disfonksiyon ile birlikte görülür.
+    Bu nedenle tek başına “tanı protokolü” değil, aynı zamanda RC ve kapsül protokolleri için
+    güçlü bir motor kontrol alt-modülü olarak kullanılacaktır.
+
+indications:
+  - "Omuz elevasyonu sırasında kürek kemiğinde belirgin kanatlaşma, asimetri veya timing bozukluğu"
+  - "Başüstü aktivitelerde yorgunluk, yanma hissi veya omuzda sıkışma hissi"
+  - "Kibler Tip I–III görünümü ile uyumlu scapular hareket bozukluğu"
+  - "RC tendinopatisi, subakromiyal ağrı sendromu veya frozen shoulder ile birlikte görülen scapular kompansasyon"
+  - "Postür bozukluğu (thoracic kifoz artışı, baş önde duruş) ile ilişkili omuz yorgunluğu"
+
+contraindications:
+  absolute:
+    - "Aktif enfeksiyon, fraktür veya omuz çevresinde akut travma"
+    - "Tam kat rotator cuff rüptürü ve cerrahi endikasyonu olan vakalar"
+    - "Akut omuz dislokasyonu veya ciddi instabilite"
+  relative:
+    - "Ağrı 7/10 üzeri ve her harekette belirgin alevlenme"
+    - "Şiddetli donuk omuz fazı (pasif ROM ciddi kısıtlı, gece ağrısı yüksek)"
+    - "Kontrolsüz sistemik hastalık (ileri kardiyovasküler, nörolojik bozukluklar)"
+
+red_flags:
+  description: >
+    Aşağıdaki bulgular mevcutsa, scapular dyskinesis programı öncelik değildir;
+    hasta önce tıbbi değerlendirmeye yönlendirilmelidir.
+  items:
+    - "Travma sonrası ani omuz şekil bozukluğu, şüpheli fraktür veya dislokasyon"
+    - "Gece uykudan uyandıran, dinlenmekle azalmayan derin omuz veya skapula ağrısı"
+    - "Açıklanamayan kilo kaybı, sistemik hastalık bulguları, kanser öyküsü"
+    - "Progresif nörolojik defisit (kolda kuvvet kaybı, yaygın hissizlik, miyelopati bulguları)"
+
+clinical_questions:
+  - "Scapular dyskinesis bu hastada primer driver mı, yoksa RC/kapsül probleminin sonucu mu?"
+  - "Kibler tipine göre hangi kaslar inhibit, hangileri dominant görünüyor?"
+  - "Cervical veya thoracic bölgeden omuza anlamlı katkı var mı?"
+  - "İrritabilite düzeyi nedir ve faz ilerlemesi ne kadar agresif planlanabilir?"
+  - "Hasta overhead sporcu mu, yoksa ofis çalışanı gibi tekrarlı düşük yüklenmeye maruz kalan biri mi?"
+
+scapular_classification_kibler:
+  type_I:
+    description: "İnferior açılanma – inferior angulus posteromediale doğru belirginleşir."
+    typical_findings:
+      - "Posterior tilt azalmış"
+      - "İnferior açıda belirgin kanatlaşma"
+      - "Genellikle posterior kapsül sıkılığı ve SA/LT zayıflığı"
+    clinical_implications:
+      - "Posterior kapsül mobilizasyonu ve SA + LT aktivasyonu ön planda olmalıdır."
+      - "Rotator cuff tendinopatisinde subakromiyal sıkışmayı arttırabilir."
+    preferred_exercise_focus:
+      - "Serratus punch ve plus varyasyonları"
+      - "Posterior kapsül germe ve posterior tilt cue’leri"
+  type_II:
+    description: "Medial kenar belirgin – scapula vertebral sınır boyunca öne doğru kanatlanır."
+    typical_findings:
+      - "Serratus anterior zayıflığı"
+      - "Upward rotation eksikliği"
+      - "Thoracic mobilite kısıtlılığı"
+    clinical_implications:
+      - "SA ve LT birlikte güçlendirilmelidir."
+      - "Upward rotation odaklı egzersizler ön planda tutulmalıdır."
+    preferred_exercise_focus:
+      - "Wall slide + lift-off"
+      - "Dynamic hug ve SA odaklı kapalı kinetik zincir egzersizler"
+  type_III:
+    description: "Superior shrug – elevasyon sırasında scapula üst tarafa doğru çekilir."
+    typical_findings:
+      - "Upper trapezius ve levator scapula overaktivitesi"
+      - "Lower trapezius ve SA zayıflığı"
+      - "Omuz elevasyonunda erken superior translasyon"
+    clinical_implications:
+      - "UT dominansı baskılanmalı, LT ve SA fasilite edilmelidir."
+      - "Neck pain + omuz ağrısı birlikteliğinde sık görülür."
+    preferred_exercise_focus:
+      - "UT inhibisyon cue’leri ile row + LT aktivasyonu"
+      - "Prone Y/T, wall slide + depresyon odağı"
+  type_IV:
+    description: "Asimetrik olmayan, fakat dinamik kontrol bozulmuş normal pozisyon."
+    typical_findings:
+      - "Simetrik ama timing bozukluğu"
+      - "Yorgunlukla ortaya çıkan paternler"
+    clinical_implications:
+      - "Endurance ve motor kontrol drill’leri ön planda"
+      - "Özellikle overhead sporcularda görülebilir."
+    preferred_exercise_focus:
+      - "Yüksek tekrar, düşük yük motor kontrol egzersizleri"
+      - "Sport-specific scapular kontrol drill’leri"
+
+differential_diagnosis:
+  primary_scapular_driver:
+    clues:
+      - "Scapular correction (SAT/SRT) ile omuz ağrısında anlamlı azalma"
+      - "Kibler tipi belirgin ve hareket boyunca kompansasyon gözleniyor"
+      - "RC testleri hafif-orta pozitif ama scapula düzelince ağrı belirgin azalıyor"
+  secondary_to_rc_tendinopathy:
+    clues:
+      - "RC güç testleri belirgin zayıf, palpasyonla tendon hassasiyeti baskın"
+      - "Scapula düzeltmesi ağrıyı sadece kısmen azaltıyor"
+      - "Gece ağrısı, tendon palpasyonunda lokalize hassasiyet"
+  frozen_shoulder_related:
+    clues:
+      - "Pasif dış rotasyon + abdüksiyon ROM’u ciddi kısıtlı"
+      - "Scapula erken devreye girerek kompansatuar hareket yapıyor"
+      - "Kapsüler son hareket hissi ve multipl düzlem kısıtlılık"
+  ac_joint_pathology:
+    clues:
+      - "Lokal AC palpasyon hassasiyeti"
+      - "Cross-body adduction test pozitif"
+      - "Scapular düzeltme testleri ağrıyı minimal değiştiriyor"
+  cervicothoracic_contribution:
+    clues:
+      - "Boyun hareketleri veya thoracic manevralarla omuz ağrısında anlamlı değişim"
+      - "Segmental palpasyonda C5–C7 veya üst thoracic bölgede belirgin hassasiyet"
+      - "Spurling veya başka cervical provokasyon testleri ile semptom provokasyonu"
+
+assessment:
+  history:
+    key_points:
+      - "Başlangıç zamanı, travma varlığı, yüklenme tipi (overhead, ofis, spor)"
+      - "Baş üstü aktivitelerde yorgunluk ve ağrı paterni"
+      - "Gece ağrısı, sabah tutukluğu, gün içi yorgunluk"
+      - "Boyun veya sırt ağrısının eşlik edip etmediği"
+  observation:
+    posture:
+      - "Baş önde duruş, thoracic kifoz, omuz önde/çökük pozisyonu"
+      - "Scapula resting pozisyonu (elevasyon, depresyon, protraksiyon, retraksiyon)"
+    dynamic:
+      - "Scaption, elevation ve wall slide sırasında scapular hareket paterni"
+      - "Kibler tipine göre asimetri ve timing bozukluğu"
+  special_tests:
+    sdt:
+      name: "Scapular Dyskinesis Test (SDT)"
+      purpose: "Dinamik scapular hareket bozukluğunu gözlemlemek"
+    lsst:
+      name: "Lateral Scapular Slide Test (LSST)"
+      purpose: "Farklı pozisyonlarda scapula konum asimetrisini ölçmek"
+    sat:
+      name: "Scapular Assistance Test (SAT)"
+      purpose: "Scapular upward rotation ve posterior tilt desteği ile ağrı değişimini gözlemek"
+    srt:
+      name: "Scapular Retraction Test (SRT)"
+      purpose: "Scapular stabilizasyon ile RC güç/semptom değişimini değerlendirmek"
+  strength_testing:
+    key_muscles:
+      - "Serratus anterior"
+      - "Lower trapezius"
+      - "Middle trapezius"
+      - "Rotator cuff kasları (özellikle infraspinatus, supraspinatus)"
+  cervicothoracic_screen:
+    items:
+      - "Cervical aktif hareketler ve kombinasyonlar"
+      - "Üst thoracic mobilite (extension, rotation)"
+      - "Segmental palpasyon ve nöral provokasyon testleri"
+
+irritability_staging:
+  low:
+    description: >
+      Aktivite sonrası minimal ağrı (≤ 3/10), hızlı toparlanma, hareket sırasında
+      belirgin kompansasyon azalması. Hasta kontrollü yüklenmeye ve yüksek tekrarlı
+      motor kontrol antrenmanlarına iyi yanıt verir.
+    clues:
+      - "Ağrı egzersiz sırasında minimal artıyor ve hızlı azalıyor"
+      - "Scapular düzeltme sonrası belirgin kontrol artışı"
+      - "Günlük aktivitelerde uzun süreli flare-up yaşamıyor"
+    suggested_phases:
+      - phase_2_endurance_strength
+      - phase_3_functional_sport_specific
+  moderate:
+    description: >
+      Yükle artan ağrı (4–6/10), kompansasyonlar belirgin ancak düzeltilebilir.
+      Günlük aktiviteler sonrası hafif flare-up olabilir. Faz 1–2 arasında geçiş planlanmalıdır.
+    clues:
+      - "UT kompansasyonu hızlı devreye giriyor"
+      - "Wall slide / scaption sırasında scapula kontrolünde bozulma"
+      - "Egzersiz sonrası hafif yorgunluk ağrısı"
+    suggested_phases:
+      - phase_1_neuromuscular_control
+      - phase_2_endurance_strength
+  high:
+    description: >
+      Minimal yükte bile ağrı artışı (≥ 6/10), scapula kontrolü belirgin bozuk,
+      kompansasyonlar baskın. RC/frozen/AC patolojilerle güçlü ilişki düşünülmelidir.
+    clues:
+      - "Hafif hareketlerde bile UT aşırı aktivasyonu"
+      - "Wall slide veya elevation sırasında ağrı hızlı artıyor"
+      - "Scapular correction test (SAT/SRT) sırasında bile kısıtlı iyileşme"
+    suggested_phases:
+      - phase_1_neuromuscular_control
+
+exercise_progression:
+  phase_1_neuromuscular_control:
+    goals:
+      - "Serratus anterior ve lower trapezius aktivasyonunu öğretmek"
+      - "Upper trapezius dominansını baskılamak"
+      - "Temel scapular pozisyon farkındalığını artırmak"
+    examples:
+      - "Supine serratus punch 3×12"
+      - "Scapular setting in standing/sitting 3×10"
+      - "Prone Y/T (düşük yük, kısa aralık) 2×8"
+      - "Wall slide with posterior tilt cueing 3×8"
+      - "Thoracic extension over foam roller 2×60sn"
+  phase_2_endurance_strength:
+    goals:
+      - "Serratus ve LT için dayanıklılık ve kuvvet artırımı"
+      - "Kapalı kinetik zincir kontrollü yüklenme"
+      - "RC ile koordineli scapular kontrol geliştirmek"
+    examples:
+      - "Push-up plus (duvar veya diz üstü) 3×10–12"
+      - "Row + ER combo 3×12"
+      - "Serratus wall slide with lift-off 3×10"
+      - "Dynamic hug veya SA band punch 3×15"
+  phase_3_functional_sport_specific:
+    goals:
+      - "Overhead aktiviteler ve spor için fonksiyonel yüklenme"
+      - "Kinetik zincir entegrasyonu (core–pelvis–scapula)"
+      - "Yorgunluk altında doğru scapular paterni korumak"
+    examples:
+      - "Medicine ball wall tap veya overhead rebound 2–3×30sn"
+      - "Overhead kettlebell carry (hafif yük) 3×20–30m"
+      - "Sport-specific shadow motions (servis, smaç, atış) 3×8–10"
+      - "Split stance rotation + band press 3×10"
+
+manual_therapy:
+  optional:
+    thoracic_mobilization:
+      - "Thoracic PA mobilizasyonları (orta–üst T seviyeleri)"
+      - "High velocity thoracic manipülasyon yalnızca endikasyon varsa ve yetkin uygulayıcı ile"
+    soft_tissue_techniques:
+      - "Pectoralis minor, levator scapula ve UT yumuşak doku teknikleri"
+      - "Serratus anterior ve LT için fasilite edici teknikler"
+    glenohumeral_joint:
+      - "Posterior kapsül mobilizasyonu (özellikle Type I paternlerinde)"
+      - "İrritabiliteye göre düşük–orta amplitüdlü mobilizasyonlar"
+
+education:
+  key_messages:
+    - "Scapular problem çoğu zaman kas kontrolü ve postürle ilişkilidir, yapısal hasar anlamına gelmez."
+    - "Kürek kemiği, kol hareketi sırasında dinamik bir platform görevi görür; doğru çalışması için zaman ve tekrar gerekir."
+    - "Ağrısız veya hafif ağrılı egzersizler, iyileşme sürecinin doğal bir parçasıdır."
+    - "Uzun süreli bilgisayar kullanımı veya kötü postür, scapular yorgunluğu artırabilir; mikromola planı önemlidir."
+
+load_management:
+  suggestions:
+    - "Overhead yüklenmeyi geçici olarak azalt, irritabilite azaldıkça kademeli artır."
+    - "Uzun süreli oturma ve baş önde duruşta her 30–45 dakikada bir kısa hareket molası ekle."
+    - "Spor döneminde antrenman şiddetini 1–2 hafta süreyle %20–30 azalt ve motor kontrol egzersizlerini entegre et."
+    - "Ağrı 5/10’u geçiyorsa o seviye yüklenme bir süreliğine azaltılmalı."
+
+session_templates:
+  session_template_basic_motor_control:
+    description: >
+      Başlangıç seviyesi scapular nöromüsküler kontrol seansı.
+      Amaç UT inhibisyonu, serratus-LT aktivasyonu ve temel postür düzenlemesidir.
+    components:
+      - "Serratus activation – supine punch 3×12"
+      - "Scapular setting + low load Y/T drills 2×10"
+      - "Wall slide + posterior tilt cueing 3×8"
+      - "Thoracic extension mobilization (foam roll) 2×60sn"
+      - "Breathing + rib cage alignment 3×6"
+  session_template_overhead_athlete:
+    description: >
+      Overhead sporcular için fonksiyonel scapular güç ve dayanıklılık seansı.
+    components:
+      - "Dynamic ER/IR band series 3×15"
+      - "Closed chain plus variations 3×10"
+      - "Serratus wall slide with lift-off 3×8"
+      - "Medicine ball wall tap or overhead drop catch 3×20sn"
+      - "Core–hip kinetic chain drills (ör: split stance rotation) 3×10"
+  session_template_office_worker_posture:
+    description: >
+      Ofis çalışanlarında postür bozukluğu kaynaklı scapular yorgunluk ve kompansasyonları hedefler.
+    components:
+      - "Thoracic mobility drills 3×45sn"
+      - "Scapular retraction with cueing 3×12"
+      - "Low-band row + external rotation combo 3×15"
+      - "Desk ergonomics education"
+      - "Hourly micro-break plan"
+
+return_to_sport_criteria:
+  overhead_sports:
+    - "Push-up plus 3×12 kompansasyonsuz yapılabiliyor"
+    - "Serratus endurance (wall slide + lift-off) 3×12, ağrı ≤ 3/10"
+    - "Medicine ball overhead wall rebound 2×30sn sorunsuz"
+    - "Sport-specific shadow motion (servis, smaç, atış) sonrası ertesi gün flare-up yok"
+    - "Thoracic mobility yeterli: extension ≥ %50 normal limit"
+
+return_to_function:
+  daily_activities:
+    - "Omuz elevasyonu 120° üzerinde kompansasyonsuz"
+    - "Sırt çantası taşıma 30sn ağrı ≤ 2/10"
+    - "Bilgisayar başında 45dk postür korunabiliyor"
+    - "Günlük işler sonrası scapular yorgunluk 3/10 altında"
+
+phase_progression_rules:
+  from_phase_1_to_2:
+    criteria:
+      - "Ağrı genellikle 0–4/10 aralığında ve egzersiz sonrası hızla azalıyor."
+      - "Temel serratus ve LT aktivasyonu kompansasyonsuz yapılabiliyor."
+      - "SAT/SRT testlerinde scapular destek ile anlamlı iyileşme gözleniyor."
+  from_phase_2_to_3:
+    criteria:
+      - "Endurance egzersizleri (3×12–15) kompansasyonsuz tamamlanabiliyor."
+      - "Overhead aktivitelerde yorgunluk başlangıcı belirgin azalmış."
+      - "Fonksiyonel hareketlerde (taşıma, itme, çekme) scapular kontrol korunabiliyor."
+
+decision_rules:
+  primary_use:
+    description: >
+      Aşağıdaki durumlarda bu protokol “birincil motor kontrol protokolü” olarak seçilir.
+    criteria:
+      - "Kibler Tip I–III belirgin ve dinamik testlerde kompansasyon aşikar."
+      - "SAT/SRT testleri ile ağrıda belirgin azalma (≥ %50) gözleniyor."
+      - "RC veya kapsül bulguları mevcut olsa bile scapular pattern belirgin baskın."
+  secondary_use:
+    description: >
+      RC tendinopatisi, frozen shoulder veya AC patolojisi için yazılan ana protokollere
+      destekleyici motor kontrol modülü olarak eklenir.
+    criteria:
+      - "RC testleri baskın pozitif; scapula düzeltmesi ağrıyı kısmen azaltıyor."
+      - "Kapsüler kısıtlılık baskın; scapula kompansatuar devreye giriyor."
+      - "AC palpasyon hassasiyeti belirgin, scapula değişimi ağrıyı minimal etkiliyor."
+
+router_mapping:
+  primary_route_id: "shoulder_scapular_dyskinesis_route"
+  intent: "program"
+  region: "shoulder"
+  typical_phase: "subacute_or_chronic"
+  conflicts_with:
+    - "shoulder_adhesive_capsulitis_route"
+    - "shoulder_ac_joint_pathology_route"
+    - "cervical_radiculopathy_route"
+  can_be_secondary_in:
+    - "shoulder_impingement_rc_tendinopathy.v1.0"
+    - "shoulder_adhesive_capsulitis.v1.0"
+    - "cervicothoracic_contribution_to_shoulder_pain.v1.0"
+
+audit_quality:
+  metrics:
+    - id: kibler_class_documented
+      description: "İlk değerlendirmede Kibler tipi kaydedilmiş hasta oranı"
+      target: "≥ %90"
+    - id: sat_srt_used_in_decision
+      description: "SAT/SRT değerlendirmesi yapılmış dosya oranı"
+      target: "≥ %80"
+    - id: phase_progression_tracked
+      description: "Faz ilerlemesinin (1→2→3) klinik notlarda yer aldığı vakalar"
+      target: "≥ %70"
+
+expanded_audit:
+  metrics:
+    scapular_control:
+      - "Kibler type değişimi (ör: II → I)"
+      - "Compensation drop score (UT/LS overuse gözlenmesi)"
+      - "Wall slide symmetry 0–10 skalası"
+      - "Serratus endurance test (sn)"
+    functional_progress:
+      - "Overhead reach smoothness"
+      - "Scapular fatigue onset time"
+      - "Push-up plus quality score"
+    documentation_completeness:
+      - "SDT/LSST/SAT/SRT sonuçları kaydedildi mi?"
+      - "Phase progression kurallarına uyuldu mu?"
+      - "Home program adherensi notlandı mı?"

@@ -1,0 +1,122 @@
+id: lbp_hip_abductor_motor_control.v1.0
+
+title: Hip Abductor Weakness / Trendelenburg – Motor Control & Pelvic Stability Program
+
+region: lumbopelvic_hip
+phase: subacute_or_chronic
+intended_user: physiotherapist
+
+metadata:
+  sources:
+    - APTA_CPG_2021_Hip
+    - Trendelenburg_Gait_Clinical_Review
+    - Glute_Med_Weakness_Motor_Control_Studies
+    - Running_Biomechanics_Hip_Stability
+    - Pelvic_Control_Rehab_Protocols
+  evidence_level: "Moderate – Strong clinical and biomechanical evidence"
+  notes: >
+    Bu protokol, gluteus medius/minimus zayıflığına bağlı Trendelenburg paternini,
+    lateral pelvik düşüşü, tek bacak stabilite eksikliğini ve kalça abdüktör zayıflığından
+    kaynaklanan lumbopelvik kontrol bozukluklarını hedefler.
+    Özellikle koşucularda, uzun yürüyüş toleransı düşük bireylerde ve fonksiyonel
+    tek bacak kontrol eksikliği olan hastalarda yaygındır.
+
+indications:
+  - "Trendelenburg işareti pozitif"
+  - "Tek bacak duruşta pelvik düşme"
+  - "Merdiven çıkarken kalça yan tarafında zayıflık hissi"
+  - "Uzun yürüyüş sonrası lateral kalça yorgunluğu"
+  - "Koşarken diz içe kaçma (valgus) kompanzasyonu"
+  - "Yan yatmakla veya lateral yüklenmelerle rahatsızlık"
+  - "Glute med/min aktivasyon eksikliği"
+
+contraindications:
+  - "Akut gluteal strain"
+  - "Pelvik stres kırığı şüphesi"
+  - "Sinir kökü basısı ile güç kaybı"
+  - "İleri derecede trokanterik bursit (önce inflamasyon kontrol edilmeli)"
+
+clinical_tests:
+  - "Trendelenburg testi"
+  - "Single-leg stance stability test"
+  - "Hip abduction strength testing"
+  - "Single-leg squat (valgus kontrolü)"
+  - "Dynamic valgus observation during step-down"
+  - "Greater trochanter palpasyon (tendinopati dışlama)"
+
+differential_considerations:
+  - "Glute med/min tendinopati → lokal palpasyon ağrısı"
+  - "QL overactivity → belde dominant kompanzasyon"
+  - "SIJ disfonksiyonu → posterior pelvic pain"
+  - "Lumbar facet kaynaklı lateral referli ağrı → belde provokasyon"
+  - "Lateral menisküs veya diz kaynaklı valgus kontrol kaybı"
+
+program:
+
+  stage_1_activation_and_basic_stability:
+    goals:
+      - "Kalça abdüktör aktivasyonunu öğretmek"
+      - "Pelvis nötr pozisyonda temel stabiliteyi sağlamak"
+    interventions:
+      - "Side-lying hip abduction (no-load, perfect form)"
+      - "Wall-supported glute med activation (hip push-out)"
+      - "Clamshell with minimal resistance"
+      - "Pelvic drop awareness drill"
+      - "Diaphragmatic breathing + rib control"
+    criteria_to_progress:
+      - "Tek bacak duruşta 10–15 sn stabilite"
+      - "Hip abduction isometric ağrı ≤ 2/10"
+
+  stage_2_strength_and_motor_control_retraining:
+    goals:
+      - "Kalça abdüktör gücünü artırmak"
+      - "Dinamik pelvik stabiliteyi geliştirmek"
+    interventions:
+      - "Standing hip abduction with band"
+      - "Lateral step-down (controlled pelvic alignment)"
+      - "Hip hike (pelvic elevation training)"
+      - "Single-leg bridge progression"
+      - "Monster walk / lateral band walks"
+      - "Anti-rotation core drills"
+    criteria_to_progress:
+      - "Single-leg stance ≥ 20–30 sn kontrol"
+      - "Step-down sırasında pelvis düşmesi azalmalı"
+
+  stage_3_dynamic_control_and_running_mechanics:
+    goals:
+      - "Koşu ve hızlı yürüyüş sırasında lateral stabiliteyi artırmak"
+      - "Valgus kontrolünü düzeltmek"
+    interventions:
+      - "Single-leg RDL (progressive load)"
+      - "Lateral lunge + hip drive"
+      - "Skater hops (düşük → orta hız)"
+      - "Running gait retraining (cadence ↑, overstride ↓)"
+      - "Split stance anti-rotation resisted holds"
+    criteria_to_progress:
+      - "Dinamik valgus kontrolü belirgin iyileşme"
+      - "Tek bacak RDL 10–12 tekrar stabil"
+
+  stage_4_return_to_sport_or_full_function:
+    goals:
+      - "Pelvic stability in sport-specific tasks"
+      - "Running tolerance normalization"
+    interventions:
+      - "Change-of-direction drills (low → moderate speed)"
+      - "Bounding progressions"
+      - "Lateral hop to stick landing"
+      - "Higher-load abduction strengthening"
+    criteria_to_discharge:
+      - "Spor sonrası 24 saat içinde minimal ağrı/artış"
+      - "Tek bacak fonksiyonel simetri ≥ %90"
+
+self_management:
+  - "Uzun yürüyüş/yokuş aktivitelerini 48 saatlik yanıtına göre ölçekle"
+  - "Yan yatarken dizler arasına yastık ile lateral sıkışmayı azalt"
+  - "Koşu yüklemesi %10 kuralı ile artırılmalı"
+  - "Ağrı alevlendiğinde kısa süreli aktivasyon egzersizleri uygulanmalı"
+
+expectations:
+  - "İyileşme süreci 6–10 hafta arasında değişebilir"
+  - "Abdüktör gücü erken dönemde hızlı artar"
+  - "Dinamik pelvik kontrol orta dönemde belirginleşir"
+  - "Koşu/uzun yürüyüş toleransı kademeli olarak artar"

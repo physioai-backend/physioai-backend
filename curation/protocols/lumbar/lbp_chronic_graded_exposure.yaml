@@ -1,0 +1,209 @@
+id: lbp_chronic_graded_exposure.v1.3
+
+title: Chronic LBP – Graded Exposure + Movement Confidence Protocol
+
+region: lumbar
+phase: chronic
+intended_user: physiotherapist
+
+metadata:
+  sources:
+    - O'Sullivan_2020_Pain_Classification
+    - Vlaeyen_1995_FearAvoidance
+    - APTA_CPG_2021
+    - McKenzie_May_Vol1
+    - NOI_Butler
+  evidence_level: "High for chronic LBP with fear-avoidance and non-specific movement intolerance"
+  notes: >
+    Bu protokol, directional preference belirgin olmayan (no clear DP),
+    kronik (>12 hafta) ve tekrarlayıcı bel ağrısı olan, özellikle hareket korkusu
+    (fear-avoidance), aşırı koruma (over-protective motor pattern) ve düşük
+    hareket güveni gösteren hastalar içindir.
+    Amaç: graded exposure ile hareket kapasitesini artırmak, korkuyu azaltmak,
+    motor kontrol paternlerini normalize etmek.
+
+indications:
+  - 12 haftadan uzun süren bel ağrısı
+  - DP (directional preference) belirgin değil veya testlerde değişim yok
+  - ROM sınırlı olabilir ama provokasyon tutarsız
+  - Fear-avoidance yüksek (FABQ / öykü)
+  - Yüksek koruma stratejileri (bracing, guarding, stiff pattern)
+  - Ağrı gün içinde dalgalı, yükle ilişkisi belirsiz
+  - Ağrı günlük hareketlerde “korku kaynaklı limit”
+
+contraindications:
+  absolute:
+    - Progresif motor kayıp
+    - Cauda equina
+    - Akut travma
+    - Şiddetli enfeksiyon / tümör bulguları
+  relative:
+    - Yüksek irritabilite (VAS 7+)
+    - Belirgin radiküler ağrı (önce radiküler protokoller)
+    - Directional preference netleşiyorsa MDT protokollerine geçilir
+
+decision_rules:
+  classification: chronic_nociplastic_movement_avoidance
+  require_centralization: false
+  proceed_if:
+    - "Ağrı >12 hafta ve DP testlerinde değişim yok"
+    - "Hastada belirgin korku–kaçınma davranışı var"
+    - "Küçük hareketlerde aşırı kasılma / sertlik gözleniyor"
+  regress_if:
+    - "Ağrı 24 saat rebound kötüleşiyorsa"
+    - "Egzersiz sırasında maladaptif kompansasyonlar artıyorsa"
+  combination:
+    - "Düşük doz MDT testleri uygulanabilir (monitoring purposes)"
+    - "NOI eğitimleri ile pain neuroscience education entegre edilebilir"
+    - "Motor kontrol + graded exposure ana tedavidir"
+
+session_goals:
+  - Hareket korkusunu azaltmak
+  - Guarding/stiff paternleri çözmek
+  - Normal lumbopelvik hareket güveni oluşturmak
+  - Günlük aktivitelerde graded exposure
+  - Çekirdek için düşük doz dayanıklılık geliştirmek
+  - Ağrıya değil fonksiyona odaklanmak
+
+dose:
+  breathing_relaxation:
+    reps: "3–5 dakika"
+    freq: "Her seans başı"
+    cues:
+      - "Diyafram aktivasyonu"
+      - "Abdominal guarding'i azalt"
+      - "Nefesle beraber lumbopelvik gevşemeyi hisset"
+
+  motor_control_basics:
+    items:
+      - "Pelvic tilting (anterior–posterior)"
+      - "Segmental flexion–extension"
+      - "Lumbopelvik dissociation"
+    reps: "8–12"
+    sets: "2–3"
+    freq_per_week: 3
+    notes: "Hedef: hareketin güvenli olduğunu yeniden öğretmek"
+
+  functional_graded_exposure:
+    stages:
+      - level: 1
+        task: "Oturup kalkma korkusuz tekrarı"
+        target: "10 tekrar"
+      - level: 2
+        task: "Hip hinge + yük transferi"
+        target: "8–12 tekrar"
+      - level: 3
+        task: "Yük altında squat / deadlift pattern"
+        target: "Hafif yük, 6–10 tekrar"
+      - level: 4
+        task: "Günlük yaşam aktiviteleri (taşıma, eğilme)"
+        target: "Fonksiyonel kaçınmayı azaltma"
+
+  low_dose_endurance:
+    items:
+      - "Side plank modified"
+      - "Bridge low-load"
+      - "Bird-dog regression"
+    reps: "8–10"
+    sets: "1–2"
+    freq_per_week: "2–3"
+    notes: "Ağrı değil form önceliklidir"
+
+progression:
+  criteria:
+    - "Hareket korkusu azalıyor"
+    - "Guarding davranışı azalıyor"
+    - "Fonksiyonel hareketlerde özgüven artıyor"
+    - "Egzersiz sonrası rebound yok"
+
+progression_rules:
+  - "Ağrı değil fonksiyon temel kriterdir."
+  - "Hafif ağrı toleranslıdır (0–4/10)."
+  - "Yeni kaçınma davranışı gelişirse önce o seviyeye geri dönülür."
+  - "Günlük yaşam aktiviteleri kademeli artırılır."
+  - "Eğer directional preference ortaya çıkarsa MDT protokolüne geçilir."
+
+steps:
+  - level: 1
+    name: "Guarding'in Azaltılması + Diyafram Nefesi"
+    items:
+      - "Supine diaphragmatic breathing"
+      - "Abdominal bracing'i gevşetme"
+
+  - level: 2
+    name: "Pelvis ve Lumbal Segment Kontrolü"
+    items:
+      - "Pelvic tilting"
+      - "Segmental cat–camel"
+      - "Lumbopelvic dissociation"
+
+  - level: 3
+    name: "Graded Functional Exposure"
+    items:
+      - "Oturup kalkma tekrarı"
+      - "Hip hinge"
+      - "Squat pattern"
+
+  - level: 4
+    name: "Strength + Endurance Integration"
+    items:
+      - "Bridge low-load"
+      - "Side plank modified"
+      - "Bird-dog regression"
+
+  - level: 5
+    name: "Daily Life Re-Integration"
+    items:
+      - "Eğilme, kaldırma, taşıma"
+      - "Kaygı tetikleyen görevlerde graded exposure"
+
+education:
+  key_points:
+    - "Kronik ağrı her zaman doku hasarı değildir; ağrı sistemi hassaslaşmış olabilir."
+    - "Hareket güvenli ve faydalıdır."
+    - "Korku–kaçınma ağrıyı sürdüren en güçlü faktörlerden biridir."
+    - "Hedef ağrı sıfırlamak değil, hareket kapasitesini artırmak."
+
+  self_care:
+    - "Gün içinde kısa hareket molaları"
+    - "Korkutucu hareketleri tamamen kaçınmak yerine kontrollü tekrar"
+    - "Uyku pozisyonlarını rahat olacak şekilde ayarlama"
+    - "Uzun süreli statik pozisyonlardan kaçınma"
+
+  expectations:
+    - "4–6 hafta içinde hareket güveninde artış"
+    - "3–8 hafta arasında fonksiyonel kapasite artışı"
+    - "Dalgalanmalar normaldir; trend önemlidir"
+
+outcomes:
+  primary:
+    - "Fonksiyonel kaçınma düzeyi"
+    - "Hareket güveni"
+    - "Günlük aktivite toleransı"
+  secondary:
+    - "ODI / FABQ değişimi"
+    - "Guarding davranışı değerlendirmesi"
+    - "Motor kontrol kalitesi"
+
+safety_notes:
+  - "Yeni gelişen radiküler ağrı varsa → radicular protokole kaydır."
+  - "Yük altında motor kontrol bozulursa ağırlığı azalt."
+  - "Aşırı gecikmiş kas ağrısı (DOMS) normal olabilir; radiküler tablo normal değildir."
+  - "Her seans başında guarding seviyesi gözlemlenir."
+
+documentation:
+  required_fields:
+    - "Süre >12 hafta"
+    - "Directional preference testi: değişim yok"
+    - "Fear-avoidance / kaygı paternleri"
+    - "Guarding gözlemi"
+    - "Fonksiyonel kaçınma değerlendirmesi"
+    - "Graded exposure görevleri ve ilerleme"
+
+audit_quality:
+  checkpoints:
+    - "DP testleri doğru şekilde belgelendi mi?"
+    - "Guarding / fear-avoidance notlandı mı?"
+    - "Graded exposure görevleri net ve ölçülebilir mi?"
+    - "Fonksiyon yerine ağrıya odaklanılmadığı doğrulandı mı?"
+    - "Radiküler bulgular her seansta değerlendirildi mi?"

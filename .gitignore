@@ -1,0 +1,39 @@
+# Python virtual environments
+.venv/
+venv/
+
+# Pycache
+__pycache__/
+*/__pycache__/
+
+# Raw PDFs (büyük dosyalar – AI kaynakları)
+docs/raw_pdfs/
+docs/**/*.pdf
+
+# Vector DB and embeddings
+vectors/
+qdrant/
+*.db
+
+# Model weights / büyük binary dosyalar
+models/
+*.bin
+*.pt
+*.pth
+*.safetensors
+*.onnx
+
+# Logs
+logs/
+*.log
+
+# Cache & temp
+*.cache
+*.tmp
+*.bak
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

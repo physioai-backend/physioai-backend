@@ -1,0 +1,193 @@
+id: lbp_neural_tension_slr.v1.3
+
+title: Neural Tension – Straight Leg Raise Bias (Sciatic / Tibial Path)
+
+region: lumbar
+phase: acute_or_subacute_or_chronic
+intended_user: physiotherapist
+
+metadata:
+  sources:
+    - Shacklock_Clinical_Neurodynamics
+    - Butler_Sensitive_Nervous_System
+    - McKenzie_May_Vol1
+    - APTA_CPG_2021
+  evidence_level: "Moderate–High – Sliders preferred over tensioners for radicular irritability"
+  notes: >
+    Bu protokol, SLR pozisyonunda sciatic/tibial hattın belirgin provoke olduğu
+    neural mechanosensitivity tabloları için tasarlanmıştır.
+    İlk faz “sciatic sliders”, ikinci faz “mini tensioners” olarak planlanır.
+    Diz altına inen radiküler ağrı varlığında 0–3/10 semptom penceresi kritik öneme sahiptir.
+
+indications:
+  - SLR sırasında baldır/arka bacak hattında gerilme, elektriklenme veya yanma hissi
+  - Ayak bileği dorsifleksiyonu ile belirgin sinir provokasyonu
+  - Slump testine göre SLR daha provokatif ise (SLR > slump pattern)
+  - Diz altına inen mild–moderate radiküler bulgular
+  - Tibial bias pozisyonunda (DF + eversion) semptom artışı
+  - Yürürken bacak arkasına vuran “sinir tipi” gerilme hissi
+
+contraindications:
+  absolute:
+    - Yeni veya progresif motor kayıp
+    - Cauda equina bulguları (idrar/büyük abdest tutamama, saddle anestezi)
+    - Şiddetli nörolojik defisit
+    - Akut travma, tümör veya enfeksiyon şüphesi
+  relative:
+    - VAS 8–10 aralığında yüksek irritabilite (önce high-irritability protokolü düşünülmeli)
+    - Dorsifleksiyon ile hızlı ve belirgin periferilizasyon
+    - Hamstring tear şüphesi (kas-tendon tablosu dışlanmalı)
+    - Diabetes neuropathy (fazlar çok yavaş ve düşük dozda ilerletilmeli)
+
+decision_rules:
+  neural_category: slr_bias
+  proceed_if:
+    - "Sciatic/tibial sliders ile semptomlarda azalma veya daha geç ortaya çıkma"
+    - "SLR toleransı seanslar içinde 5–10° artıyor"
+    - "Dorsifleksiyon provokasyonu kademeli azalıyor"
+  regress_if:
+    - "SLR sırasında yeni distal elektriklenme veya mevcut distal ağrıda belirgin artış"
+    - "Mini tensioner denemelerinde yanma/şok tipi ağrı artışı"
+    - "24 saatlik dönemde rebound soreness belirgin artmışsa"
+  combination:
+    - "Bel için extension/lateral DP belirginsa önce o çözülür, sonra glider eklenir"
+    - "Hamstring tightness eşlik ediyorsa kas germe ve nöral yük ayrı ayrı dozlanır (load sharing)"
+
+session_goals:
+  - Neural mechanosensitivity’nin azaltılması
+  - Sinir dokusunun kayma (gliding) ve interface mobilizasyonunun artırılması
+  - SLR açısının tolere edilebilir şekilde artması
+  - Tibial bias provokasyonunun azaltılması
+  - Yürüme ve günlük fonksiyon toleransının artırılması
+
+dose:
+  slr_sciatic_slider_basic:
+    reps: "12–20"
+    sets: "2–3"
+    freq_per_day: "2–4"
+    cues:
+      - "Sırtüstü pozisyonda; ayak bileği hafif plantar fleksiyonda iken dizini düzleştir ve bacağını 10–20° kadar yavaşça kaldır"
+      - "Hareket sırasında ‘siniri GERME’ hissine girmeden, kayma (slider) hissinde kal"
+      - "Ayak bileğini nötr veya hafif PF’de tutmak çoğu hastada daha tolere edilebilir"
+      - "Semptom penceresi 0–3/10 aralığında tutulmalıdır"
+
+  slr_tibial_bias_slider:
+    reps: "10–15"
+    sets: "1–2"
+    freq_per_day: "1–2"
+    notes: >
+      Ayak dorsifleksiyonu + eversion ile tibial bias oluşturulur.
+      Distal elektriklenme veya yanma belirgin artıyorsa DF menzili azaltılır veya kısa süreli PF’e geri dönülür.
+
+  slr_mini_tensioner:
+    stage: "Low irritability (VAS genelde 0–4 aralığında)"
+    reps: "6–10"
+    sets: "1–2"
+    freq_per_day: "1"
+    cues:
+      - "End-range’e yakın ama tolere edilebilir noktada 1 saniyelik kısa duraklama"
+      - "Yeni distal semptom, yanma veya elektriklenme olursa egzersizi hemen kes ve daha düşük menzile dön"
+      - "Tensioner sadece iyi tolere edilen slider fazından sonra ve düşük dozda eklenir"
+
+  supine_neutral_breaks:
+    freq_per_hour: "2–3 mini set"
+    notes: "Paraspinal ve nöral yükü azaltmak için sırtüstü nötr pozisyonda kısa rahatlama pencereleri kullanılır."
+
+progression:
+  criteria:
+    - "Sliders 24–48 saat boyunca iyi tolere ediliyor (kalıcı distal artış yok)"
+    - "SLR ROM’da 5–20° arası klinik anlamlı artış"
+    - "Distal semptom yoğunluğu veya alanında azalma"
+  tensioner_progression:
+    - "Dorsifleksiyon provokasyon eşiği belirgin artmışsa"
+    - "Sliders sonrası 24 saatlik dönemde rebound artış gözlenmiyorsa"
+    - "Yanıcı ağrı minimal ve hızla yatışıyorsa"
+
+steps:
+  - level: 1
+    name: "Basic Sciatic Slider"
+    items:
+      - "Sırtüstü pozisyonda; ayak bileği hafif plantar fleksiyonda iken dizini düzleştir ve bacağını 10–20° kadar yavaşça kaldır"
+      - "Geri dönüşte sıralama tersine: bacağı indir → diz fleksiyon → pozisyon nötre dön"
+    progress_if:
+      - "Distal semptomlar daha geç ortaya çıkıyor veya yoğunluğu azalıyor"
+    regress_if:
+      - "Yeni yanma/elektriklenme veya diz altına inen ağrıda belirgin artış"
+
+  - level: 2
+    name: "Tibial Bias Slider"
+    items:
+      - "SLR pozisyonunda ayak bileğine dorsifleksiyon + eversion ekleyerek tibial bias oluştur"
+      - "Menzili semptom penceresi içinde (0–3/10) tut; DF çok provokatifse menzili azalt veya PF’e dön"
+    notes: "DF toleransı düşük hastalarda tibial bias çok küçük açılarda veya kısa sürelerle denenir."
+
+  - level: 3
+    name: "Mini Tensioners"
+    items:
+      - "SLR açısını tolere edilen aralığa kadar getir; end-range’e yakın noktada 1 saniyelik kısa duraklama uygula"
+      - "Duraklama sonrası bacağı hemen birkaç derece geri getirerek sinir yükünü azalt"
+    regress_if:
+      - "Periferilizasyon (diz altına inen yeni/artan ağrı, yanma, elektriklenme)"
+      - "Tensioner sonrası gün boyu süren irritabilite artışı"
+
+  - level: 4
+    name: "Functional Neural Load Control"
+    items:
+      - "Gün içine kısa yürüyüşler serpiştir; yürüyüşler arasında sırtüstü nötr pozisyonda veya düşük doz slider ile molalar ver"
+      - "Hamstring gerilmesi ile nöral gerilme hissini ayırt etmeyi öğret (kas uzama hissi vs. elektriklenme/yanma)"
+      - "Günlük aktivitelerde son noktaya kadar agresif gerilme pozisyonlarından kaçın"
+    progress_if:
+      - "Yürüme toleransı, önceki haftaya göre birkaç dakika artıyor"
+      - "Distal semptomlar daha proksimal ve daha az yoğun hissediliyor"
+    regress_if:
+      - "Fonksiyonel yüklemeler sonrası gece ağrısında veya nörolojik bulgularda artış"
+
+progression_rules:
+  - "Sliders rahat ve stabil tolere edilmeden mini tensioners eklenmez"
+  - "Radiküler semptomlarda 0–3/10 pencere korunur; 4–5 uyarı, 6+ dur işaretidir"
+  - "Periferilizasyon veya yeni distal elektriklenme olduğunda protokol bir seviye geriye alınır (daha hafif slider veya sadece unloading)"
+  - "Aynı gün içinde hem yeni bir slider tipi hem de tensioner dozu eklemekten kaçınılır; doz artışı kademeli yapılır"
+  - "MDT yön protokolüyle kombine ediliyorsa, önce yön (extension/flexion/lateral) netleştirilir, ardından glider düşük dozda eklenir"
+
+education:
+  key_points:
+    - "Sinir kayma (gliding), kas germe ile aynı şey değildir; amaç siniri rayında daha rahat kaydırmaktır."
+    - "Ayak bileği dorsifleksiyonu en provokatif bileşenlerden biridir; bu yüzden doz ve menzil çok ince ayarlanmalıdır."
+    - "Kısa, kontrollü yüklemeler sinir dokusunun toleransını ve dolaşımını artırmaya yardımcı olabilir."
+  self_care:
+    - "Uzun süre oturmaktan kaçının; her 30–60 dakikada bir kısa kalk–yürü molaları verin."
+    - "Yürüyüş sonrası düşük menzilli, iyi tolere edilen sciatic slider egzersizlerini kullanabilirsiniz."
+    - "Dorsifleksiyon çok provoke ediyorsa, ilk aşamada plantar fleksiyon ağırlıklı slider’larla çalışmak daha güvenlidir."
+  expectations:
+    - "Genellikle 48–96 saat içinde irritabilitede ve SLR açısında kademeli iyileşme beklenebilir."
+    - "Bazı günler dalgalanma normaldir; önemli olan genel trendin iyileşme yönünde olmasıdır."
+    - "Distal yayılımın azalması ve SLR’ın daha geç provoke olması, doğru yönde olduğunuzun klinik işaretlerindendir."
+
+outcomes:
+  primary:
+    - "SLR provokasyon açısında artış (aynı veya daha düşük ağrı seviyesinde)"
+    - "Distal ağrı/parestezi şiddetinde azalma"
+    - "Tibial bias pozisyonunun daha iyi tolere edilmesi"
+  secondary:
+    - "Walking tolerance artışı"
+    - "Distal parestezi epizotlarının sıklık ve süresinde azalma"
+    - "Hastanın hareket korkusunda (kinesiophobia) azalma"
+
+safety_notes:
+  - "Distal elektriklenme, yanma veya uyuşma belirgin artıyorsa doz yüksek veya yön yanlıştır."
+  - "Yeni motor kayıp, dengesizlik veya sfinkter bozukluğu gelişirse acil tıbbi değerlendirme gereklidir."
+  - "Aşırı agresif veya hızlı tensioner manevralarından kaçınılmalıdır; özellikle yüksek irritabilite geçmişi olan hastalarda."
+
+documentation:
+  required_fields:
+    - "Başlangıç SLR açısı ve semptom profili (tip, şiddet, dağılım)"
+    - "Dorsifleksiyon provokasyon şiddeti ve toleransı"
+    - "Slider ve mini-tensioner fazlarına verilen yanıt"
+    - "24 saatlik yanıt profili (artış/azalma, gece ağrısı)"
+    - "Hamstring vs. neural kaynaklı gerilme hissinin klinik ayrımı"
+
+audit_quality:
+  checkpoints:
+    - "Sciatic vs hamstring yükü doğru ayrılmış mı?"
+    - "Sliders yeterli süre ve doğru semptom penceresinde uygulanmış mı?"
+    - "Periferilizasyon ve irritabilite değişimleri düzenli olarak kaydedilmiş mi?"

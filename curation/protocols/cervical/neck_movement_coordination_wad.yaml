@@ -1,0 +1,197 @@
+id: neck_movement_coordination_wad.v1.3
+
+title: Cervical – Neck Pain with Movement Coordination Impairments (WAD Pattern)
+
+region: cervical
+phase: acute_or_subacute_or_chronic
+intended_user: physiotherapist
+
+metadata:
+  sources:
+    - APTA_CPG_2017_NeckPain
+    - APTA_CPG_2021_Update
+    - Sterling_WAD_Clinical_Guidelines
+    - Jull_Deep_Neck_Flexor_Training
+    - Psychosocial_FearAvoidance_Literature
+  evidence_level: "Moderate–Strong – APTA WAD kategorisi + DNF & koordinasyon egzersizleri için güçlü kanıt"
+  notes: >
+    Bu protokol, özellikle whiplash-associated disorders (WAD) sonrasında görülen
+    hareket koordinasyon bozuklukları, duyusal-motor kontrol kaybı, korku–kaçınma
+    davranışı ve persistan boyun ağrısı için tasarlanmıştır.
+    Mekanik mobilite kısıtlılığından çok; kontrol, stabilite, propriosepsiyon,
+    kas enduransı ve psikososyal faktörler ön plandadır.
+
+indications:
+  - Whiplash veya ani hızlanma–yavaşlama travması öyküsü
+  - Persistan boyun ağrısı (haftalar–aylar)
+  - Kafayı taşıma/uzun süre dik kalmada zorlanma
+  - Deep neck flexor (DNF) endurans zayıflığı
+  - Motor kontrol bozukluğu (ör: “boyun titrek, kontrolsüz hissettirme”)
+  - Head reposition error (joint position sense bozukluğu)
+  - Yüksek korku–kaçınma, hypervigilance veya ağrı katastrofizasyonu
+  - Hafif yaygın ağrı / baş ağrısı eşlik edebilir
+
+contraindications:
+  absolute:
+    - Akut kırık / instabilite (Canadian C-Spine Rule pozitif)
+    - Myelopati bulguları
+    - Şiddetli nörolojik defisit (motor, duyu, refleks)
+    - Vertebral arter / VBI bulguları (dizziness, diplopi, drop attacks, dysarthria, dysphagia)
+    - Akut ciddi travma (yüksek enerjili kaza, nörolojik bulgulu)
+  relative:
+    - Yüksek irritabilite (VAS 8–10)
+    - Şiddetli baş dönmesi / vestibüler komponent
+    - PTSD / ağır psikososyal yük (multidisipliner yaklaşım gerekebilir)
+
+decision_rules:
+  classification: movement_coordination_impairment_WAD
+  proceed_if:
+    - "Travma/whiplash öyküsü var"
+    - "Mobilite kısıtlılığından çok kontrol/endurance problemi baskın"
+    - "DNF testinde erken yorgunluk / kompansasyon"
+    - "Kafa pozisyonlama testlerinde hata artışı"
+  regress_if:
+    - "Egzersiz sonrası baş dönmesi, bulanık görme artıyorsa"
+    - "Nörolojik semptomlar (uyuşma, güçsüzlük) belirgin artıyorsa"
+    - "Ağrı uzun süreli flare-up ile tolere edilemez hâle geliyorsa"
+  combination:
+    - "Erken dönemde education + graded activity"
+    - "DNF + scapular stabilizasyon"
+    - "Gerekirse vestibüler/okülomotor eğitim"
+    - "Psikososyal modül (education, graded exposure)"
+
+session_goals:
+  - Boyun hareket koordinasyonunu ve stabilitesini artırmak
+  - DNF enduransını geliştirmek
+  - Kafayı taşıma toleransını artırmak
+  - Korku–kaçınma davranışını azaltmak
+  - Günlük aktivitelerde güvenli hareket algısını yeniden inşa etmek
+
+dose:
+  dnf_training:
+    items:
+      - "Craniocervical flexion (nod) – düşük yük"
+      - "DNF endurance hold (supine, blood pressure cuff opsiyonel)"
+    hold: "5–10 saniye"
+    reps: "8–12"
+    sets: "2–3"
+    freq_per_day: "1–2"
+    cues:
+      - "Hareket küçük, çeneyi öne itmeden"
+      - "Ön boyun kaslarını hafif aktif hisset, SCM/üst trapez kompansasyonunu azalt"
+
+  proprioception_training:
+    items:
+      - "Laser pointer ile hedefe geri dönüş (head reposition training)"
+      - "Gözler açık/kapalı küçük hareketler"
+    reps: "10–15"
+    sets: "1–2"
+    freq_per_day: "1"
+    notes: "Başlangıçta düşük hız ve küçük aralıklarla, sonra genişlet"
+
+  scapular_stabilization:
+    items:
+      - "Scapular setting"
+      - "Wall slide + serratus"
+      - "Row band egzersizleri"
+    reps: "10–15"
+    sets: "2–3"
+    freq_per_week: "3–5"
+
+  graded_activity:
+    examples:
+      - "Bilgisayar kullanımı süresini kademeli artırma"
+      - "Kısa yürüyüşler"
+      - "Araç kullanımı / bakış hareketleri"
+    principles:
+      - "Zamana göre değil toleransa göre değil, plana göre artış (time-contingent)"
+      - "Ağrı 0–4/10 aralığında kabul edilebilir"
+
+progression:
+  criteria:
+    - "DNF test süresi artıyor (yorgunluk gecikiyor)"
+    - "Kafayı taşıma toleransı artıyor"
+    - "Head reposition error azalıyor"
+    - "Korku–kaçınma skorları düşüyor"
+  progression_rules:
+    - "Kontrol iyi ise hareket amplitüdü ve hızını artır"
+    - "Koordinasyon bozuluyorsa seviyeyi bir adım geri al"
+    - "Psikolojik stres yüksek günlerde yük artışı sınırlı tutulur"
+
+steps:
+  - level: 1
+    name: "Early Phase – Education + Gentle Control"
+    items:
+      - "Ağrı-mekanizma eğitimi (threat azaltma)"
+      - "Craniocervical flexion (çok düşük yük)"
+      - "Nefes ve gevşeme"
+    notes: "Amaç güven inşa etmek, aşırı korumacı davranışı azaltmak"
+
+  - level: 2
+    name: "Coordination & Proprioception"
+    items:
+      - "DNF endurance + low-load coordination"
+      - "Head reposition training (laser/target)"
+      - "Hafif scapular stabilizasyon"
+
+  - level: 3
+    name: "Functional Strength & Endurance"
+    items:
+      - "Skapular kuvvetlendirme (row, wall slide, serratus punch)"
+      - "Boyun–thoracic entegre hareketler"
+      - "Postural endurance (oturma, çalışma toleransı)"
+
+  - level: 4
+    name: "Graded Exposure & Return to Activity"
+    items:
+      - "Araba kullanma, spor, iş aktivitelerine kademeli dönüş"
+      - "Task-specific drills (örn. uzun süre ekran kullanımı, baş üstü işler)"
+      - "Self-management planı"
+
+education:
+  key_points:
+    - "Whiplash sonrası ağrı sadece doku hasarı ile değil, sinir sistemi hassasiyeti ve hareket kontrolü ile ilgilidir."
+    - "Amaç; boynu yeniden güvenle kullanmayı, kas kontrolünü ve dayanıklılığı artırmaktır."
+    - "Küçük dozda, düzenli hareketler uzun vadede daha etkilidir."
+  self_care:
+    - "Gün içinde kısa, sık hareket araları"
+    - "Aşırı immobilizasyondan kaçınma (uzun süre boyunluk kullanmama – hekime danışarak)"
+    - "Uyku pozisyonu ayarlama (destekleyici yastık)"
+    - "Stres yönetimi ve nefes egzersizleri"
+
+  expectations:
+    - "İlk 2–4 hafta içinde güven ve kontrol hissinde artış"
+    - "4–8 hafta içinde fonksiyonel iyileşme"
+    - "Bazı günler alevlenme olabilir; bu her şeyin bozulduğu anlamına gelmez, yük yönetimi ile kontrol edilebilir."
+
+outcomes:
+  primary:
+    - "DNF endurance testi"
+    - "Pain NRS"
+    - "NDI (Neck Disability Index)"
+  secondary:
+    - "Head reposition error"
+    - "Korku–kaçınma / kineziofobi skorları"
+    - "Fonksiyonel aktivite toleransı"
+
+safety_notes:
+  - "Yeni ortaya çıkan veya artan nörolojik defisit → acil tıbbi değerlendirme"
+  - "Baş dönmesi, bulanık görme, konuşma bozukluğu, dengesizlik → VBI / nörolojik tarama ve sevk"
+  - "Egzersiz sonrası uzun süreli (24–48 saat) tolere edilemez kötüleşme varsa doz azaltılmalı"
+
+documentation:
+  required_fields:
+    - "Travma öyküsü (kaza tipi, hız, mekanizma)"
+    - "DNF test süresi ve kompansasyonlar"
+    - "Head reposition error ölçümü (varsa)"
+    - "Psikososyal durum (kısa ölçekler)"
+    - "Movement control gözlemleri"
+    - "Egzersiz yanıtı (hemen + 24 saat)"
+
+audit_quality:
+  checklists:
+    - "Canadian C-Spine Rule uygulandı mı / risk dışlandı mı?"
+    - "Myelopati ve VBI taraması yapıldı mı?"
+    - "DNF ve koordinasyon değerlendirmesi belgelenmiş mi?"
+    - "Psikososyal tarama (kısa ölçek veya klinik gözlem) not edildi mi?"
+    - "Graded exposure planı yazılı mı?"

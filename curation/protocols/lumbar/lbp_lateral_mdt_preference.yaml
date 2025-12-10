@@ -1,0 +1,298 @@
+id: lbp_lateral_mdt_preference.v1.3
+
+title: MDT – Pure Lateral Derangement (Lateral Shift + Lateral DP)
+
+region: lumbar
+
+phase: acute_or_subacute
+
+intended_user: physiotherapist
+
+# 🔹 Hasta-dostu özet (LLM’in cevap üretirken kullanacağı kısa özet)
+patient_facing_summary:
+  short_description_tr: >
+    Bu protokol, belde yan kayma (lateral shift) ve tek tarafa doğru yayılan bacak ağrısının
+    belirgin olduğu, öne/arkaya eğilme testleriyle net düzelme sağlanamayan ama yana doğru
+    gövde kaydırma (side-glide) ile rahatlama veya merkezileşme görülen tablolar içindir.
+  mechanism_tr: >
+    Yan kayma, omurganın ağrılı dokulardan kaçmak için aldığı mekanik bir pozisyondur.
+    Doğru yönde yapılan lateral düzeltme manevraları, disk ve sinir kökü üzerindeki baskıyı
+    azaltarak ağrının bacaktan bele doğru çekilmesine (merkezileşme) yardımcı olabilir.
+  safety_tr: >
+    Bu yaklaşım, ileri güç kaybı, idrar/büyük abdest kontrolünde bozulma, hızla artan
+    nörolojik bulgular gibi kırmızı bayraklar OLMAYAN durumlar için, fizyoterapist gözetiminde
+    kullanılmalıdır. Herhangi bir yeni uyuşma, güçsüzlük veya belirgin kötüleşme durumunda
+    egzersizler durdurulmalı ve hekim değerlendirmesi önceliklendirilmelidir.
+
+metadata:
+  sources:
+    - McKenzie_May_Vol1
+    - APTA_CPG_2021
+    - Hefford_2008
+    - Long_2004
+  evidence_level: "Moderate–High for MDT lateral derangement (consistent centralization outcomes)"
+  notes: >
+    Bu protokol, sagittal (extension/flexion) testlerinde belirsiz veya kötüleşen yanıt alınan,
+    fakat SGIS ile semptom azalımı/merkezileşme görülen hastalar içindir.
+    Özellikle: lumbar lateral shift, asymmetrical derangement, unilateral radicular symptoms,
+    below-knee radiation ve extension-provoked periferilizasyon paternlerinde kullanılır.
+    MDT’de 'pure lateral derangement' sagittal yönlerden önce düzeltilmelidir.
+
+indications:
+  - Lateral shift gözlemi (omuz-pelvis hizasında kayma)
+  - Unilateral veya asimetrik radiküler semptomlar
+  - SGIS ile semptom azalımı veya merkezileşme
+  - Sagittal extension ile periferilizasyon
+  - Diz altına inen unilateral radiküler ağrı
+  - Extension/flexion testlerinde tutarsız/kötü yanıt
+
+contraindications:
+  absolute:
+    - Progresif motor defisit
+    - Cauda equina bulguları
+    - Akut ciddi travma, tümör, enfeksiyon
+  relative:
+    - Şiddetli irritabilite (VAS 8–10)
+    - Fleksiyon + lateral bileşen kombinasyonlarında distale yayılım
+    - Yeni/artan uyuşma-parastezi
+    - İleri osteoporozda agresif lateral yüklemeler
+
+decision_rules:
+  mdt_direction: lateral
+  require_centralization: true
+  proceed_if:
+    - "SGIS testinde semptom azalımı veya proksimale çekilme"
+    - "Lateral shift düzeltme ile ağrı azalması"
+    - "Sagittal yüklemelerle kötüleşme (ext peripheralize)"
+  regress_if:
+    - "2–3 denemede periferilizasyon"
+    - "Overpressure ile distal semptom artışı"
+    - "24 saat rebound ağrı"
+  combination:
+    - "Lateral düzeltim tamamlanınca extension’a geçilebilir"
+    - "Radiküler ağrı yüksek irritabilite ise nöral glider ile kombine edilebilir"
+
+session_goals:
+  - Lateral shift düzeltimi (derangement reduction)
+  - Distal semptomları proksimale çekmek (centralization)
+  - Lateral bileşeni ortadan kaldırmak
+  - Sagittal düzleme güvenli geçiş
+
+dose:
+  sgis_correction:
+    reps: "8–12"
+    sets: "2–3"
+    freq_per_day: "4–6"
+    cues:
+      - "Kalça sabit; gövdeyi semptomun ters yönüne kaydır"
+      - "Ağrı 0–3/10 aralığında; distal yayılım yok"
+      - "Merkezileşme varsa aynı doz korunur"
+  self_sgis_home:
+    reps: "8–10"
+    freq_per_day: "3–5"
+    notes: "Evde kapı kenarı / duvar desteği ile uygulanabilir"
+  lateral_overpressure:
+    indications: "Merkezileşme minimal veya plateau"
+    provider_applied: true
+    reps: "6–8"
+    cues:
+      - "Terapi uzmanı gövdeyi daha derine yönlendirir"
+      - "Provokasyon distale inmiyorsa uygulanır"
+  progression:
+    criteria:
+      - "Lateral shift kayboluyor"
+      - "Semptomlar daha proksimal"
+      - "Ayakta duruş simetrisi düzeliyor"
+
+# 🔹 Cevap motoru için blok bazlı egzersiz yapısı
+exercise_blocks:
+  - id: block1_shift_correction_standing
+    label: "Lateral shift düzeltme – ayakta (SGIS)"
+    level: 1
+    context: "Klinikte ilk faz; yan kaymanın mekanik olarak düzeltilmesi"
+    exercises:
+      - name: "Standing SGIS – duvar destekli"
+        code: "SGIS_standing_wall"
+        start_position: >
+          Hasta ayakta, yan tarafı duvara dönük; ayaklar omuz genişliğinde, dizler hafif gevşek.
+        movement: >
+          Kalça duvara yakın tutulurken gövde, semptomun TERS yönüne doğru kaydırılır.
+          Her tekrarın sonunda kısa bir süre beklenir, sonra nötr pozisyona dönülür.
+        dosage:
+          reps: 8-12
+          sets: 2-3
+          frequency_per_day: 4-6
+        normal_sensation: >
+          Bel bölgesinde lokal dolgunluk/gerilme ve bacaktan bele doğru çekilme (merkezileşme)
+          hissi tolere edilebilir.
+        stop_criteria:
+          - "Ağrının yeni bir alana yayılması (özellikle bacakta aşağıya doğru)"
+          - "Uyuşma veya karıncalanmada belirgin artış"
+          - "Her tekrar sonrasında ağrının kalıcı olarak kötüleşmesi"
+        notes: >
+          Merkezileşme gözleniyorsa bu blok, ilk 24–72 saatte tedavinin ana bileşeni olabilir.
+
+  - id: block2_shift_correction_overpressure
+    label: "SGIS + overpressure"
+    level: 2
+    context: "Klinisyen kontrollü; merkezileşme var ama plateau söz konusu"
+    exercises:
+      - name: "SGIS with therapist overpressure"
+        code: "SGIS_OP_clinic"
+        start_position: >
+          Hasta ayakta veya destekli; klinisyen pelvis ve gövde üzerine konumlanır.
+        movement: >
+          Hasta kendi aktif kaydırma hareketini yaparken, klinisyen aynı yöne hafif–orta
+          düzey overpressure uygular.
+        dosage:
+          reps: 6-8
+          sets: 1-2
+          frequency_per_day: "Sadece klinik seans içinde"
+        normal_sensation: >
+          Lokal basınç ve kısa süreli yoğunlaşan bel ağrısının, hareket sonrası azalarak
+          bele doğru çekilmesi beklenebilir.
+        stop_criteria:
+          - "Tekrarlarla bacakta distale yayılan yeni ağrı"
+          - "Seans sonrasında 24 saatten uzun süren belirgin kötüleşme"
+        notes: >
+          Yalnızca klinisyen gözetiminde, nörolojik muayene normal ve distal provokasyon yokken uygulanmalıdır.
+
+  - id: block3_lateral_to_sagittal
+    label: "Lateral → sagittal geçiş"
+    level: 3
+    context: "Lateral bileşen düzeldikten sonra sagittal DP test fazı"
+    exercises:
+      - name: "REIL (press-up) – lateral düzeltim sonrası"
+        code: "REIL_post_lateral"
+        start_position: >
+          Hasta yüzüstü, eller omuz altında; pelvis nötr, bacaklar rahat.
+        movement: >
+          Hasta kollarını kullanarak gövdesini yukarı kaldırır, pelvis yatakta kalır.
+          Hareketin sonunda birkaç saniye beklenir, sonra kontrollü geri dönülür.
+        dosage:
+          reps: 8-10
+          sets: 2-3
+          frequency_per_day: 3-5
+        normal_sensation: >
+          Bel bölgesinde lokal dolgunluk ve hafif gerilme; bacaktan bele doğru çekilme varsa bu genelde
+          pozitif yanıt olarak yorumlanır.
+        stop_criteria:
+          - "Her tekrar ile bacakta distale inen yeni ağrı"
+          - "Merkezileşmenin kaybolup periferilizasyonun başlaması"
+        notes: >
+          Lateral bileşen düzelmeden veya shift devam ederken agresif REIL önerilmez.
+
+  - id: block4_functional_stability
+    label: "Fonksiyonel lateral kontrol + core stabilizasyon"
+    level: 4
+    context: "Ağrının azaldığı, shiftin düzeldiği geç faz"
+    exercises:
+      - name: "Yürüyüşte simetri + tempo"
+        code: "gait_symmetry"
+        start_position: "Doğal ayakta duruş, simetrik yük dağılımı."
+        movement: >
+          Kısa–orta mesafeli yürüyüşlerde adım uzunluğu ve gövde simetrisi izlenir.
+          Gerekirse metronom veya tempo rehberi kullanılabilir.
+        dosage:
+          duration_minutes: 5-15
+          frequency_per_day: 1-2
+        normal_sensation: "Hafif yorgunluk ve kas aktivasyonu; keskin ağrı beklenmez."
+        stop_criteria:
+          - "Tek taraflı bacak ağrısının tekrar belirginleşmesi"
+      - name: "Hip-hinge + frontal plane core"
+        code: "hip_hinge_side_control"
+        start_position: >
+          Ayakta, ayaklar omuz genişliğinde; dizler hafif bükülü, gövde nötr.
+        movement: >
+          Kalça menteşe hareketi ile öne–arkaya yük transferi; zamanla frontal düzlemde
+          yan yük transferi (weight shift) eklenir.
+        dosage:
+          reps: 8-12
+          sets: 2-3
+          frequency_per_week: 3
+        normal_sensation: "Kalça çevresi ve gövdede kas aktivasyonu; keskin sinir ağrısı beklenmez."
+        stop_criteria:
+          - "Bel veya bacağa ani, keskin ağrı yayılması"
+
+steps:
+  - level: 1
+    name: "Lateral Shift Correction (Standing)"
+    items:
+      - "Hasta semptomun ters yönüne doğru kaydırılır"
+      - "8–12 tekrar × 2–3 set"
+      - "Dönüşte kısa nötr bekleme"
+    progress_if:
+      - "SGIS ile semptom azalımı"
+      - "Shift görsel olarak azalıyor"
+    regress_if:
+      - "Periferilizasyon"
+  - level: 2
+    name: "SGIS with Overpressure"
+    items:
+      - "Terapi uzmanı gövdeye lateral overpressure uygular"
+      - "6–8 tekrar"
+      - "Merkezileşme varsa ilerlet"
+  - level: 3
+    name: "Lateral → Sagittal Transition"
+    items:
+      - "Lateral bileşen düzeldikten sonra REIL denenir"
+      - "Extension merkezileştiriyorsa extension DP’ye geçilir"
+    regress_if:
+      - "Extension periferilize ediyorsa yeniden lateral düzeltime dön"
+  - level: 4
+    name: "Functional Lateral Mobility + Stability"
+    items:
+      - "Yürüyüşte simetri kontrolü"
+      - "Stair negotiation + hip-hinge"
+      - "Core–frontal plane stabilizasyon egzersizleri"
+
+progression_rules:
+  - "Lateral bileşen tamamen düzelmeden sagittal yüklemelere geçilmez"
+  - "Merkezileşme olmazsa yön testi tekrar edilir"
+  - "Wrong direction riski: periferilizasyon varsa anında durdur"
+  - "Overpressure sadece distal semptom yoksa uygulanır"
+  - "Lateral düzeltim sonrası extension toleransı tekrar test edilir"
+
+education:
+  key_points:
+    - "Lateral shift, omurganın mekanik bir kaçış pozisyonudur; düzeltildiğinde sinir kökü üzerindeki baskı azalır"
+    - "Distal semptom azalımı doğru yönde olduğun anlamına gelir"
+    - "0–3/10 pencere kuralı"
+  self_care:
+    - "Ayakta simetri kontrolü"
+    - "Uzun süre eğik postürde kalmamak"
+  expectations:
+    - "Shift düzeltmesi genelde hızlı cevap verir (24–72 saat)"
+    - "Sagittale geçiş adım adım yapılır"
+
+outcomes:
+  primary:
+    - "Merkezileşme"
+    - "Lateral shift görünür düzeltimi"
+    - "NRS değişimi (MCID ≥2)"
+  secondary:
+    - "ODI değişimi"
+    - "Yürüme/oturma toleransı"
+    - "Simetrik duruş süresi"
+
+safety_notes:
+  - "Her seansta motor/duyu/refleks taraması"
+  - "Distal parestezi artışı → yanlış yön"
+  - "Yeni motor kayıp, saddle anestezi → acil sevk"
+  - "Overpressure sadece güvenliyse"
+
+documentation:
+  required_fields:
+    - "Lateral shift başlangıç (foto veya metin)"
+    - "SGIS yanıtı"
+    - "Centralization kaydı"
+    - "Overpressure uygulanıp uygulanmadığı"
+    - "Sagittal geçiş yanıtı"
+    - "24s rebound eşikleri"
+
+audit_quality:
+  checkpoints:
+    - "Lateral bileşen ilk 72 saatte izlendi mi?"
+    - "SGIS yanıtı kaydedildi mi?"
+    - "Periferilizasyon kontrol edildi mi?"
+    - "Sagittale geçiş doğru zamanda yapıldı mı?"

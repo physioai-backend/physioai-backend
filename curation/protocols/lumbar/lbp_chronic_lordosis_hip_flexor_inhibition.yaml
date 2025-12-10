@@ -1,0 +1,203 @@
+id: lbp_chronic_lordosis_hip_flexor_inhibition.v1.3
+
+title: Chronic Anterior Tilt – Hip Flexor Dominance – Lordotic Extension Control
+
+region: lumbar
+phase: chronic_or_subacute
+intended_user: physiotherapist
+
+metadata:
+  sources:
+    - APTA_CPG_2021
+    - O’Sullivan_LowBackPain_Model
+    - Shirley_Sahrmann_MovementImpairmentSyndromes
+    - Liebenson_RehabProtocol
+    - DNS_Prague_School
+  evidence_level: "Moderate evidence for motor control & hip flexor inhibition–based rehab"
+  notes: >
+    Bu protokol, lordotik duruş, anterior pelvic tilt, hip flexor dominansı (iliopsoas),
+    paraspinal overactivity, inhibe gluteal patern ve uzun yürüyüş–ayakta duruşla
+    artan bel ağrısı olan hastalar için tasarlanmıştır.
+
+indications:
+  - "Bel kavsi artmış (lordosis belirgin)"
+  - "Anterior pelvic tilt"
+  - "Karın aktivasyonu zayıf / yok"
+  - "Transvers abdominis–diaphragm koordinasyonu bozuk"
+  - "İliopsoas/rectus femoris sıkı"
+  - "Gluteus maximus inhibisyonu"
+  - "Ayakta durunca ve yürüyünce ağrı artıyor"
+  - "Hip hingede bel devreye giriyor"
+
+contraindications:
+  absolute:
+    - "Şiddetli radiküler ağrı"
+    - "Motor kayıp"
+    - "Akut directional preference"
+  relative:
+    - "Aşırı ağrı irritabilitesi (VAS 7+)"
+    - "Aktif sinir gerilimi"
+
+decision_rules:
+  classification: hip_flexor_dominance
+  require_centralization: false
+
+  proceed_if:
+    - "Anterior tilt belirgin"
+    - "Lordotik postür"
+    - "Gluteus zayıf"
+    - "Hip flexor gergin"
+    - "Yürüyüş/ayakta artan ağrı"
+    - "Hinge bozuk"
+
+  regress_if:
+    - "Extension ile ağrı belirgin artıyorsa"
+    - "Yeni sinir semptomu başlarsa"
+    - "Q L spazmı tetiklenirse"
+
+tests:
+  postural:
+    - "Anterior pelvic tilt ölçümü"
+    - "Rib flare değerlendirmesi"
+    - "Lumbar extension kontrol testi"
+    - "Prone hip extension movement analysis"
+
+  muscle_length:
+    - "Thomas Test (iliopsoas/rektus)"
+    - "Ely test (rectus femoris)"
+    - "Hamstring uzunluk testi"
+
+  motor_control:
+    - "Hip hinge şekli"
+    - "Bridge aktivasyon paterni"
+    - "Side plank 10 sn testi"
+    - "Dead bug anti-extension"
+
+session_goals:
+  - "Anterior pelvic tilt azaltmak"
+  - "İliopsoas dominansını kırmak"
+  - "Gluteus aktivasyonunu geri kazandırmak"
+  - "Bel yerine kalça kullanımını otomatikleştirmek"
+  - "Aşırı lordozu normalize etmek"
+
+dose:
+  hip_flexor_inhibition:
+    items:
+      - "Psoas release (manual / ball)"
+      - "Thomas stretch"
+      - "Half-kneeling hip flexor stretch"
+    reps: "20–30 sn"
+    sets: "2–3"
+    cues:
+      - "Bel boşluğunu artırma"
+      - "Rib flare kapanmalı"
+
+  glute_activation:
+    items:
+      - "Glute bridge (posterior tilt ile)"
+      - "Sidelying hip abduction (pure glute med pattern)"
+      - "Quadruped hip extension"
+    notes: "Bel devreye girerse regres et"
+    reps: "10–15"
+    sets: "2–3"
+
+  core_anti_extension:
+    items:
+      - "Dead bug"
+      - "Bear position hold (DNS)"
+      - "Pallof press (anti-extension)"
+    reps: "6–10"
+    sets: "2–3"
+
+  hinge_retraining:
+    items:
+      - "Dowel hip hinge"
+      - "Wall hip hinge"
+      - "Hip-dominant Romanian hinge"
+    cues:
+      - "Göğüs kafesi iç–aşağı"
+      - "Kalçayı geriye gönder"
+      - "Bel boşluğunu artırma"
+
+progression:
+  criteria:
+    - "Anterior tilt azalıyor"
+    - "Gluteus aktif"
+    - "Hinge pattern temiz"
+    - "Hip flexor gerginliği azalıyor"
+    - "Uzun yürüyüşte ağrı daha geç ortaya çıkıyor"
+
+  redflags:
+    - "Extension ile keskin ağrı"
+    - "QL spazmı tetiklenmesi"
+    - "Yeni nörolojik semptom"
+
+steps:
+  - level: 1
+    name: "Inhibition Phase"
+    items:
+      - "Psoas release"
+      - "Rectus femoris inhibition"
+      - "Breathing + rib down control"
+
+  - level: 2
+    name: "Activation Phase"
+    items:
+      - "Glute bridge (posterior tilt)"
+      - "Pure hip abduction pattern"
+      - "Dead bug anti-extension"
+
+  - level: 3
+    name: "Movement Retraining"
+    items:
+      - "Hinge education"
+      - "Squat pattern correction"
+      - "Step-up glute pattern"
+
+  - level: 4
+    name: "Functional Integration"
+    items:
+      - "Gait retraining"
+      - "Single-leg hip stability"
+      - "Load tolerance training"
+
+education:
+  key_points:
+    - "Bel ağrısının nedeni aşırı lordoz + hip flexor sıkılığıdır"
+    - "Gluteal inhibisyon lordozu artırır"
+    - "Bel kaslarını değil kalçayı devreye almak gerekir"
+    - "Rib flare → belde aşırı kavse neden olur"
+
+  self_care:
+    - "Gün içinde rib control"
+    - "Otururken pelvis nötral"
+    - "Uzun süreli ayakta durmada posterior tilt mini düzeltmeleri"
+    - "Yürürken kalça extension’u aktif tut"
+
+  expectations:
+    - "2 haftada yürüyüş rahatlar"
+    - "4–6 haftada lordoz kontrolü gelişir"
+    - "Glute–core koordinasyonu artar"
+
+outcomes:
+  primary:
+    - "Anterior pelvic tilt açısı"
+    - "Thomas test gelişimi"
+    - "Hinge kalitesi"
+
+  secondary:
+    - "Gluteal aktivasyon"
+    - "Core anti-extension kontrolü"
+
+safety_notes:
+  - "Bel extension ile ağrı artarsa progression durdur"
+  - "Her zaman rib–pelvis bağlantısını koru"
+  - "Glute yerine bel devreye giriyorsa regres et"
+
+documentation:
+  required_fields:
+    - "Pelvic tilt ölçümü"
+    - "Thomas/Ely testi"
+    - "Hinge analizi"
+    - "Gluteus aktivasyonu"
+    - "Core kontrol testi"

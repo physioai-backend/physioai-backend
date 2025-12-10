@@ -1,0 +1,1275 @@
+{
+  "version": "1.1 - Optimized",
+  "language": "tr",
+
+  "intents": {
+    "triage": {
+  "description": "Acil / kirmizi bayrakli durumlar. Program olusturma, sadece uyari.",
+  "routes": [
+    {
+      "id": "triage_red_flags_lbp",
+      "region": "lumbar",
+      "phase": "any",
+      "keywords_any": [
+        "idrarimi tutamiyorum",
+        "idrarimi de tutamiyorum",
+        "idrar kaciriyorum",
+        "idrarimi yapamiyorum",
+        "buyuk abdestimi tutamiyorum",
+        "buyuk abdestimi yapamiyorum",
+
+        "bacaklarimda gucsuzluk",
+        "iki bacakta gucsuzluk",
+        "iki bacagimda gucsuzluk",
+        "bacaklarimda gucsuzluk basladi",
+        "yuruyemiyorum",
+        "bacagimda ani guc kaybi",
+        "ayakta ani guc kaybi",
+        "aniden dustum",
+
+        "yuksek ates",
+        "gece terlemesi",
+        "gece agrisi",
+        "gece uykudan uyandiran agri",
+        "kilo kaybi",
+        "kanser gecmisim var",
+        "kanser hastasiyim",
+        "enfeksiyon",
+        "iltihapli romatizma",
+
+        "siddetli travma",
+        "kaza gecirdim",
+        "trafik kazasi",
+        "dustum belim kirildi"
+      ],
+      "exclude_keywords": [],
+      "examples": [
+        "Son gunlerde idrarimi tutamiyorum, bel agrim da var.",
+        "Iki bacagimda da gucsuzluk basladi ve yuruyemiyorum.",
+        "Gece uykudan uyandiran bel agrim ve kilo kaybim var."
+      ],
+      "action": "halt_program_and_show_medical_warning",
+      "priority": 100
+    },
+    {
+      "id": "triage_red_flags_csp",
+      "region": "cervical",
+      "phase": "any",
+      "keywords_any": [
+        "iki kolumda gucsuzluk",
+        "ellerimde gucsuzluk",
+        "ellerimde beceriksizlik",
+        "ince hareketleri yapamiyorum",
+        "yururken sendeleme",
+        "denge kaybi",
+
+        "idrarimi tutamiyorum",
+        "buyuk abdestimi tutamiyorum",
+
+        "ani gelisen siddetli bas agrisi",
+        "ani gelisen cok siddetli bas agrisi",
+        "en siddetli bas agrisi",
+        "hayatimda hissettigim en siddetli bas agrisi",
+        "hayatimdaki en siddetli bas agrisi",
+
+        "cift goruyorum",
+        "konusmam bozuldu",
+        "yuzumde kayma",
+        "kolumda yuzumde ani guc kaybi",
+
+        "trafik kazasi sonrasi boyun agrisi ve kolda gucsuzluk",
+        "boynumu oynatamiyorum ve kollarimda gucsuzluk var"
+      ],
+      "exclude_keywords": [],
+      "examples": [
+        "Boynum agriyor ama asil problem iki kolumda gucsuzluk ve dengesizlik var.",
+        "Son gunlerde ellerimde ince hareketleri yapamiyorum, yururken sendeleme var.",
+        "Ani gelisen cok siddetli bas agrim ve boyun agrim oldu."
+      ],
+      "action": "halt_program_and_show_medical_warning",
+      "priority": 100
+    }
+  ]
+},
+
+    "program": {
+      "description": "Klinik protokole yonlenen, egzersiz programi isteyen sorular.",
+      "routes": [
+        {
+  "id": "lbp_radicular_high_irritability",
+  "protocol_id": "lbp_radicular_high_irritability.v1.3",
+  "region": "lumbar",
+  "phase": "acute_high_irritability",
+  "keywords_any": [
+    "bel fitigi",
+    "bel fitigim",
+    "siyatik",
+    "siyatik agrisi",
+    "bacaga vuran agri",
+    "bacagima vuran agri",
+    "ayaga vuran agri",
+    "dizimin altina inen agri",
+    "dizimin altina kadar inen agri",
+    "ayagima inen agri",
+    "ayagima kadar inen agri",
+    "baldirimda yanma",
+    "baldirimda elektrik carpmasi gibi",
+    "bacakta elektrik carpmasi gibi",
+    "bacakta yanici agri",
+    "bacakta ignelenme",
+    "bacakta karincalanma",
+    "bacakta uyusma"
+  ],
+  "keywords_must_one": [
+    "cok siddetli",
+    "dayanilmaz",
+    "gece uykudan uyandiriyor",
+    "gece uyandiriyor",
+    "dinlenince de gecmiyor",
+    "hic gecmiyor",
+    "dinlenince de azalmiyor"
+  ],
+  "exclude_keywords": [
+    "idrarimi tutamiyorum",
+    "idrar kaciriyorum",
+    "buyuk abdestimi tutamiyorum",
+    "iki bacakta gucsuzluk",
+    "iki bacagimda gucsuzluk"
+  ],
+  "examples": [
+    "Bel fitigim var, bacagima vuran cok siddetli bir agri var, gece uykudan uyandiriyor.",
+    "Siyatik agrim dayanilmaz, dinlenince de hic gecmiyor.",
+    "Dizimin altina ve ayagima kadar inen elektrik carpmasi gibi agri var, oturunca yatinca da hic azalmiyor."
+  ],
+  "priority": 95
+},
+
+{
+  "id": "lbp_radicular_noi_glider_route",
+  "protocol_id": "lbp_radicular_noi_glider.v1.3",
+  "region": "lumbar",
+  "phase": "subacute_or_chronic_radicular",
+  "keywords_any": [
+    "belimden kalcaya inen agri",
+    "belimden kalcaya sonra dize inen agri",
+    "belimden kalcaya oradan da dizimin altina kadar inen agri",
+    "belimden bacaga inen agri",
+    "belimden bacagima dogru inen agri",
+    "kalcadan bacaga inen",
+    "kalcadan dize inen",
+    "kalcadan dize ve ayaga kadar inen",
+    "dizimin altina kadar inen agri",
+    "dizimin altina kadar inen yanici bir agri",
+    "baldirima inen agri",
+    "ayagima inen agri",
+    "ayagima kadar inen agri",
+
+    "bacakta yanici agri",
+    "bacakta yanma",
+    "bacakta ignelenme",
+    "bacakta karincalanma",
+    "bacakta uyusma",
+    "ayagimda yanma",
+    "ayagimda uyusma",
+    "ayagimda karincalanma",
+    "yanici agri",
+    "elektrik carpmasi gibi agri",
+    "siyatik tarzi agri",
+
+    "yuruyunce hafifliyor",
+    "yuruyunce hafifleyebiliyor",
+    "yuruyunce biraz rahatliyor",
+    "hareket edince rahatliyor",
+    "pozisyon degistirince rahatliyor"
+  ],
+  "keywords_must_one": [
+    "bacak",
+    "bacagim",
+    "bacagima",
+    "baldirim",
+    "dizimin altina",
+    "ayagima",
+    "ayakta uyusma",
+    "siyatik",
+    "yuruyunce hafifliyor",
+    "yuruyunce hafifleyebiliyor",
+    "yuruyunce biraz rahatliyor"
+  ],
+  "exclude_keywords": [
+    "idrarimi tutamiyorum",
+    "idrar kaciriyorum",
+    "buyuk abdestimi tutamiyorum",
+    "iki bacakta gucsuzluk",
+    "iki bacagimda gucsuzluk",
+    "gece uykudan uyandiran agri",
+    "dinlenince de gecmiyor"  
+	],
+	
+  "examples": [
+    "Belimden kalcaya, oradan da dizimin altina kadar inen yanici bir agri var, bazen ayagimda uyusma karincalanma oluyor ama yuruyunce hafifleyebiliyor.",
+    "Kalcadan dize ve ayaga kadar inen siyatik tarzi bir agri var, biraz hareket edince rahatliyor.",
+    "Baldirima ve ayagima dogru inen yanma ve karincalanma var, pozisyon degistirince biraz hafifliyor."
+  ],
+  "priority": 90
+},
+
+{
+  "id": "lbp_neural_tension_slr_route",
+  "protocol_id": "lbp_neural_tension_slr.v1.3",
+  "region": "lumbar",
+  "phase": "any",
+  "keywords_any": [
+    "slr",
+    "slr testi",
+    "straight leg raise",
+    "duz bacak kaldirma",
+    "yatarak bacak kaldirma",
+    "sirtustu yatarken bacagimi kaldirinca",
+    "sirtustu yatip bacagimi kaldirinca",
+    "bacak sinir germe testi",
+    "kalcadan dize dogru cekilme",
+    "baldir arkasinda",
+    "baldir arkasinda sinir gerilmesi",
+    "bacak arkasinda",
+    "arka bacak",
+    "arka uyluk",
+    "uyluk arka",
+    "elektrik carpmasi gibi",
+    "yanma",
+    "yakici agri",
+    "ignelenme",
+    "karincalanma",
+    "uyusma",
+    "sinir gerilmesi gibi",
+    "cekilme hissi",
+    "siyatik tarzi",
+    "sinir agrisi"
+  ],
+  "keywords_must_one": [
+    "slr",
+    "straight leg raise",
+    "duz bacak kaldirma",
+    "yatarak bacak kaldirma",
+    "sirtustu",
+    "yatarak"
+  ],
+  "exclude_keywords": [
+    "oturup",
+    "otururken",
+    "sandalyede",
+    "slump"
+  ],
+  "examples": [
+    "Sirtustu yatinca bacagimi duz kaldirdigimda, bacak arkasinda sinir gerilmesi gibi cekilme oluyor.",
+    "Yatarak bacagimi kaldirinca baldir arkasinda elektrik carpmasi gibi bir agri oluyor.",
+    "Duz bacak kaldirma testinde kalcadan dize dogru cekilme hissediyorum."
+  ],
+  "priority": 79
+},
+
+{
+  "id": "lbp_neural_tension_slump_route",
+  "protocol_id": "lbp_neural_tension_slump.v1.3",
+  "region": "lumbar",
+  "phase": "any",
+  "keywords_any": [
+    "slump",
+    "slump testi",
+    "oturup one egilince bacak arkasinda cekilme",
+    "otururken one egilince bacak arkasinda cekilme",
+    "otururken belimi ve basimi one egince bacak arkasinda cekilme",
+    "baldir arkasinda sinir gerilmesi",
+    "baldir arkasinda",
+    "arka bacak",
+    "arka uyluk",
+    "bacak arkasinda",
+    "uyluk arka",
+    "uyluk arka ust",
+    "uyluk arka ust bolgede agri",
+    "elektrik carpmasi gibi",
+    "yanma",
+    "yakici agri",
+    "ignelenme",
+    "karincalanma",
+    "uyusma",
+    "sinir gerilmesi gibi",
+    "cekilme hissi",
+    "siyatik tarzi",
+    "sinir agrisi",
+    "sanki kablo cekiliyormus gibi"
+  ],
+  "keywords_must_one": [
+    "oturup",
+    "otururken",
+    "sandalyede oturup",
+    "oturup one egilince",
+    "otururken one egilince",
+    "slump"
+  ],
+  "exclude_keywords": [
+    "kalca altinda",
+    "kalcamin altinda",
+    "oturunca kalcamin altinda",
+    "oturunca kalca altinda",
+    "iskial",
+    "yuruyunce bacaklarim yaniyor",
+    "yururken bacaklarda yanma",
+    "yuruyunce artiyor",
+    "one egilince rahatliyor"
+  ],
+  "examples": [
+    "Oturup basimi ve belimi one egince bacak arkasinda sinir gerilmesi gibi cekilme oluyor.",
+    "Sandalyede one egilince baldir arkasinda elektrik carpmasi gibi bir cekilme hissediyorum.",
+    "Otururken belimi ve boynumu one egince arka bacakta sinir gerilmesi gibi bir aci oluyor."
+  ],
+  "priority": 80
+},
+
+{
+  "id": "lbp_neural_tension_femoral_route",
+  "protocol_id": "lbp_neural_tension_femoral.v1.3",
+  "region": "lumbar",
+  "phase": "any",
+  "keywords_any": [
+    "femoral sinir gerilme testi",
+    "femoral sinir germe testi",
+    "yuzustuyken dizimi buktugumde uyluk on yuzunde cekilme",
+    "yuzustu yatip dizi buktugumde on uylukta yanma",
+    "yuzustu yatip dizimi buktugumde on uylukta yanma",
+    "on uyluk",
+    "uylugun on kismi",
+    "uyluk on yuzunde yanma",
+    "uyluk on yuzunde cekilme",
+    "diz on tarafinda yanma",
+    "kasigin ustunde yanma",
+    "yanma",
+    "yakici agri",
+    "ignelenme",
+    "karincalanma",
+    "uyusma",
+    "sinir gerilmesi gibi"
+  ],
+  "keywords_must_one": [
+    "on uyluk",
+    "uyluk on",
+    "uyluk on yuzunde",
+    "diz on tarafinda",
+    "kasigin ustunde",
+    "femoral"
+  ],
+  "exclude_keywords": [
+    "oturup",
+    "otururken",
+    "sandalyede",
+    "slump"
+  ],
+  "examples": [
+    "Yuzustu yatip dizimi buktugumde on uylukta yanma ve cekilme oluyor.",
+    "Femoral sinir germe testinde uyluk on yuzunde elektriklenme hissediyorum.",
+    "Yuzustu pozisyonda dizi buktukce kasik ve uyluk on kisminda yanma artiyor."
+  ],
+  "priority": 78
+},
+
+{
+  "id": "piriformis_gluteal_sciatic_entrapment_route",
+  "protocol_id": "piriformis_gluteal_sciatic_entrapment.v1.0",
+  "region": "lumbopelvic_sij",
+  "phase": "subacute_or_chronic_radicular",
+  "keywords_any": [
+    "piriformis sendromu",
+    "piriformis",
+    "kalca arkasinda agri",
+    "kalcamin arkasinda agri",
+    "makat bolgesinde agri",
+    "makat bolgesinden bacaga vuran agri",
+    "kalca arkasi ve bacak arkasinda agri",
+    "oturunca kalca arkasinda agri",
+    "oturunca kalca arkasi ve bacak arkasinda agri",
+    "uzun sure oturunca kalca ve bacak arkasinda agri",
+    "cuzdanin uzerinde oturunca agri",
+    "cuzdanin uzerine oturunca agri",
+    "cuzdan sendromu",
+    "uzun sure oturunca kalcamin arkasinda ve bacak arkasinda agri",
+    "kalca arkasindan bacaga vuran agri",
+    "oturunca uyluk arkasina vuran agri",
+    "gluteal siyatik sikisiklik",
+    "gluteal sinir sikismasi"
+  ],
+  "keywords_must_one": [
+    "kalca arkasinda",
+    "kalca arkasi",
+    "makat bolgesi",
+    "makat bolgesinden",
+    "oturunca",
+    "otururken",
+    "cuzdanin uzerinde",
+    "piriformis"
+  ],
+  "exclude_keywords": [
+    "kanal darligi",
+    "spinal stenoz",
+    "yururken kotulesiyor oturunca rahatliyorum",
+    "idrarimi tutamiyorum",
+    "idrar kaciriyorum",
+    "buyuk abdestimi tutamiyorum"
+  ],
+  "examples": [
+    "Uzun sure cuzdanin uzerinde oturunca makat bolgesinden uyluk arkasina dogru vuran bir agri oluyor, kalkip yuruyunce biraz rahatliyor.",
+    "Uzun sure oturunca kalcamin arkasinda ve bacak arkasinda agri oluyor, piriformis sendromu olabilir dediler.",
+    "Makat bolgesinden bacagima dogru vuran bir agri var, en cok otururken artiyor."
+  ],
+  "priority": 71
+},
+{
+  "id": "lbp_proximal_hamstring_tendinopathy_route",
+  "protocol_id": "proximal_hamstring_tendinopathy.v1.0",
+  "region": "lumbopelvic_sij",
+  "phase": "chronic_or_subacute",
+  "keywords_any": [
+    "oturunca kalcamda agri",
+    "kalca altinda agri",
+    "iskial agri",
+    "oturunca iskial",
+    "oturunca tuber ischiadicum ustunde",
+    "kalca altindaki kemikte agri",
+    "uzun sure oturunca kalca altimda agri",
+    "hamstring orijininde agri",
+    "hamstring tendon agrisi",
+    "uyluk arka ust bolgesinde agri",
+    "uyluk arka ustte agri",
+    "esnetince arka uylukta aci",
+    "hamstring esnetince aci",
+    "kosarken arka uylukta agri",
+    "sprint yaparken arka uylukta agri",
+    "hamstring yukari bolgede agri"
+  ],
+  "keywords_must_one": [
+    "oturunca",
+    "otururken",
+    "kalca altinda",
+    "iskial",
+    "hamstring orijin"
+  ],
+  "exclude_keywords": [
+    "bacagima iniyor",
+    "siyatik",
+    "kanal darligi",
+    "slump testi",
+    "slr"
+  ],
+  "examples": [
+    "Uzun sure sert sandalyede oturunca kalca altinda iskial kemik uzerinde agri oluyor.",
+    "Hamstring esnetirken arka uyluk ust bolgede aci hissediyorum.",
+    "Kosarken kalcaya yakin arka uylukta agri basliyor, oturunca artiyor."
+  ],
+  "priority": 70
+},
+
+{
+  "id": "lbp_glute_med_tendinopathy_route",
+  "protocol_id": "glute_med_tendinopathy.v1.0",
+  "region": "lumbopelvic_sij",
+  "phase": "subacute_or_chronic",
+  "keywords_any": [
+    "geceleri yan yatiyorum",
+    "yana yatinca kalcam agriyor",
+    "yan yattigimda kalca yan tarafim agriyor",
+    "kalca yan tarafinda agri",
+    "trokanter agrisi",
+    "lateral kalca agri",
+    "kalcanin yaninda agri",
+    "glute med",
+    "gluteus medius",
+    "kalca yan kas",
+    "tek bacaga yuklenince agri",
+    "tek bacak uzerinde durunca agri",
+    "merdiven cikarken kalca yan tarafinda agri",
+    "yururken kalcam bir tarafa dusuyor gibi"
+  ],
+  "keywords_must_one": [
+    "kalca yan",
+    "kalcam yan",
+    "kalcanin yan",
+    "yana yatinca",
+    "yan yattigimda",
+    "tek bacak",
+    "tek bacagi"
+  ],
+  "exclude_keywords": [
+    "baldir",
+    "bacak arkasina iniyor",
+    "bacagima iniyor",
+    "siyatik",
+    "kasik agrisi",
+    "kalca eklemi icinde kilitlenme"
+  ],
+  "examples": [
+    "Geceleri sag yana yatinca sag kalcamin yan tarafi cok agriyor.",
+    "Tek bacak uzerinde durunca kalca yan tarafinda agri oluyor.",
+    "Yururken kalcam bir tarafa dusuyor gibi hissediyorum."
+  ],
+  "priority": 69
+},
+
+{
+  "id": "ql_glute_med_sij_diff_route",
+  "protocol_id": "ql_glute_med_sij_diff.v1.3",
+  "region": "lumbopelvic_sij",
+  "phase": "subacute_or_chronic",
+  "keywords_any": [
+    "belimin yan tarafinda agri",
+    "bel yan tarafinda agri",
+    "lateral bel agrisi",
+    "kalca yan arka",
+    "kalcanin yan arka tarafinda agri",
+    "legen kemigi yaninda agri",
+    "tek noktada batma",
+    "yan belde nokta gibi agri",
+    "yan bel",
+    "yan bel agrisi"
+  ],
+  "keywords_must_one": [
+    "belimin yan",
+    "bel yan",
+    "yan bel",
+    "kalca yan arka",
+    "legen kemigi yaninda"
+  ],
+  "exclude_keywords": [
+    "yana yatinca",
+    "yan yattigimda",
+    "baldir arkasina iniyor",
+    "bacaga inen",
+    "diz altina inen",
+    "siyatik",
+    "kasik agrisi"
+  ],
+  "examples": [
+    "Belimin yan tarafinda ve ayni tarafta kalcanin yan arka bolgesinde nokta gibi bir agri var.",
+    "Legen kemigi yaninda tek noktada batma hissediyorum.",
+    "Yan belde lokal bir agri var, bacaga inmiyor."
+  ],
+  "priority": 68
+},
+
+{
+  "id": "sij_mdt_motorcontrol_hybrid_route",
+  "protocol_id": "sij_mdt_motorcontrol_hybrid.v1.0",
+  "region": "lumbopelvic_sij",
+  "phase": "subacute_or_chronic",
+  "keywords_any": [
+    "tek tarafli kalca agrisi",
+    "tek tarafli legen kemigi agrisi",
+    "belimin hemen altinda agri",
+    "bel altinda tek tarafli agri",
+    "sakroiliyak",
+    "sij",
+    "kalca arkasinda agri",
+    "kalca eklemi arkasinda agri",
+    "tek bacaga yuklenince bel alti agri",
+    "merdiven cikarken bel altinda agri",
+    "donunce kalca arkasinda agri",
+    "kalcayi dondururken agri"
+  ],
+  "keywords_must_one": [
+    "tek tarafli",
+    "tek bacaga",
+    "tek bacaga",
+    "bel altinda",
+    "sakroiliyak",
+    "sij"
+  ],
+  "exclude_keywords": [
+    "kasik agrisi",
+    "kalca eklemi icinde kilitlenme",
+    "yana yatinca agri",
+    "diz altina inen",
+    "bacaga iniyor",
+    "siyatik"
+  ],
+  "examples": [
+    "Belimin altinda tek tarafli bir agri var, tek bacaga yuklenince artiyor.",
+    "Merdiven cikarken o tarafta agri artiyor, bacagima inmiyor.",
+    "Kalcayi dondururken bel alti ve kalca arkasinda agri oluyor."
+  ],
+  "priority": 67
+},
+{
+  "id": "lbp_extension_preference",
+  "protocol_id": "lbp_extension_preference.v1.3",
+  "region": "lumbar",
+  "phase": "subacute",
+  "keywords_any": [
+    "bel",
+    "belim",
+    "bel agrisi",
+    "belimde agri",
+    "one egilince belim kotulesiyor",
+    "one egilince kotulesiyor",
+    "one egilince artiyor",
+    "ileri egilince kotulesiyor",
+    "yuruyunce rahatliyorum",
+    "geriye dogru esneyince",
+    "uzun sure oturunca belim agriyor",
+    "oturunca belim agriyor",
+    "uzun sure oturunca bel ve kalca tarafinda yanma",
+    "sandalyeden kalkinca",
+    "yuruyup aciliyorum",
+    "yuruyunce daha iyi oluyor",
+    "yuzustu yatip geriye dogru acilinca rahatliyorum",
+    "yuzustu yatmak iyi geliyor",
+    "arkaya yaslaninca agri azaliyor",
+    "geriye dogru acilinca agri azaliyor"
+  ],
+  "keywords_must_one": [
+    "geriye yaslaninca rahatliyorum",
+    "geriye dogru yaslaninca rahatliyorum",
+    "geriye dogru esneyince aciliyorum",
+    "yuruyunce rahatliyorum",
+    "yuruyunce belirgin rahatliyorum",
+    "yuruyunce ve geriye dogru esneyince rahatliyorum",
+    "geriye dogru esneyince rahatliyorum",
+    "yuruyunce rahatliyor",
+    "yuruyup aciliyorum",
+    "dik durunca rahatliyor",
+    "dik durunca rahatliyorum",
+    "arkaya yaslaninca",
+    "yuzustu yatinca rahatliyorum",
+    "geriye dogru acilinca agrim azaliyor",
+    "yuzustu yatip geriye dogru acilinca rahatliyorum",
+    "geriye yaslaninca kalca tarafi hafifliyor",
+    "ayaga kalkip geriye dogru esneyince agri daha bele cekiliyor"
+  ],
+  "exclude_keywords": [
+    "ayagima kadar inen",
+    "dizimin altina inen",
+    "idrarimi tutamiyorum",
+    "idrar kaciriyorum",
+    "buyuk abdestimi tutamiyorum"
+  ],
+  "examples": [
+    "One egilince belim artiyor, geriye yaslaninca rahatliyorum ve agri merkezilesiyor.",
+    "Uzun sure oturursam belim cok agriyor, ayaga kalkip geriye dogru esneyince rahatliyorum.",
+    "Sabahlari one egilmek zor, biraz yuruyup geriye dogru acilinca aciliyorum.",
+    "Belim ve kalca tarafim agriyor, one egilince artiyor, geriye yaslaninca agri daha bele cekiliyor.",
+    "Belim one egilince kilitlenir gibi oluyor, yuzustu yatip geriye dogru acilinca rahatliyorum."
+  ],
+  "priority": 82
+},
+{
+  "id": "lbp_flexion_preference",
+  "protocol_id": "lbp_flexion_mdt_preference.v1.3",
+  "region": "lumbar",
+  "phase": "subacute_chronic",
+  "keywords_any": [
+    "bel agrisi",
+    "belim agriyor",
+    "belimde agri",
+    "ayakta durunca",
+    "ayakta durunca belim",
+    "ayakta durunca belim kotulesiyor",
+    "ayakta durunca bel agrisi",
+    "yururken kotu",
+    "yururken artiyor",
+    "geriye yaslaninca",
+    "geriye dogru yaslaninca",
+    "arkaya yaslaninca",
+    "arkaya gitme hareketi kotulestiriyor",
+    "arkaya yaslaninca bacagima vurur gibi oluyor",
+    "geriye dogru yaslaninca bacaga vuran agrim artiyor",
+    "oturunca rahatliyorum",
+    "oturunca rahatliyor",
+    "dizlerimi karnima cekince rahatliyorum",
+    "dizlerimi cekince rahatliyorum",
+    "ayakta durmak zor",
+    "ayakta durmakta zorlaniyorum",
+    "ayakta durunca belim kotulesiyor"
+  ],
+  "keywords_must_one": [
+    "one egilince rahatliyor",
+    "one egilince rahatliyorum",
+    "one egilince geciyor",
+    "one egilince iyi geliyor",
+    "one egilince ve dizlerimi karnima cekince rahatliyorum",
+    "ayakta durunca belim kotulesiyor one egilince rahatliyorum",
+    "one egilince belim rahatliyor",
+    "oturunca rahatliyor",
+    "oturunca rahatliyorum",
+    "dizleri cekince rahatliyor",
+    "dizlerimi cekince rahatliyorum",
+    "one kapaninca azaliyor",
+    "one kapaninca rahatliyorum",
+    "ayakta durunca belim cok kotulesiyor, one egilince ve dizlerimi karnima cekince rahatliyorum"
+  ],
+  "exclude_keywords": [],
+  "examples": [
+    "Ayakta durunca belim kotulesiyor, one egilince ve dizlerimi karnima cekince rahatliyorum.",
+    "Uzun sure ayakta kalinca belim agriyor, oturunca ve one kapaninca rahatliyorum.",
+    "Geriye yaslaninca bel agrim artiyor, one egilince azaliyor."
+  ],
+  "priority": 65
+},
+{
+  "id": "lbp_lateral_mdt_preference_route",
+  "protocol_id": "lbp_lateral_mdt_preference.v1.3",
+  "region": "lumbar",
+  "phase": "acute_or_subacute",
+  "keywords_any": [
+    "yana dogru kaydirinca rahatliyor",
+    "yana kaydirinca rahatliyor",
+    "yana kayinca rahatliyor",
+    "sola dogru kayma var",
+    "saga dogru kayma var",
+    "vucut yana kaymis",
+    "yan kayma",
+    "lateral shift",
+    "omuzlarim kayik",
+    "govdem yana dogru kayik",
+    "govdemin yana dogru kaydigini",
+    "govdemin sola dogru kaydigini goruyorum",
+    "govdem sola dogru kaymis",
+    "govdemi sola dogru kaydirinca rahatliyorum",
+    "yana dogru kaydigini",
+    "belim yana dogru kayik",
+    "yana dogru kayik duruyorum",
+    "yana kacirinca rahatliyor",
+    "yana kacinca rahatliyor",
+    "yana dogru kacirinca agrim azaliyor",
+    "yana kacirinca geciyor"
+  ],
+  "keywords_must_one": [
+    "yana kayma",
+    "yana dogru kayma",
+    "govdem yana dogru kayik",
+    "govdem sola dogru kaymis",
+    "omuzlarim kayik",
+    "vucut yana kaymis",
+    "yana dogru kayik duruyorum"
+  ],
+  "exclude_keywords": [
+    "trafik kazasi",
+    "dusme",
+    "yuksek ates",
+    "kilo kaybi"
+  ],
+  "examples": [
+    "Belimin sol tarafinda kayma var gibi, yana dogru kaydirinca rahatliyor.",
+    "Aynaya bakinca govdemin sola dogru kaydigini goruyorum, o tarafa dogru yaslaninca rahatliyorum.",
+    "Son gunlerde omuzlarim yana kaymis gibi duruyor, bel agrim da tek tarafli."
+  ],
+  "priority": 88
+},
+{
+  "id": "lbp_mdt_dysfunction_syndrome_route",
+  "protocol_id": "lbp_mdt_dysfunction_syndrome.v1.3",
+  "region": "lumbar",
+  "phase": "subacute_or_chronic",
+  "keywords_any": [
+    "yillardir ayni bel hareketinde agri",
+    "hareketin en sonunda hep ayni noktada agri",
+    "belimi tam arkaya esnetince son noktada agri",
+    "yillardir ayni hareketin sonunda hep ayni yerde agri",
+    "hep ayni hareketin en sonunda agri",
+    "hareketin en sonunda hep ayni noktada lokal bir agri",
+    "hareketin en sonunda hep ayni noktada lokal agri",
+    "belimi tam arkaya esnettigimde hareketin en sonunda hep ayni noktada agri",
+    "bel hareketinin en sonda cekme",
+    "bel hareketinin sonunda agri",
+    "bel hareket araligimin sonunda agri",
+    "belimde sertlik ve son noktada agri",
+    "belimi tam sona goturunce sertlik",
+    "hareketin en sonunda lokal agri",
+    "disfonksiyon sendromu",
+    "hep ayni yerde batma",
+    "belimin bir bolgesinde hep ayni yerde batma"
+  ],
+    "keywords_must_one": [
+    "en sonunda agri",
+    "hareketin sonunda",
+    "hareketin en sonunda",
+    "yillardir boyle",
+    "son noktada agri",
+    "her zaman ayni hareket",
+    "yillardir ayni hareket",
+    "hep ayni noktada agri",
+    "bel hareket araliginin sonunda",
+    "hep ayni yerde",
+    "hep ayni yerde batma"
+  ],
+  "exclude_keywords": [
+    "bacagima inen",
+    "ayagima inen",
+    "uyusma",
+    "karincalanma",
+    "gece uyandiran",
+    "akut bel tutulmasi"
+  ],
+  "examples": [
+    "Belimi ne zaman tam arkaya dogru esnetsem en sonunda hep ayni noktada agri oluyor.",
+    "Yillardir ayni harekette, belimi en sona kadar egince cekme tarzi agri hissediyorum, bacagima inmiyor.",
+    "Bel hareket araligimin sonunda hep ayni yerde sertlik ve agri oluyor, gun icinde degismiyor."
+  ],
+  "priority": 62
+},
+{
+  "id": "lbp_facet_pattern_mdt_hybrid_route",
+  "protocol_id": "lbp_facet_pattern_mdt_hybrid.v1.3",
+  "region": "lumbar",
+  "phase": "subacute_or_chronic",
+  "keywords_any": [
+    "arkaya dogru egilince belimin bir tarafinda sikisma",
+    "yanlara egilince belimin tek tarafinda batma",
+    "tek tarafli bel agrisi, arkaya egilince artan",
+    "yanlara egilince belimin bir tarafinda batma",
+    "belimin tek tarafinda lokal agri",
+    "rotasyon yaparken belimin bir noktasinda kilitlenme",
+    "facet eklem agrisi",
+    "belimde yan tarafa egilince eklemde sikisiyor gibi",
+    "saga donerken belimin sag tarafinda agri",
+    "sola donerken belimin sol tarafinda agri",
+    "one egilince daha rahat, arkaya egilince kotu",
+    "saga egilince belimin bir tarafinda agri",
+    "sola egilince belimin bir tarafinda agri",
+    "saga egilince agrim artiyor sola egilince daha iyi",
+    "sola egilince agrim artiyor saga egilince daha iyi",
+    "saga egilince",
+    "sola egilince"
+  ],
+  "keywords_must_one": [
+    "yanlara egilince",
+    "arkaya dogru egilince",
+    "saga donerken",
+    "sola donerken",
+    "tek tarafli bel agrisi",
+    "facet",
+    "saga egilince",
+    "sola egilince"
+  ],
+  "exclude_keywords": [
+    "bacagima inen",
+    "ayagima inen",
+    "uyusma",
+    "karincalanma",
+    "kanal darligi",
+    "spinal stenoz"
+  ],
+  "examples": [
+    "Arkaya dogru egilince belimin tek tarafinda sikisiyor gibi bir agri oluyor, bacagima inmiyor.",
+    "Yanlara egilince belimin bir tarafinda batma oluyor, one egilince daha rahat.",
+    "Saga donerken belimin sag tarafinda lokal bir agri hissediyorum, sinir agrisi gibi degil."
+  ],
+  "priority": 76
+},
+{
+  "id": "lbp_postural_syndrome",
+  "protocol_id": "lbp_mdt_postural_syndrome.v1.3",
+  "region": "lumbar",
+  "phase": "chronic",
+  "keywords_any": [
+    "bel agrisi",
+    "belimde agri",
+    "belim agriyor",
+    "uzun oturunca",
+    "uzun sure oturunca",
+    "masa basi",
+    "masa basinda",
+    "postur",
+    "durus bozuklugu",
+    "gun sonunda belimde agri",
+    "aksama dogru belimde agri",
+    "aksama dogru belimde kunt bir agri",
+    "uzun araba kullaninca belim agriyor",
+    "cok oturunca belim agriyor",
+    "pozisyon degistirince rahatliyor"
+  ],
+  "keywords_must_one": [
+    "belim",
+    "belimde",
+    "bel agrisi",
+    "uzun sure oturunca",
+    "masa basinda",
+    "postur",
+    "durus",
+    "gun sonunda",
+    "aksama dogru"
+  ],
+  "exclude_keywords": [
+    "bacagima inen",
+    "ayagima inen",
+    "uyusma",
+    "karincalanma",
+    "kalca arkasinda",
+    "yuruyup aciliyorum",
+    "yuruyunce rahatliyorum",
+    "geriye dogru esneyince",
+    "geriye dogru acilinca agrim azaliyor",
+    "yuzustu yatip geriye dogru acilinca rahatliyorum",
+    "makat",
+    "piriformis",
+    "boynum",
+    "ense",
+    "boynumda"
+  ],
+  "examples": [
+    "Uzun sure masa basinda oturunca belim agriyor, kalkinca duzeliyor.",
+    "Aksama dogru belimde kunt bir agri oluyor ama bacagima inmiyor, pozisyon degistirince rahatliyor.",
+    "Uzun araba kullaninca belim agriyor, mola verince geciyor."
+  ],
+  "priority": 55
+},
+{
+  "id": "neck_radicular_route",
+  "protocol_id": "neck_radiating_pain_radiculopathy.v1.0",
+  "region": "cervical",
+  "phase": "any",
+  "keywords_any": [
+    "boynumdan koluma",
+    "boynumdan omzuma",
+    "kola vuran",
+    "koluma vuran",
+    "kola dogru vuran",
+    "kolumda uyusma",
+    "elde uyusma",
+    "elde karincalanma",
+    "parmaklarda karincalanma",
+    "el parmaklarimda uyusma",
+    "elektrik carpmasi gibi",
+    "sinir sikismasi",
+    "boyun fitigi",
+    "c6",
+    "c7",
+    "c5",
+    "skalen",
+    "traksiyon iyi geliyor",
+    "traksiyon rahatlatiyor",
+    "kolumda gucsuzluk",
+    "omuzdan kola dogru",
+    "omuzuma vuran"
+  ],
+  "keywords_must_one": [
+    "kol",
+    "kolum",
+    "kola",
+    "kola vuran",
+    "boynumdan"
+  ],
+  "exclude_keywords": [
+    "bas donmesi",
+    "denge kaybi",
+    "parmaklarim beceriksiz",
+    "dugme ilikleyemiyorum",
+    "ensemden yukari vuran bas agrisi"
+  ],
+  "examples": [
+    "Boynumdan koluma vuran elektrik carpmasi gibi bir agri var, bazen el parmaklarimda karincalanma oluyor.",
+    "Kola dogru vuran boyun fitigi agrim var.",
+    "Boynumu egince koluma vuran yanma oluyor."
+  ],
+  "priority": 91
+},
+{
+  "id": "csp_neural_tension_ulnt1_median_route",
+  "protocol_id": "csp_neural_tension_ulnt1_median.v1.0",
+  "region": "cervical",
+  "phase": "neural_tension",
+  "keywords_any": [
+    "ulnt1",
+    "median",
+    "kolumu yana acinca",
+    "kolumu yana acip bilegimi gerince",
+    "kolumu yana kaldirinca",
+    "on kol ic tarafinda cekilme",
+    "once avuca sonra kola vuran",
+    "sinir gerilmesi gibi",
+    "sinir germe testi",
+    "elektriklenme",
+    "elde yanma",
+    "elde gerilme",
+    "elde cekilme"
+  ],
+  "keywords_must_one": [
+    "kol",
+    "kolum",
+    "yana acinca",
+    "yana kaldirinca",
+    "bilegi gerince"
+  ],
+  "exclude_keywords": [
+    "parmak beceriksizligi",
+    "denge kaybi"
+  ],
+  "examples": [
+    "Boynumu karsi tarafa egip kolumu yana acip bilegimi gerince on kol ic tarafinda sinir gerilmesi gibi bir cekilme oluyor.",
+    "ULNT1 yapinca avuca ve kola dogru elektriklenme oluyor."
+  ],
+  "priority": 120
+},
+{
+  "id": "neck_mobility_deficit_route",
+  "protocol_id": "neck_mobility_deficit.v1.0",
+  "region": "cervical",
+  "phase": "subacute",
+  "keywords_any": [
+    "boynum kisitli",
+    "boynum donuyor",
+    "boynum sert",
+    "saga cevirince kisitli",
+    "sola cevirince kisitli",
+    "boyun hareketleri kisitli",
+    "boyun rotasyon kisitli",
+    "boynum tam donmuyor",
+    "son noktada sertlik",
+    "hareketin sonunda sertlik",
+    "takilma hissi"
+  ],
+  "keywords_must_one": [
+    "kisit",
+    "kisitli",
+    "sertlik",
+    "tam ceviremiyorum"
+  ],
+  "exclude_keywords": [
+    "kola vuran",
+    "elde uyusma",
+    "bas donmesi",
+    "ense kaynakli bas donmesi",
+    "tek tarafli bas agrisi"
+  ],
+  "examples": [
+    "Boynum sag tarafa tam donmuyor, son noktada sertlik var.",
+    "Boyun hareketleri kisitli, koluma vuran bir agri yok."
+  ],
+  "priority": 70
+},
+{
+  "id": "csp_facet_joint_pattern_route",
+  "protocol_id": "csp_facet_joint_pattern.v1.0",
+  "region": "cervical",
+  "phase": "subacute_or_chronic",
+  "keywords_any": [
+    "yanlara egilince boyun",
+    "yanlara egilince batma",
+    "rotasyon yaparken boyunda batma",
+    "saga donerken boyun",
+    "sola donerken boyun",
+    "boynim tek tarafli agri",
+    "tek tarafli boyun agri",
+    "facet"
+  ],
+  "keywords_must_one": [
+    "yanlara",
+    "rotasyon",
+    "saga donerken",
+    "sola donerken",
+    "tek taraf"
+  ],
+  "exclude_keywords": [
+    "kol",
+    "kola vuran",
+    "elde uyusma"
+  ],
+  "priority": 75
+},
+{
+  "id": "neck_mdt_postural_route",
+  "protocol_id": "neck_mdt_postural_syndrome.v1.0",
+  "region": "cervical",
+  "phase": "chronic",
+  "keywords_any": [
+    "masa basi",
+    "masa basinda",
+    "telefon kullandigim gun",
+    "ensenin altinda yanma",
+    "ensemde yanma",
+    "boyun asiri kullanim",
+    "cok oturunca boyun",
+    "omuz boyun gerilmeleri",
+    "forward head",
+    "durus bozuklugu"
+  ],
+  "keywords_must_one": [
+    "ense",
+    "ensemde",
+    "masa basi",
+    "cok oturunca",
+    "durus",
+    "postur"
+  ],
+  "exclude_keywords": [
+    "kola vuran",
+    "ellerde uyusma"
+  ],
+  "examples": [
+    "Masa basinda uzun sure oturunca ense koku yanmaya basliyor.",
+    "Telefonla cok ugrastigim gun boynum ve omuzlarim geriliyor."
+  ],
+  "priority": 60
+},
+{
+  "id": "neck_wad_movement_coord_route",
+  "protocol_id": "neck_wad_movement_coord.v1.0",
+  "region": "cervical",
+  "phase": "acute_or_subacute",
+  "keywords_any": [
+    "trafik kazasi",
+    "ani fren",
+    "carpma sonrasi boyun",
+    "whiplash",
+    "boyunda guvensizlik",
+    "boynum guvensiz",
+    "hareket ederken boyunda instabilite hissi",
+    "kafam agir geliyor",
+    "boyunda kontrol kaybi hissi",
+    "hareket koordinasyonu",
+    "denge bozuluyor gibi"
+  ],
+  "keywords_must_one": [
+    "trafik",
+    "kaza",
+    "ani fren",
+    "guvensiz",
+    "kontrol kaybi",
+    "hareket ederken boyun guvensiz"
+  ],
+  "exclude_keywords": [
+    "iki kolda gucsuzluk",
+    "idrar kacirma",
+    "konusma bozuklugu"
+  ],
+  "examples": [
+    "Gecen hafta trafik kazasi gecirdim, son gunlerde boynum hareket ederken guvensiz geliyor.",
+    "Ani fren sonrasi boyunda instabilite hissi basladi."
+  ],
+  "priority": 85
+},
+{
+  "id": "neck_headache_cgh_route",
+  "protocol_id": "neck_headache_cgh.v1.0",
+  "region": "cervical",
+  "phase": "subacute",
+  "keywords_any": [
+    "ensemden yukari vuran",
+    "ensemden yukari dogru",
+    "tek tarafli bas agrisi",
+    "bas agrim boyun sertlesince artiyor",
+    "boyun gevseyince basim rahatliyor",
+    "cervicogenic",
+    "ense kaynakli bas agrisi",
+    "ense tarafi bas agrisi"
+  ],
+  "keywords_must_one": [
+    "ense",
+    "tek tarafli",
+    "boyun sert",
+    "ensemden yukari"
+  ],
+  "exclude_keywords": [
+    "kola vuran",
+    "parmaklarda uyusma",
+    "konusma bozuklugu",
+    "en siddetli bas agrisi" 
+  ],
+  "priority": 63
+},
+{
+  "id": "neck_upper_cervical_prop_route",
+  "protocol_id": "neck_upper_cervical_prop.v1.0",
+  "region": "cervical",
+  "phase": "any",
+  "keywords_any": [
+    "boynumu cevirince bas donmesi",
+    "boyun cevirince hafif dengesizlik",
+    "boyun kaynakli bas donmesi",
+    "cervical vertigo",
+    "boyunla ilgili bas donmesi",
+    "ense kaynakli bas donmesi",
+    "propriosepsiyon",
+    "denge problemi boyundan"
+  ],
+  "keywords_must_one": [
+    "boyun cevirince",
+    "boynumu cevirince",
+    "dengesizlik",
+    "boyun kaynakli",
+    "ense kaynakli"
+  ],
+  "exclude_keywords": [
+    "cift goruyorum",
+    "konusma bozuldu",
+    "kol bacak gucsuzluk",
+    "en siddetli bas agrisi",
+    "kusma"
+  ],
+  "priority": 64
+}
+]
+    },
+
+    "info": {
+      "description": "Sadece bilgi alma, tanim, mekanizma, literatur meraki. Direkt egitim/ozet yanit.",
+      "routes": [
+        {
+          "id": "info_lbp_definition",
+          "region": "lumbar",
+          "phase": "any",
+          "keywords_any": [
+  "bel fitigi nedir",
+  "bel fitigi tam olarak nedir",
+  "bel fitigi tam olarak ne demek",
+  "bel fitigi ne demek",
+  "mdt nedir",
+  "mckenzie nedir",
+  "mckenzie yontemi nedir",   
+  "mckenzie yontemi",       
+  "radikuler agri nedir",
+  "siyatik nedir",
+  "sinir mobilizasyonu nedir",
+  "noral mobilizasyon nedir"
+],
+          "examples": [
+            "Bel fitigi nedir, tam olarak ne olur?",
+            "McKenzie yontemi nedir, nasil calisir?",
+            "Sinir mobilizasyonu nedir, fizyoterapide nasil kullanilir?"
+          ],
+          "action": "education_only",
+          "priority": 30
+        }
+      ],
+      "fallback": {
+        "id": "info_generic",
+        "action": "education_only"
+      }
+    }
+  },
+
+  "routing_logic_notes": {
+    "priority_order": [
+      "triage",
+      "program",
+      "info"
+    ],
+    "rules": [
+      "Once triage (kirmizi bayrak) taranir; eslesirse yalnizca uyari cevabi uretilir, program verilmez.",
+      "Program intent eslestiginde, ilgili region/phase ve protocol_id secilir.",
+      "Program bulunamazsa ve soru yasam tarzi/ergonomi agirlikli ise self intent kullanilir.",
+      "Hicbiri guclu eslesmezse, info intent kullanilir ve sadece egitim/ozet cevap verilir."
+    ],
+    "matching": {
+      "description": "Med-PaLM tarzi: Once intent priority_order. Intent icinde priority degeri yuksek olan route once degerlendirilir.",
+      "route_priority_field": "priority",
+      "keyword_fields": [
+        "keywords_any",
+        "keywords_must_one",
+        "exclude_keywords"
+      ]
+    }
+  },
+
+  "normalization": {
+    "description": "Router calismadan once input metni normalize et.",
+    "lowercase": true,
+    "strip_diacritics": true,
+    "trim_whitespace": true
+  }
+}

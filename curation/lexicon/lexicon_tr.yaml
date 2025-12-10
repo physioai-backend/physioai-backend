@@ -1,0 +1,441 @@
+version: "0.1"
+language: "tr"
+notes: >
+  Bu sozluk, decision_router ve curation araclari icin Turkce kelime/ifade havuzudur.
+  "python lexicon_suggest_tr.py --lexicon lexicon_tr.yaml --cats ... --as any"
+  komutu ile, secilen kategorilerden router'a eklenecek keyword listeleri önerilir.
+
+# ---------------------------------------------------------
+# 1) LOKASYON / BOLGE SOZLUĞU
+# ---------------------------------------------------------
+locations:
+  lumbar:
+    - "bel"
+    - "belim"
+    - "belimde"
+    - "bel agrisi"
+    - "belim agriyor"
+    - "belimde agri"
+    - "belimin ortasi"
+    - "belimin alt tarafinda"
+    - "belimin ust tarafinda"
+    - "belimin yan tarafinda"
+    - "belimin sag tarafinda"
+    - "belimin sol tarafinda"
+    - "bel bolgesi"                       # +
+    - "belimde tutukluk"                  # +
+    - "belimde kitlenme hissi"            # +
+    - "bel catlamasi gibi"                # +
+    - "belimde sanci"                     # +
+    - "belimin alt kisminda"              # +
+
+  leg:
+    - "bacak"
+    - "bacaklarim"
+    - "bacagim"
+    - "bacagima"
+    - "bacagimin"
+    - "baldir"
+    - "baldirim"
+    - "baldir arkasinda"
+    - "uyluk"
+    - "uylugum"
+    - "uyluk arka"
+    - "bacak arkasinda"               # YENİ
+    - "uyluk arka ust"                # YENİ
+    - "uyluk arka ust bolgede agri"   # YENİ (tam ifade istersen)
+    - "diz"
+    - "dizimin alti"
+    - "dizimin ustu"
+    - "dizime kadar"
+    - "ayak"
+    - "ayagim"
+    - "ayakta"
+    - "topuk"
+    - "topugum"
+    - "arka bacak"                        # +
+    - "arka uyluk"                        # +
+    - "on uyluk"                          # +
+    - "diz arkasi"                        # +
+    - "diz arkasinda agri"                # +
+    - "baldir yan tarafinda"              # +
+    - "ayak parmaklarimda agri"           # +
+
+  cervical:
+    - "boyun"
+    - "boynum"
+    - "boyun agrisi"
+    - "boynum agriyor"
+    - "ense"
+    - "ensem"
+    - "ensemde agri"
+    - "ensemden yukari vuran"
+    - "ense kokum"
+    - "boynumun arka tarafinda"           # +
+    - "boynumun yan tarafinda"            # +
+    - "boyun arkasinda agri"              # +
+    - "ense koku agrisi"                  # +
+    - "boynumda tutukluk"                 # +
+    - "boynumu cevirirken agri"           # +
+
+  thoracic:
+    - "sirt"
+    - "sirt agrisi"
+    - "sirtimin ortasi"
+    - "sirtimin ust tarafinda"
+    - "sirtimin alt tarafinda"
+    - "kurek kemigi arasi"                # +
+    - "kurek kemigi etrafinda agri"       # +
+    - "sirt orta hatta agri"              # +
+    - "sirtimda yanma"                    # +
+    - "sirtimda kasilma"                  # +
+
+  shoulder:
+    - "omuz"
+    - "omzum"
+    - "omuz agrisi"
+    - "omzumda agri"
+    - "omuzumda yanma"
+    - "omuz eklemi"
+    - "omuzun on tarafinda agri"          # +
+    - "omuz on kismi agriyor"             # +
+    - "omuz yan kismi agriyor"            # +
+    - "kolumu kaldiramiyorum"             # +
+    - "kolumu yana acarken omzum agriyor" # +
+    - "bas ustu uzanirken omzumda agri"   # +
+
+  hip:
+    - "kalca"
+    - "kalcam"
+    - "kalca eklemi"
+    - "kalca ekleminde"
+    - "kalca yan tarafinda"
+    - "kalca arkasi"
+    - "kalca altinda"
+    - "kasik"
+    - "kasikta agri"
+    - "kasik bolgesi"
+    - "kalca dis yan agrisi"              # +
+    - "kalcam yan taraftan agriyor"       # +
+    - "yan yatarak yatinca kalcam agriyor" # +
+    - "yan yattigimda kalcamda agri"      # +
+    - "merdiven cikarken kalcam agriyor"  # +
+    - "oturup kalkarken kasikta agri"     # +
+
+  pelvis_sij:
+    - "legen kemigi"
+    - "legen kemigi yaninda"
+    - "legen kemigi arkasinda"       # YENİ
+    - "sakroiliak eklem"
+    - "sakroiliak bolge"
+    - "sij"
+    - "belimin hemen altinda"
+    - "bel altinda"
+    - "pelvik kusak"
+    - "makat bolgesi"                # YENİ
+    - "makat bolgesinde agri"        # YENİ
+    - "kalca ile bel arasi bolge"         # +
+    - "kuyruk sokumu cevresinde agri"     # +
+    - "kuyruk sokumunda agri"             # +
+    - "oturunca kuyruk sokumum agriyor"   # +
+
+  head:
+    - "bas agrisi"
+    - "basimin arkasinda"
+    - "tek tarafli bas agrisi"
+    - "ense kaynakli bas agrisi"
+    - "sanki enseden basa vuran agri"     # +
+    - "goz arkasinda bas agrisi"          # +
+    - "sanki basimi saran agri"           # +
+    - "nabiz gibi atan bas agrisi"        # +
+
+# ---------------------------------------------------------
+# 2) SEMPTOM NİTELİĞİ / DUYUM TİPLERİ
+# ---------------------------------------------------------
+symptom_quality:
+  neuropathic:
+    - "elektrik carpmasi gibi"
+    - "yanma"
+    - "yakici agri"
+    - "ignelenme"
+    - "karincalanma"
+    - "uyusma"
+    - "sinir gerilmesi gibi"
+    - "cekilme hissi"
+    - "siyatik tarzi"
+    - "sinir agrisi"
+    - "sok vurur gibi"                    # +
+    - "sanki elektrik atiyor"             # +
+    - "ates basmasi gibi yanma"           # +
+    - "uyusup karincalanma"               # +
+    - "sanki kablo cekiliyormus gibi"     # +
+    - "saniyelik carpma tarzinda agri"    # +
+
+  mechanical_joint:
+    - "kilitlenir gibi"
+    - "kilitlenme"
+    - "sikisma"
+    - "batma"
+    - "eklemde takilma"
+    - "hareketin sonunda sertlik"
+    - "hareket araliginin sonunda agri"
+    - "tek noktada agri"
+    - "lokal agri"
+    - "hareketle artan agri"              # +
+    - "belli bir noktada bicak saplanir gibi" # +
+    - "eklemden tak diye ses geliyor"     # +
+    - "donukluk hissi"                    # +
+    - "eklemi sonuna kadar goturunce agri" # +
+
+  muscular_tendinous:
+    - "kas gerilmesi"
+    - "cekme hissi"
+    - "esneme sonunda cekme"
+    - "kas yorgunlugu"
+    - "kas agrisi"
+    - "sertlik hissi"
+    - "kas spazmi"
+    - "kas catlamasi gibi"                # +
+    - "zorlamayla olan kas agrisi"        # +
+    - "hareketten sonra yanma tarzi kas agrisi" # +
+    - "agirlik kaldirdiktan sonra kas agrisi"   # +
+    - "kasimda sert bir dugum gibi"       # +
+
+# ---------------------------------------------------------
+# 3) DAVRANIS / PATERN SÖZLÜĞÜ
+# ---------------------------------------------------------
+behavior_patterns:
+  neurogenic_claudication:
+    - "yuruyus mesafem kisaldi"
+    - "bir sure yuruyunce bacaklarim yanmaya basliyor"
+    - "yururken bacaklarimda yanma"
+    - "yururken bacaklarimda agri"
+    - "yururken belimde ve bacaklarimda yanma"
+    - "ayakta durunca belim ve bacaklarim kotulesiyor"
+    - "ayakta uzun durunca belim ve bacaklarim kotulesiyor"
+    - "oturunca rahatliyorum"
+    - "oturunca geciyor"
+    - "one egilince rahatliyorum"
+    - "one egilince bacak agrim azaliyor"
+    - "biraz oturunca rahatliyorum"
+    - "alisveris yaparken sik sik durup dinleniyorum"
+    - "yokus cikarken bacaklarimda yanma"        # +
+    - "kisa mesafe yurudukten sonra durup egilme ihtiyaci hissediyorum" # +
+    - "ayakta bekleyince bacaklarimda agri basliyor" # +
+    - "egilince ya da oturunca bacak agrim hafifliyor" # +
+
+  extension_preference:
+    - "one egilince belim kotulesiyor"
+    - "one egilince belim artiyor"
+    - "uzanip geriye dogru esneyince rahatliyorum"
+    - "yuzustu yatmak iyi geliyor"
+    - "yuzustu yatip geriye dogru acilinca rahatliyorum"
+    - "arkaya yaslaninca agri azaliyor"
+    - "yuruyunce rahatliyorum"
+    - "dik durunca rahatliyorum"
+    - "yuruyup aciliyorum"
+    - "sandalyede dik oturunca daha iyi"          # +
+    - "one kapaninca kotulesiyor arkaya dogru acilinca rahatliyor" # +
+    - "sirt ustu yattigimda belim daha iyi"       # +
+    - "arkaya dogru hafif esnetince gevseme oluyor" # +
+
+  flexion_preference:
+    - "ayakta durunca belim kotulesiyor"
+    - "ayakta durmak zor geliyor"
+    - "yururken kotulesiyor"
+    - "oturunca rahatliyorum"
+    - "one egilince rahatliyorum"
+    - "dizlerimi karnima cekince rahatliyorum"
+    - "one kapaninca agri azaliyor"
+    - "oturunca belim rahatliyor"
+    - "yumusak koltuga oturunca rahatliyorum"
+    - "yatarak dizlerimi kendime cekince belim aciliyor"
+    - "one dogru bukulmeden duramiyorum"
+    - "one dogru hafif egik durmak iyi geliyor"
+
+  lumbar_instability_motorcontrol:  
+    - "belimde instabilite hissi"
+    - "belimde gevseklik hissi"
+    - "belim kayiyor gibi"
+    - "hareket ederken belimde ani takilma"
+    - "belimde klik hissi"
+    - "bosluk hissi"
+
+  postural:
+    - "uzun sure oturunca belim agriyor"
+    - "masa basinda oturunca belim agriyor"
+    - "gun sonunda belimde kunt bir agri"
+    - "aksama dogru belimde agri"
+    - "uzun araba kullaninca belim agriyor"
+    - "pozisyon degistirince rahatliyor"
+    - "masa basinda uzun sure oturunca boynum agriyor"
+    - "telefonla cok vakit gecirince boynum agriliyor"
+    - "kafa onde durus"
+    - "tum gun bilgisayar basinda olunca belim agriyor" # +
+    - "uzun sure telefona egilince enseme vuruyor"      # +
+    - "ayni pozisyonda kalinca agrim artiyor"           # +
+    - "hareket edince, biraz yuruyunce rahatliyor"      # +
+    - "ozel bir hareket yok ama uzun durusta agri geliyor" # +
+
+  acute_locking:
+    - "ani bel tutulmasi"
+    - "sabah aniden belim kilitlendi"
+    - "ani hareketle belim kilitlendi"
+    - "ani hareketle sirtim kilitlendi"
+    - "donerken belim kilitlendi"
+    - "kilitlenir gibi oluyor"
+    - "egilince sanki belime kitlendi kaldim"          # +
+    - "belime ok saplanmis gibi birden kalakaldim"     # +
+    - "belimi oynatamiyorum kilitlendi gibi"           # +
+    - "yanlis hareketle belim kitlendi"                # +
+    
+  chronic_pain_psychosocial:
+    - "yillardir suren bel agrisi"
+    - "uzun suredir bel agrim var ve pek cok sey denedim"
+    - "kronik bel agrisi"
+    - "hareket etmekten korkuyorum"
+    - "korku kacinma"
+    - "mr temiz"
+    - "cok tedavi denedim"
+    - "pek cok tedavi denedim"
+
+  whiplash_wad:
+    - "trafik kazasindan sonra boyun agrisi"
+    - "ani fren sonrasi boynumda agri"
+    - "kaza sonrasi boynum agrimaya basladi"
+    - "whiplash"
+    - "kirbac yaralanmasi"
+    - "kaza sonrasi boyun hareketlerinde guvensizlik"
+    - "boyun agrisi ile birlikte dengesizlik"
+    - "boyun agrisi ile birlikte bas donmesi"
+    - "arkadan carpmali kaza sonrasi boynum agrimaya basladi" # +
+    - "kaza sonrasi boynumu cevirirken korkuyorum"            # +
+    - "kaza sonrasi omuz ve sirtimda da agri var"             # +
+    - "kaza gununden beri boynumda sertlik var"               # +
+
+# ---------------------------------------------------------
+# 4) ZAMAN / SÜRE İFADELERİ
+# ---------------------------------------------------------
+time_course:
+  acute:
+    - "yeni baslayan"
+    - "birkac gundur"
+    - "3-4 gundur"
+    - "son gunlerde"
+    - "ani basladi"
+    - "birden basladi"
+    - "sabah uyandigimda basladi"
+    - "bugun basladi"                        # +
+    - "dun basladi"                          # +
+
+  subacute:
+    - "birkac haftadir"                      # +
+    - "2-3 haftadir"                         # +
+    - "1 aydir"                              # +
+    - "1-3 aydir"                            # +
+    - "birkac aydir suruyor"                 # +
+
+  chronic:
+    - "6 aydan fazla"
+    - "1 yildan fazla"
+    - "yillardir"
+    - "uzun suredir"
+    - "kronik"
+    - "yildan beri bel agrisi"
+    - "yillardir bel agrisi cekiyorum"
+    - "senelerdir devam ediyor"              # +
+    - "uzun yillardir var"                   # +
+    - "cocukluktan beri aralikli"            # +
+
+# ---------------------------------------------------------
+# 5) NÖROLOJİK / KIRMIZI BAYRAK İFADELERİ
+# ---------------------------------------------------------
+red_flags:
+  cauda_equina:
+    - "idrarimi tutamiyorum"
+    - "idrar kaciriyorum"
+    - "buyuk abdestimi tutamiyorum"
+    - "idrarimi yapamiyorum"
+    - "perine bolgesinde his kaybi"
+    - "iki bacagimda gucsuzluk"
+    - "bacaklarimda ileri derecede gucsuzluk"
+    - "aniden idrar kacirmaya basladim"      # +
+    - "makat cevremde hissizlik basladi"     # +
+    - "tuvaletimi tam kontrol edemiyorum"    # +
+    - "bacaklarimda gucsuzluk"      # YENİ
+    - "iki bacakta gucsuzluk"       # YENİ
+
+  systemic:
+    - "yuksek ates"
+    - "gece terlemesi"
+    - "gece agrisi"
+    - "gece uykudan uyandiran agri"
+    - "kilo kaybi"
+    - "kanser gecmisim var"
+    - "kanser hastasiyim"
+    - "enfeksiyon"
+    - "iltihapli romatizma"
+    - "nedensiz kilo kaybi yasadim"          # +
+    - "geceleri sebebsiz terleyerek uyanma"  # +
+    - "geceleri bel agrisindan uyanma"       # +
+    - "geceleri hareketle degismeyen agri"   # +
+    - "uyusturucu kullaniyorum"   # YENİ
+
+  trauma_neuro:
+    - "siddetli travma"
+    - "trafik kazasi"
+    - "kaza gecirdim"
+    - "yuksekten dusme"
+    - "ani guc kaybi"
+    - "kolumda yuzumde ani guc kaybi"
+    - "konusmam bozuldu"
+    - "cift goruyorum"
+    - "denge kaybi"
+    - "yururken sendeleme"
+    - "ani ortaya cikan tek tarafli guc kaybi"    # +
+    - "bir anda kolumu bacagimi kaldiramaz oldum" # +
+    - "felc olur gibi bir his geldi"              # +
+    - "cok sert bir darbe aldim"                  # +
+    - "yuruyemiyorum"                           # YENİ
+    - "dustum belim kirildi"                    # YENİ
+    - "iki kolumda gucsuzluk"                   # YENİ
+    - "ellerimde gucsuzluk"                     # YENİ
+    - "ellerimde beceriksizlik"                 # YENİ
+    - "ince hareketleri yapamiyorum"           # YENİ
+    - "ani gelisen siddetli bas agrisi"         # YENİ
+    - "hayatimdaki en siddetli bas agrisi"      # YENİ
+    - "yuzumde kayma"                           # YENİ
+    - "kollarimda hem uyusma hem gucsuzluk var" # YENİ
+    - "bazen dusucek gibi oluyorum"             # YENİ (kisa versiyon)
+
+# ---------------------------------------------------------
+# 6) SINIR GERİLME / NÖRODİNAMİK TERİMLER
+# ---------------------------------------------------------
+neurodynamic_tests:
+  lumbar:
+    - "slr"
+    - "straight leg raise"
+    - "duz bacak kaldirma"
+    - "yatarak bacak kaldirma"
+    - "slump"
+    - "oturup one egilince bacak arkasinda cekilme"
+    - "baldir arkasinda sinir gerilmesi"
+    - "femoral sinir gerilme testi"
+    - "yuzustuyken dizimi buktugumde uyluk on yuzunde cekilme"
+    - "sirtustu yatarken bacagimi kaldirinca bacak arkasinda cekilme" # +
+    - "slr testi"                                  # +
+    - "bacak sinir germe testi"                    # +
+    - "kalcadan dize dogru cekilme"                # +
+    - "yuzustu yatip dizi buktugumde on uylukta yanma" # +
+
+  cervical:
+    - "ulnt"
+    - "ulnt1"
+    - "median sinir testi"
+    - "kolu yana acip bilegi gerince sinir gerilmesi"
+    - "sinir gerilmesi testi"
+    - "boynumu karsi tarafa egince kolumda cekilme"
+    - "ulnar sinir germe testi"                    # +
+    - "radial sinir germe testi"                   # +
+    - "kolu yana acarken elde, kolda uyusma"       # +
+    - "kolumu yana acip bilegimi gerince elektriklenme" # +

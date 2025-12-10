@@ -1,0 +1,191 @@
+id: csp_upper_cervical_dysfunction.v1.0
+
+title: Upper Cervical Dysfunction (C0–C3) – Mobility & Sensorimotor Control Protocol
+
+region: cervical
+phase: subacute_or_chronic
+intended_user: physiotherapist
+
+metadata:
+  sources:
+    - APTA_CPG_2017_NeckPain
+    - APTA_CPG_2021_Update
+    - Jull_Upper_Cervical_Mobility_Studies
+    - McKenzie_Cervical
+    - Sensorimotor_Control_Cervical_Reviews
+  evidence_level: "Moderate – Strong for manual therapy + deep cervical flexor/sensorimotor control"
+  notes: >
+    Bu protokol, C0–C1–C2–C3 seviyelerinde segmental disfonksiyon (kısıtlılık, ağrı,
+    asimetri, proprioseptif bozukluk) olan fakat baş ağrısı dominant olmayan tablolar içindir.
+    Genellikle boyun üst-arka bölgesinde ağrı, kısıtlı rotasyon, baş pozisyon hatası
+    ve hafif baş dönmesi (neurogenic dizziness) görülebilir.
+    Tedavi; üst servikal mobilizasyon, derin boyun fleksör endurans, sensorimotor kontrol,
+    ve postür düzeltimi birleşiminden oluşur.
+
+indications:
+  - Üst servikal bölgede (C0–C3) lokal ağrı / sertlik / blokaj hissi
+  - Rotasyonda asimetri (özellikle C1–2)
+  - C0–C1 nodding hareketinde kısıtlılık / çekilme hissi
+  - Proprioseptif bozulma (baş pozisyon hatası, hafif dengesizlik)
+  - Hafif, kısa süreli “neurogenic dizziness” (pozisyonel olmayan)
+  - Uzun süre baş-önde duruşla provokasyon
+  - Baş ağrısı varsa bile dominant değil (dominant baş ağrısı = CGH protokolü)
+
+contraindications:
+  absolute:
+    - Şiddetli baş dönmesi + 5D/3N (VBI şüphesi)
+    - Akut travma / whiplash Grade III+
+    - Ciddi nörolojik bulgu
+    - RA, Down sendromu, ligamentöz instabilite şüphesi
+  relative:
+    - Yüksek irritabilite
+    - Baş ağrısı dominansa kayarsa CGH protokolüne geçilmeli
+    - Vestibüler patoloji şüphesi varsa vestibüler değerlendirme yapılmalı
+
+decision_rules:
+  classification: upper_cervical_dysfunction
+  require_centralization: false
+  proceed_if:
+    - "Üst servikal segmentlerde palpasyon + mobilitede kısıtlılık var"
+    - "Baş pozisyonu / segmental kısıtlılık ağrıyı tetikliyor"
+    - "Baş ağrısı yok veya minimal"
+  regress_if:
+    - "Mobilizasyon sonrası baş dönmesi artışı"
+    - "Orta–yüksek irritabilite ortaya çıkarsa"
+  combination:
+    - "Derin boyun fleksör (CCF) + sensorimotor + upper cervical mobilizasyon"
+    - "Thoracic mobilite ve scapular stabilizasyon desteği"
+
+session_goals:
+  - Üst servikal mobiliteyi artırmak (özellikle C0–C1 nodding, C1–2 rotasyon)
+  - Sensorimotor kontrol ve propriosepsiyonu düzeltmek
+  - Forward head posture etkilerini azaltmak
+  - Boyun-üst sırt koordinasyonunu geliştirmek
+
+dose:
+  upper_cervical_mob:
+    techniques:
+      - "C0–C1 gentle nodding mobilizasyon"
+      - "C1–2 rotasyon mobilizasyonu (low amplitude)"
+      - "C2–3 posterior–anterior mobilizasyon"
+    sets: "2–3"
+    duration_per_set: "20–30 sn"
+    cues:
+      - "Sadece lokal diskomfort kabul edilir"
+      - "Baş dönmesi / nistagmus → durdur"
+
+  deep_cervical_flexor_training:
+    reps: "8–12"
+    hold: "5–10 sn"
+    sets: "2–3"
+    freq_per_day: "1–2"
+    cues:
+      - "Boğazın altından hafif çekilme hissi"
+      - "SCM aktivasyonunu minimal tut"
+
+  sensorimotor_control:
+    items:
+      - "Laser pointer head control"
+      - "Target tracking (horizontal & vertical)"
+      - "Head repositioning accuracy (HRA)"
+    duration: "3–5 dk"
+    freq_per_day: "1"
+    notes: "Neurogenic dizziness olanlarda çok etkilidir."
+
+  thoracic_mobility:
+    items:
+      - "Foam roller thoracic extension"
+      - "Cat–camel"
+    reps: "10–12"
+    sets: "2–3"
+    freq_per_day: "1"
+
+  scapular_stability:
+    items:
+      - "Serratus activation (wall slide)"
+      - "Low-load retraction/depression"
+    reps: "10–15"
+    sets: "2–3"
+    freq_per_week: "3–5"
+
+progression:
+  criteria:
+    - "Rotasyon asimetrisi azalıyor"
+    - "Üst servikal ağrı 50% azalıyor"
+    - "Head repositioning accuracy gelişiyor"
+  progression_rules:
+    - "Endurans artırılır"
+    - "Sensorimotor zorluk artırılır"
+    - "Mobilizasyon sıklığı azaltılabilir"
+
+steps:
+  - level: 1
+    name: "Pain Modulation + Gentle Mobility"
+    items:
+      - "C0–C1 ve C1–2 gentle mobilizasyon"
+      - "Supine supported neutral posture"
+    regress_if:
+      - "Baş dönmesi, bulantı"
+
+  - level: 2
+    name: "Deep Cervical Flexor Activation"
+    items:
+      - "CCF basic"
+      - "Breathing + neutral head posture"
+
+  - level: 3
+    name: "Sensorimotor Integration"
+    items:
+      - "Laser tracking"
+      - "HRA exercises"
+      - "Sitting/standing posture drills"
+
+  - level: 4
+    name: "Functional Integration"
+    items:
+      - "Thoracic mobility"
+      - "Scapular stability"
+      - "Workstation / phone use adjustments"
+
+education:
+  key_points:
+    - "Üst servikal segmentler postür ve propriosepsiyon için kritik merkezdir."
+    - "Kronik disfonksiyon; kısıtlılık + zayıf derin fleksör + sensorimotor bozukluk üçlüsüdür."
+    - "Tedavi, manual therapy + egzersiz + sensorimotor kombinasyonudur."
+  self_care:
+    - "Telefonu göz hizasında tut"
+    - "Uzun süre baş-önde duruştan kaçın"
+    - "Hafif nodding egzersizleri"
+  expectations:
+    - "2–4 haftada ağrıda azalma"
+    - "6–8 haftada propriosepsiyon ve rotasyon düzelmesi"
+    - "12 haftada stabil ve fonksiyonel kontrol"
+
+outcomes:
+  primary:
+    - "Upper cervical ROM"
+    - "Head reposition accuracy"
+    - "Pain (VAS)"
+  secondary:
+    - "NDI"
+    - "Sensorimotor test performansı"
+
+safety_notes:
+  - "Mobilizasyon sonrası ciddi baş dönmesi → durdur"
+  - "VBI bulguları → acil değerlendirme"
+  - "Şiddetli ağrı veya yeni nörolojik bulgu → sevk"
+
+documentation:
+  required_fields:
+    - "C0–C3 mobilite değerlendirmesi"
+    - "FRT (varsa)"
+    - "Sensorimotor kontrol (HRA)"
+    - "Palpasyon hassasiyeti"
+    - "Postür analizi"
+
+audit_quality:
+  checkpoints:
+    - "VBI taraması yapıldı mı?"
+    - "Upper cervical segmental restriksiyon doğru belirlendi mi?"
+    - "Sensorimotor kontrol testleri kaydedildi mi?"
+    - "Fonksiyonel ilerleme belgeleniyor mu?"

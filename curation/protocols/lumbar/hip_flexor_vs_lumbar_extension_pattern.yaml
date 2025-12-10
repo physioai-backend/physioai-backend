@@ -1,0 +1,208 @@
+id: hip_flexor_vs_lumbar_extension_pattern.v1.3
+
+title: Hip Flexor Tightness vs Lumbar Extension Fault (Differentiation + Motor Control)
+
+region: lumbar
+phase: subacute_or_chronic
+intended_user: physiotherapist
+
+metadata:
+  sources:
+    - O'Sullivan_2020_LowBackPain_MovementSystem
+    - DNS_Prague_School
+    - APTA_CPG_2021
+    - Falla_2004_Core_Dysfunction
+    - Kendall_MuscleTesting
+    - McGill_SpineStability
+  evidence_level: "Moderate – Strong clinical reliability for hip-spine differentiation"
+  notes: >
+    Bu protokol kalça fleksör kısalığı (iliopsoas/rectus femoris) ile
+    lumbar extension fault (lumbopelvik kontrol kaybı) arasındaki farkı
+    klinik olarak belirlemek ve yönetmek için oluşturulmuştur.
+    
+    Temel klinik ayrım:
+    - Bel ekstansiyonu ağrıyı artırıyorsa → lumbar extension fault
+    - Kalça ekstansiyonu kısıtlı + bel kompansasyonu varsa → hip flexor tightness
+    - Pelvis anterior tilt + kaburga flare → postural control bozukluğu
+
+indications:
+  - Yürürken / koşarken belin sıkışması
+  - Ayakta dururken “bel çukuru” artışı
+  - Kalça ekstansiyonunda belin öne kaçması
+  - Lunge/step-up sırasında belin aşırı ekstansiyona gitmesi
+  - Antrenman sırasında hip flexor tightness şüphesi
+  - Anterior pelvic tilt + kaburga flare
+
+contraindications:
+  absolute:
+    - Radiküler semptomlar
+    - Yeni motor defisit
+    - Cauda equina bulguları
+  relative:
+    - Yüksek irritabilite
+    - Extension DP pozitifse önce MDT extension protokolü
+    - Femoroacetabular sıkışma (FAI) akut alevlenme
+
+decision_rules:
+  classification: hip_flexor_vs_extension_pattern
+  require_centralization: false
+
+  proceed_if:
+    - "Kalça ekstansiyonu kısıtlı, bel ekstansiyonuyla kompansasyon"
+    - "Standing posture’da anterior tilt belirgin"
+    - "Thomas test pozitif"
+    - "Bridge veya hinge sırasında lumbar kaçış"
+
+  regress_if:
+    - "Egzersiz sonrası 24 saat > 4/10 lumbar ağrı"
+    - "Hinge sırasında bel ekstansiyon kompansasyonu"
+    - "Hip flexor stretching periferilize ediyorsa"
+
+tests:
+  hip_flexor_tests:
+    - "Thomas test (iliopsoas / RF)"
+    - "Ely test"
+    - "Prone hip extension – bel kompansasyon analizi"
+
+  lumbar_extension_fault_tests:
+    - "Hip hinge – lumbar kaçış"
+    - "Bridge – belin erken aktifleşmesi"
+    - "Standing rib flare test"
+    - "ASLR + core bracing"
+
+session_goals:
+  - Hip fleksör uzunluğunu değerlendirmek
+  - Lumbar extension kompansasyonunu azaltmak
+  - Kaburga–pelvis uyumunu düzeltmek
+  - Hinge ve lunge paternlerini düzeltmek
+  - DNS tabanlı pelvis kontrolü sağlamak
+
+dose:
+  hip_flexor_stretch:
+    items:
+      - "Half-kneeling iliopsoas stretch"
+      - "Thomas stretch (düşük irritabilite)"
+    hold: "20–30 saniye"
+    sets: "2–3"
+    freq_per_day: "1–2"
+    cues:
+      - "Bel çukuru kapalı"
+      - "Kaburga flare yok"
+
+  rectus_femoris_stretch:
+    items:
+      - "Standing quad stretch"
+      - "Couch stretch"
+    hold: "20–40 saniye"
+    sets: "2"
+    notes: "Diz ağrısı varsa modifiye"
+
+  core_anti_extension:
+    items:
+      - "Dead bug (step 1–2)"
+      - "Posterior pelvic tilt + breathing"
+      - "Pallof press intro"
+    reps: "8–12"
+    sets: "2–3"
+    freq_per_week: 3
+
+  hinge_retraining:
+    items:
+      - "Dowel hip hinge"
+      - "Wall hip hinge"
+      - "Hinge with rib control"
+    reps: "8–10"
+    sets: "2–3"
+    cues:
+      - "Bel değil, kalça bükülür"
+      - "Pelvis nötral"
+      - "Kaburga kapalı"
+
+progression:
+  criteria:
+    - "Standing rib flare azalması"
+    - "Hinge sırasında lumbar kaçış yok"
+    - "Hip extension ROM artışı"
+    - "Pain-free load tolerance artıyor"
+
+progression_rules:
+  - "Kompansasyon olursa seviye düşür"
+  - "Stretching sadece 0–3/10 arası olmalı"
+  - "Hinge formu bozulursa tekrar sayısı düşür"
+
+steps:
+  - level: 1
+    name: "Pelvis–Rib Alignment + Breathing"
+    items:
+      - "DNS 90/90 breathing"
+      - "Rib cage down cue"
+      - "Posterior pelvic tilt practice"
+
+  - level: 2
+    name: "Hip Flexor Lengthening"
+    items:
+      - "Half-kneeling iliopsoas stretch"
+      - "Thomas stretch"
+      - "Rectus femoris (RF) stretching"
+
+  - level: 3
+    name: "Anti-Extension Motor Control"
+    items:
+      - "Dead bug"
+      - "Posterior pelvic tilt + breathing"
+      - "Modified side plank"
+
+  - level: 4
+    name: "Movement Integration"
+    items:
+      - "Hinge practice"
+      - "Lunge with rib–pelvis alignment"
+      - "Step-up with neutral spine"
+
+education:
+  key_points:
+    - "Hip fleksör kısalığı → belin gereksiz ekstansiyona kaçmasına neden olur."
+    - "Lumbopelvik kontrol bel ağrısının ana belirleyicilerinden biridir."
+    - "Doğru solunum → core + pelvis kontrolü."
+    - "Amaç: belin değil kalçanın hareket etmesi."
+
+  self_care:
+    - "Uzun süre ayakta dururken pelvis nötral"
+    - "Her gün 2 kez short hip stretch"
+    - "Koşu/fitness öncesi 90/90 solunum"
+    - "Aşırı lordotik duruştan kaçın"
+
+  expectations:
+    - "1–2 haftada postür kontrolünde belirgin iyileşme"
+    - "3–4 haftada hinge/lunge formu düzelir"
+    - "6–8 haftada kalça ROM + stabilite artışı"
+
+outcomes:
+  primary:
+    - "Hip extension ROM"
+    - "Hinge quality"
+    - "Rib–pelvis alignments"
+  secondary:
+    - "Core anti-extension endurance"
+    - "Lumbopelvic control"
+    - "Movement quality"
+
+safety_notes:
+  - "Bel sıkışması artıyorsa → stretching yanlış yapılmış olabilir"
+  - "Hinge sırasında lumbar deviasyon → formu regres et"
+  - "Yeni radiküler bulgu oluşursa router yeniden çalışır"
+
+documentation:
+  required_fields:
+    - "Thomas test sonucu"
+    - "Prone hip extension kompansasyonu"
+    - "Hinge quality değerlendirmesi"
+    - "Rib–pelvis alignment"
+    - "Egzersiz formu"
+
+audit_quality:
+  checkpoints:
+    - "Gerçekten hip flexor tightness mı yoksa lumbar extension fault mu ayrıldı?"
+    - "Hinge testinde lumbar kaçış kaydedildi mi?"
+    - "DNS solunum kontrolü değerlendirildi mi?"
+    - "Stretching sırasında kaburga flare önlendi mi?"

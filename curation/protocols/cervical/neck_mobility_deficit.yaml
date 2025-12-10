@@ -1,0 +1,191 @@
+id: neck_mobility_deficit.v1.3
+
+title: Cervical – Neck Pain with Mobility Deficits (APTA CPG 2017 / Mobility Category)
+
+region: cervical
+phase: acute_or_subacute_or_chronic
+intended_user: physiotherapist
+
+metadata:
+  sources:
+    - APTA_CPG_2017_NeckPain
+    - APTA_CPG_2021_Update
+    - McKenzie_May_Cervical
+    - Maitland_Manual_Therapy_Cervical
+    - Thoracic_Manipulation_RCTs
+  evidence_level: "Strong – APTA CPG 2017-2021 tarafından yüksek kanıt seviyeli tedavi önerileri"
+  notes: >
+    Bu protokol; boyun ağrısı ile birlikte belirgin hareket açıklığı kaybı
+    (özellikle rotation ve lateral flexion), segmental mobilite kısıtlılığı ve
+    lokal/tipik referans paternlerinin görüldüğü klinik tablolar içindir.
+    Radiküler / nöral gerilme baskın değildir. Contraindications dışlandıktan sonra
+    aktif mobilizasyon + manuel terapi + thoracic interventions en güçlü yaklaşımdır.
+
+indications:
+  - Rotation veya lateral flexion ROM kaybı
+  - Tek veya iki taraflı lokal boyun ağrısı
+  - Segmental palpasyonda hipomobilite / sertlik
+  - Spurling negatif veya sadece lokal ağrı
+  - ULNT1 negatif veya hafif gerginlik
+  - Genellikle subakut epizod veya tekrarlayan boyun ağrısı öyküsü
+
+contraindications:
+  absolute:
+    - Myelopati bulguları
+    - Şiddetli radiküler tablo (motor kayıp, 2+ dermatom yayılımı)
+    - Vertebral arter / VBI bulguları
+    - Akut travma, kırık, ligament instabilitesi
+  relative:
+    - Yüksek irritabilite (VAS 8–10)
+    - Şiddetli baş ağrısı
+    - Osteoporoz (yüksek hız thrust yapılmamalı)
+    - Psikososyal yüksek risk (fear-avoidance → graded exposure gerekebilir)
+
+decision_rules:
+  classification: neck_mobility_deficit
+  proceed_if:
+    - "Aktif rotation/lateral flexion kısıtlı veya ağrılı"
+    - "Spurling testi negatif veya sadece lokal ağrı"
+    - "Nöral gerilme testleri negatif"
+    - "Segmental hipomobilite belirgin"
+  regress_if:
+    - "Distal parestezi gelişirse"
+    - "Mobilizasyon sonrası ağrı yayılımı artarsa"
+    - "Rotation tam end-range’de keskin radiküler ağrı oluşursa"
+  combination:
+    - "Cervical + thoracic mobilizasyon/manipülasyon"
+    - "Aktif mobilizasyon + motor kontrol"
+    - "Skapular stabilizasyon"
+    - "Ergonomi + self-mobilizasyon"
+
+session_goals:
+  - Rotation/lateral flexion hareket açıklığını artırmak
+  - Lokal kas-iskelet gerginliğini azaltmak
+  - Segmental mobiliteyi restore etmek
+  - Thoracic katkı ile boyun yükünü azaltmak
+  - Günlük fonksiyonlarda (bakış hareketleri, sürüş, bilgisayar) ağrıyı azaltmak
+
+dose:
+  active_mobility:
+    items:
+      - "Cervical rotation self-mobilization (towel-assisted)"
+      - "Cervical retraction → rotation progression"
+    reps: "8–12"
+    sets: "2–3"
+    freq_per_day: "3–5"
+
+  thoracic_extension_mobility:
+    items:
+      - "Foam roller thoracic extension"
+      - "Seated thoracic extension reach"
+    reps: "8–10"
+    sets: "2–3"
+
+  manual_therapy_options:
+    provider_applied: true
+    techniques:
+      - "Cervical PA mobilization (C3–C7)"
+      - "Unilateral PA mobilization (closing değil, nötral–açıcı aralık)"
+      - "Thoracic thrust / non-thrust"
+      - "Soft tissue release (levator, upper trap, scalenes)"
+    notes: >
+      Klinik tabloya göre closing veya opening bias seçilir.
+      Keskin ağrı veya yayılım olursa doz azaltılır.
+
+  scapular_control:
+    exercises:
+      - "Scapular setting"
+      - "Wall slide"
+      - "Serratus punch"
+    reps: "10–15"
+    sets: "2–3"
+    freq_per_week: "3–5"
+
+progression:
+  criteria:
+    - "Rotation ROM artıyor"
+    - "Ağrı 24 saatlik yanıt penceresinde azalıyor"
+    - "Functional tasks daha rahat"
+    - "Spurling sonrası lokal ağrı azalması"
+  progression_rules:
+    - "Irritabilite azaldıkça mobilizasyon aralığı artırılır"
+    - "Thoracic mobilite + scapular yüklenme ilerletilir"
+    - "Artan günlük ROM ile graded functional loading yapılır"
+
+steps:
+  - level: 1
+    name: "Pain Modulation & Mobility Restoration"
+    items:
+      - "Cervical retraction (düşük doz)"
+      - "Opening direction mobilizasyon"
+      - "Thoracic extension"
+
+  - level: 2
+    name: "Segmental Mobilization + Active ROM"
+    items:
+      - "Unilateral PA + active rotation"
+      - "Towel-assisted rotation"
+      - "Thoracic manipulation (endikasyon varsa)"
+
+  - level: 3
+    name: "Scapular & Cervical Motor Control"
+    items:
+      - "Deep neck flexor activation (DNF)"
+      - "Scapular stabilization"
+      - "Neck–thoracic–scapular koordinasyon"
+
+  - level: 4
+    name: "Functional Integration & Prevention"
+    items:
+      - "Çalışma ergonomisi"
+      - "Driving rotation drills"
+      - "Sport/occupation-specific drills"
+
+education:
+  key_points:
+    - "Hareket kısıtlılığı boyun ağrısının ana kaynağı olabilir."
+    - "Mobilizasyon ve aktif ROM en etkili tedavilerdendir."
+    - "Thoracic mobilite, boynun yükünü azaltır."
+    - "Skapular kontrol boyun stabilitesini artırır."
+  self_care:
+    - "Günde 3–5 mini mobilizasyon bloğu"
+    - "Ekran yüksekliği ayarı"
+    - "Uzun statik pozisyonlardan kaçınma"
+    - "Isı uygulaması irritabilite yüksekse rahatlatabilir"
+
+  expectations:
+    - "1–3 hafta içinde ROM artışı"
+    - "4–6 hafta içinde fonksiyonel rahatlama"
+    - "Alevlenmeler olabilir fakat süre/keskinlik azalır"
+
+outcomes:
+  primary:
+    - "Rotation ROM"
+    - "Pain NRS"
+    - "NDI (Neck Disability Index)"
+  secondary:
+    - "Thoracic mobility"
+    - "Scapular kontrol"
+    - "Functional tasks (driving, looking over shoulder)"
+
+safety_notes:
+  - "Yeni distal parestezi → nöral testler tekrar yapılmalı"
+  - "Vertigo, diplopi, dengesizlik → VBI taraması ve acil değerlendirme"
+  - "Mobilizasyon sonrası keskin artış olursa closing-pattern/facet değerlendirmesi yapılır"
+
+documentation:
+  required_fields:
+    - "Initial ROM (flexion/extension/rotation/lateral flexion)"
+    - "Segmental palpasyon"
+    - "Spurling / ULNT1 sonuçları"
+    - "Thoracic mobilite değerlendirmesi"
+    - "Immediate response"
+    - "24 saatlik yanıt"
+
+audit_quality:
+  checklists:
+    - "VBI / myelopati tarandı mı?"
+    - "ROM açıkça ölçüldü mü?"
+    - "Segmental mobilite belgelendi mi?"
+    - "Tedavi sonrası test–retest yapıldı mı?"
+    - "Ergonomi/self-mobilization eğitimi verildi mi?"

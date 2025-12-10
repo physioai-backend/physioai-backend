@@ -1,0 +1,185 @@
+id: lbp_neural_tension_slump.v1.3
+
+title: Neural Tension – Slump Bias (NOI + MDT Hybrid)
+
+region: lumbar
+phase: acute_or_subacute_or_chronic
+intended_user: physiotherapist
+
+metadata:
+  sources:
+    - McKenzie_May_Vol1
+    - APTA_CPG_2021
+    - Butler_Sensitive_Nervous_System
+    - Shacklock_Clinical_Neurodynamics
+  evidence_level: "Moderate–High for neural tension desensitization (sliders > tensioners)"
+  notes: >
+    Bu protokol, oturur pozisyonda slump testi ile belirgin provokasyon gösteren
+    sinir sistemi duyarlılığı (neural mechanosensitivity) için geliştirilmiştir.
+    Ana amaç mobilizasyon, yük modülasyonu ve semptom kontrollüdür.
+    İlk fazda “sliders”, daha sonra tolerans arttığında “mini-tensioners” eklenebilir.
+
+indications:
+  - Oturur slump pozisyonunda bacak arkasında çekilme/yanma/gerilme
+  - Boyun fleksiyonu ile provoke olan sinir hattı yanıtı
+  - Slump → diz ekstansiyonu → ayak dorsifleksiyonu sıralamasında belirgin gerginlik
+  - SLR/SLR-dorsiflexion pozitif ancak provokasyon derecesi slump testinden daha düşük (slump > SLR paterni)
+  - Yürüme veya uzun süre oturma sonrası sinir hattı hassasiyeti
+  - Kötü oturma toleransı (hamstring kısalığından çok nöral kaynaklı şikayet şüphesi)
+
+contraindications:
+  absolute:
+    - Yeni veya progresif motor kayıp
+    - Cauda equina bulguları (idrar/büyük abdest tutamama, saddle anestezi)
+    - Akut ciddi travma, tümör, enfeksiyon şüphesi
+  relative:
+    - Radiküler ağrıda şiddetli irritabilite (VAS 8–10) – önce high-irritability protokolü değerlendirilir
+    - Dorsifleksiyon ile hızlı ve belirgin periferilizasyon
+    - Diyabetik nöropati (yük kademeli ve düşük doz başlanır)
+    - Hamstring tear şüphesi (önce kas-tendon değerlendirmesi)
+
+decision_rules:
+  neural_category: slump_bias
+  proceed_if:
+    - "Sliders ile semptomlarda azalma veya daha yüzeysel his"
+    - "Slump pozisyonu kısa sürelerle tolere edilebiliyor"
+    - "Dorsifleksiyon provokasyonu seanslar içinde kademeli azalıyor"
+  regress_if:
+    - "Slump pozisyonunda yeni distal yayılım veya mevcut distal semptomda belirgin artış"
+    - "Mini-tensioner denemelerinde yanıcı distal ağrıda artış"
+    - "24 saatlik dönemde belirgin rebound soreness artışı"
+  combination:
+    - "Hamstring tightness eşlik ediyorsa yük paylaşımı modüle edilebilir (kas vs. sinir hissi ayrımı)"
+    - "Bel/kalça için belirgin extension/flexion/lateral DP varsa önce o çözülür, sonra glider eklenir"
+
+session_goals:
+  - Neural mechanosensitivity’nin azaltılması
+  - Sliders → mini-tensioner yönünde güvenli ve kademeli ilerleme
+  - Sinir hattında kayma ve dolaşımın artırılması
+  - Oturma toleransının artması
+  - Yürüme ve uzun oturma sonrası gerilme hissinin azalması
+
+dose:
+  slump_slider_basic:
+    reps: "12–20"
+    sets: "2–3"
+    freq_per_day: "2–4"
+    cues:
+      - "Boyun → diz → ayak sıralamasını koordineli ve yumuşak uygula"
+      - "Siniri GERME; sadece kaydırma hissinde kal (slider prensibi)"
+      - "Semptom penceresi 0–3/10 aralığında tutulmalı"
+
+  slump_slider_sync:
+    reps: "10–15"
+    sets: "1–2"
+    freq_per_day: "1–2"
+    notes: "Servikal fleksiyon ile alt ekstremite hareketi senkronize edilir; dura mobilizasyonu için erken evre yaklaşımı"
+
+  slump_mini_tensioner:
+    stage: "Low irritability"
+    reps: "6–10"
+    sets: "1–2"
+    cues:
+      - "End-range’e yakın ama tolere edilebilir noktada 1–2 saniyelik kısa duraklama"
+      - "Yanıcı distal ağrı, elektriklenme veya yeni periferilizasyon olursa egzersizi bırak"
+      - "Tensioner, sadece iyi tolere edilen slider fazından sonra eklenir"
+
+  seated_neutral_breaks:
+    freq_per_hour: "2–3 mini set"
+    notes: "Nöral dokular uzun süreli statik gerilmeyi sevmez; sık pozisyon değişimi ve kısa nötr molalar önemlidir."
+
+progression:
+  criteria:
+    - "Sliders 24–48 saat boyunca iyi tolere ediliyor (kalıcı distal artış yok)"
+    - "Distal semptomlarda yoğunluk veya alan olarak azalma"
+    - "Yürüme ve oturma sonrası gerilme hissinde hafifleme"
+  tensioner_progression:
+    - "Sadece irritabilite belirgin azaldıysa"
+    - "Dorsifleksiyon provokasyon eşiği yükseldiyse"
+    - "Sliders sonrası 24 saatlik dönemde rebound artış gözlenmiyorsa"
+
+steps:
+  - level: 1
+    name: "Basic Slump Slider"
+    items:
+      - "Oturur pozisyonda; önce boynu hafifçe bük, ardından dizini yavaşça uzat, sonra ayak bileğini dorsifleksiyona al"
+      - "Geri dönüşte sıralama tersine: ayak → diz → boyun"
+    progress_if:
+      - "Semptomlar daha yüzeysel/hafif hissediliyor veya daha geç ortaya çıkıyor"
+    regress_if:
+      - "Diz altına inen yanma/elektriklenme artıyorsa"
+
+  - level: 2
+    name: "Sync Sliders (Upper–Lower Kinematik Zincir)"
+    items:
+      - "Servikal ve alt ekstremite hareketlerini daha senkronize kullan (örneğin boyun nötre gelirken diz uzasın)"
+      - "Amaç, dura ve nöral dokularda akıcı kayma hissi oluşturmak"
+    notes: "Dura mobilizasyonunda erken–orta evre yaklaşımı"
+
+  - level: 3
+    name: "Mini Tensioners"
+    items:
+      - "End-range’e yakın ama tolere edilebilir pozisyonda 1–2 saniyelik kısa duraklamalar"
+      - "Yanma/elektriklenme artarsa menzili hemen azalt veya sliders’a geri dön"
+    regress_if:
+      - "Periferilizasyon veya 24 saatlik dönemde belirgin irritabilite artışı"
+
+  - level: 4
+    name: "Functional Sit–Stand Neural Load Control"
+    items:
+      - "Uzun oturmalar arasında sık ayağa kalkma ve kısa yürüyüşler"
+      - "Otur–kalk sırasında nöral yüklenmeyi fark etmeyi öğret (hamstring vs. nöral gerilme ayrımı)"
+      - "Günlük aktivitelerde aşırı uç gerilme pozisyonlarından kaçınma"
+    progress_if:
+      - "Sitting tolerance ve short-walk toleransı artıyor"
+    regress_if:
+      - "Gün sonu veya gece ağrılarında belirgin artış"
+
+progression_rules:
+  - "Sliders rahat ve stabil tolere edilmeden tensioners’a geçilmez"
+  - "Radiküler semptomlarda 0–3/10 pencere korunur; 4–5 uyarı, 6+ dur işaretidir"
+  - "Periferilizasyon veya yeni distal elektriklenme → otomatik olarak bir seviye gerileme (daha hafif slider veya sadece unloading)"
+  - "Aynı gün içinde hem yeni slider tipi hem de tensioner eklemekten kaçınılır; doz artışı kademeli yapılır"
+
+education:
+  key_points:
+    - "Sinir dokusu kas gibi ‘esnetilen’ değil, rayında kayması gereken bir dokudur"
+    - "Sliders, siniri germekten çok çevresindeki dokularla uyumlu hareket etmesini ve dolaşımını artırmaya yöneliktir"
+    - "Yanıcı/elektriklenme hissinde kalıcı artış, dozun fazla veya yönün uygun olmadığını gösterebilir"
+  self_care:
+    - "Uzun süreli oturma durumlarında her 30–60 dakikada bir kısa ayağa kalkma ve mini slider molaları planlayın"
+    - "Yürüyüş sonrası hafif, düşük menzilli slump slider uygulamak irritabiliteyi azaltmaya yardımcı olabilir"
+    - "Evde egzersiz yaparken ağrı penceresini 0–3/10 arasında tutmaya çalışın"
+  expectations:
+    - "Genellikle 48–72 saat içinde irritabilitede ve oturma/yürüme toleransında ölçülebilir hafif iyileşme beklenebilir"
+    - "Bazı günler dalgalanmalar normaldir; trendin genel olarak iyileşme yönünde olması önemlidir"
+    - "Tensioners sadece daha ileri aşamada ve iyi tolere edilen slider fazından sonra düşünülmelidir"
+
+outcomes:
+  primary:
+    - "Slump provokasyonunda azalma (daha yüksek açı veya daha düşük ağrı şiddeti)"
+    - "Neural tension hattında rahatlama hissi"
+    - "Sitting tolerance artışı"
+  secondary:
+    - "Walking tolerance artışı"
+    - "Dorsifleksiyon provokasyon eşiğinde yükselme"
+    - "Hastanın hareket korkusunda (kinesiophobia) azalma"
+
+safety_notes:
+  - "Yeni veya artan distal elektriklenme, yanma veya uyuşma → doz azaltımı veya protokol regresyonu"
+  - "Yeni motor kayıp, idrar/büyük abdest bozukluğu veya saddle anestezi gelişirse acil tıbbi değerlendirme gerekir"
+  - "Diyabetik nöropati veya benzeri durumlarda doz her zaman düşükten başlatılmalı ve yavaş artırılmalıdır"
+
+documentation:
+  required_fields:
+    - "Baseline slump yanıtı (açı, semptom tipi ve şiddeti)"
+    - "Slider toleransı ve kullanılan menzil"
+    - "Mini-tensioner denemeleri ve toleransı"
+    - "Dorsifleksiyon provokasyon seviyesi ve zaman içindeki değişimi"
+    - "24 saatlik yanıt profili (artış/azalma, gün içi dalgalanmalar)"
+
+audit_quality:
+  checkpoints:
+    - "Sliders doğru prensiplerle (slider > tensioner, 0–3/10 pencere) uygulanmış mı?"
+    - "Neural yük ile hamstring kas-tendon yükü klinik olarak ayrıştırılmış mı?"
+    - "Periferilizasyon ve irritabilite değişimleri sistematik olarak kaydedilmiş mi?"

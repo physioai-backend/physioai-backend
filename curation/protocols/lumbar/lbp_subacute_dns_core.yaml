@@ -1,0 +1,210 @@
+id: lbp_subacute_dns_core.v1.3
+
+title: DNS-Based Lumbopelvic Motor Control (Subacute LBP – Anti-Extension / Core Pattern)
+
+region: lumbar
+phase: subacute_or_chronic
+intended_user: physiotherapist
+
+metadata:
+  sources:
+    - APTA_CPG_2021
+    - Liebenson_RehabilitationBooks
+    - DNS_Prague_School_Protocols
+    - McGill_LowBackDisorders
+    - O’Sullivan_Pain_System_Model
+  evidence_level: "Moderate–High for improving lumbopelvic stability and movement control"
+  notes: >
+    Bu protokol, akut mekanik ağrı dönemi geçtikten sonra (genelde 1–3 hafta),
+    motor kontrol bozukluğu, anterior tilt, rib flare, QL overactivity, paraspinal guarding,
+    yetersiz derin core aktivasyonu (TA/IO/diaphragm) ve uygun olmayan hareket stratejileri
+    olan kişiler için tasarlanmıştır.
+
+    DNS (Dynamic Neuromuscular Stabilization) + McGill + O'Sullivan yaklaşımı harmanlanmıştır.
+
+indications:
+  - Subakut bel ağrısı (ağrı azaldı ama stabil değil)
+  - Rib flare / anterior pelvic tilt
+  - Abdominal bracing zayıf
+  - Tek ayak dengesizlik
+  - Hinge pattern bozukluğu
+  - Fazla bel kavsi (lordotik kontrol eksikliği)
+  - Paraspinal kas aşırı aktivitesi
+  - Uzun dönem intermittan ağrı
+
+contraindications:
+  absolute:
+    - Akut ciddi ağrı (VAS 7+)
+    - Motor kayıp
+    - Radiküler şiddetli ağrı
+  relative:
+    - Hâlâ belirgin yön tercihi varsa önce MDT tamamlanmalı
+    - Sinir gerilimi belirginse önce neural tension yönetilmeli
+
+decision_rules:
+  classification: dns_motor_control
+  require_centralization: false
+
+  proceed_if:
+    - "Ağrı subakut (azaldı fakat stabil değil)"
+    - "Rib flare / anterior tilt var"
+    - "Derin core aktivasyonu zayıf"
+    - "Hinge bozuk"
+    - "Tek ayak görevlerde kontrol kötü"
+    - "Hareketle instabilite hissi"
+
+  regress_if:
+    - "Ağrı > 3/10 kalıcı artış"
+    - "Bel kavsi belirginleşiyor"
+    - "Kas spazmı artıyor"
+    - "Neural semptom başlıyor"
+
+tests:
+  movement_control:
+    - "Active straight leg raise"
+    - "Hip hinge pattern"
+    - "Single-leg balance"
+    - "Side plank test"
+    - "Bridge test"
+    - "Curl-up endurance"
+
+  postural_control:
+    - "Rib flare gözlemi"
+    - "Anterior pelvic tilt ölçümü"
+    - "Breathing pattern analizi"
+    - "Paraspinal hypertone palpasyonu"
+
+session_goals:
+  - Derin core aktivasyonu kazandırma
+  - Lumbopelvik nötral pozisyonu öğretme
+  - Hip-dominant hareket stratejisini yeniden oluşturma
+  - Fazla bel kavsini azaltma
+  - fonksiyonel hareketlerde stabilizasyon kazanma
+
+dose:
+  breathing_diaphragm:
+    items:
+      - "Crocodile breathing (karna doğru nefes)"
+      - "360° abdominal expansion"
+    reps: "6–8 nefes"
+    sets: "3"
+    cues:
+      - "Alt kaburgalar yukarı değil dışa doğru açılmalı"
+      - "Bel boşluğu değişmemeli"
+
+  dead_bug_progressions:
+    level_1:
+      - "90/90 hold (posterior tilt minimal)"
+      - "Heel taps"
+    level_2:
+      - "Contralateral arm–leg reach"
+      - "Band-resisted variations"
+    reps: "8–12"
+    sets: "2–3"
+
+  dns_positions:
+    items:
+      - "3-month supine DNS pattern"
+      - "6-month prone pattern"
+      - "Bear position (kol diz)"
+      - "Side-lying 3-month position"
+    notes: "Her pozisyonda 20–30 sn stabil tutuş"
+
+  hinge_training:
+    items:
+      - "Dowel ile hip hinge"
+      - "Wall tap hinge"
+      - "Romanian hinge pattern"
+    cues:
+      - "Bel değil kalça hareket etsin"
+      - "Göğüs kafesi aşağı–içe"
+
+progression:
+  criteria:
+    - "Rib flare azalıyor"
+    - "Dead bug kontrolü artıyor"
+    - "Hinge patern temizleşiyor"
+    - "Single-leg kontrol artıyor"
+    - "Paraspinal hipertoni azalıyor"
+
+progression_rules:
+  - "Ağrı 0–3 arası kabul edilebilir"
+  - "Rib flare artıyorsa step geri"
+  - "Hip hinge bozuluyorsa yük azalt"
+  - "DNS pozisyonları stabil değilse süre azalt"
+
+steps:
+  - level: 1
+    name: "Breathing + Rib Control"
+    items:
+      - "Crocodile breathing"
+      - "360° expansion"
+      - "Pelvis nötral farkındalık"
+
+  - level: 2
+    name: "Core Activation (Dead Bug Phase)"
+    items:
+      - "90/90 hold"
+      - "Heel taps → arm/leg reach"
+      - "Anti-extension control"
+
+  - level: 3
+    name: "DNS Patterns"
+    items:
+      - "3-month supine"
+      - "6-month prone"
+      - "Bear → short plank core"
+
+  - level: 4
+    name: "Functional Integration"
+    items:
+      - "Hinge restoration"
+      - "Hip-dominant squat"
+      - "Single-leg stability"
+
+education:
+  key_points:
+    - "Subakut dönemde ağrının sebebi çoğunlukla kontrol eksikliğidir"
+    - "Derin core kasları nefesle birlikte aktive olur"
+    - "Rib flare → belin aşırı kavslanması demektir"
+    - "Hareket kalitesi ağrıdan daha önemlidir"
+
+  self_care:
+    - "Gün içinde rib flare kontrolü"
+    - "Otururken nötral pelvis"
+    - "Yürürken bel boşluğu korunmalı"
+    - "Ağır kaldırmada hinge kullan"
+
+  expectations:
+    - "2 hafta içinde kontrol belirgin artar"
+    - "4–6 haftada stabil hareket paternleri"
+    - "İntermittan ağrılarda ciddi azalma"
+
+outcomes:
+  primary:
+    - "Hinge kalitesi"
+    - "Dead bug kontrolü"
+    - "Rib flare ölçümü"
+  secondary:
+    - "Single-leg test"
+    - "Core endurance"
+
+safety_notes:
+  - "Ağrı 3/10 üzeri olursa regres"
+  - "Yeni radiküler belirti olursa router tekrar çalışır"
+  - "Nefes kesilmesi → yanlış bracing"
+
+documentation:
+  required_fields:
+    - "Rib flare analizi"
+    - "Pelvic tilt ölçümü"
+    - "Dead bug kalitesi"
+    - "Hinge testi"
+    - "Side plank süresi"
+
+audit_quality:
+  checkpoints:
+    - "Akut yön tercihi net dışlandı mı?"
+    - "Nefes paternleri değerlendirildi mi?"
+    - "Pelvis/rib kontrolü kaydedildi mi?"
+    - "DNS paternler uygulanabilir mi?"

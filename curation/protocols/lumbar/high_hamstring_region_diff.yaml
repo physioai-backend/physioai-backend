@@ -1,0 +1,183 @@
+id: high_hamstring_region_diff.v1.3
+
+title: High Hamstring / Ischial Region – Tendinopati vs Deep Gluteal vs Lumbar Referral
+
+region: lumbar_posterior_thigh
+phase: subacute_or_chronic
+intended_user: physiotherapist
+
+metadata:
+  sources:
+    - Proximal_Hamstring_Tendinopathy_Reviews
+    - Deep_Gluteal_Syndrome_Consensus_2014
+    - APTA_CPG_2021
+    - Butler_Sensitive_Nervous_System
+    - McKenzie_May_Vol1
+  evidence_level: "Moderate – Klinik test kombinasyonları ve yüklenme paternleriyle ayırıcı tanı"
+  notes: >
+    Bu protokol; ischial tuberosity çevresinde, oturma ve koşu ile provoke olan
+    “yüksek hamstring bölgesi” ağrılarında üç ana kaynağı ayırt etmeye odaklanır:
+    (1) Proximal hamstring tendon/kök tendinopatisi,
+    (2) Deep gluteal / sciatic entrapment (piriformis, obturator internus vb.),
+    (3) Lumbar/sakral kökenli referral.
+    Amaç, tam bir rehab programı yazmaktan çok, doğru alt protokole yönlendirme yapmaktır.
+
+indications:
+  - Ischial tuberosity çevresinde lokal veya hat şeklinde ağrı
+  - Uzun süre oturma ile artan oturma kemikleri / kalça arkası ağrısı
+  - Koşu, sprint, yokuş/slope koşu veya hamstring yüklenmesiyle provokasyon
+  - Posterior uylukta çekilme, hassasiyet veya “yüksek hamstring” bölgesi gerginliği
+  - Slump / SLR ile posterior chain gerilme hissi (nöral komponent şüphesi)
+  - Tek taraflı veya asimetrik posterior kalça–uyluk ağrısı
+
+contraindications:
+  absolute:
+    - Akut grade III hamstring rupture (şiddetli hematom, yürüyememe)
+    - Proximal hamstring avulsion fracture şüphesi
+    - Şiddetli motor defisit / progresif radikülopati
+    - Red flag (tümör, enfeksiyon, sistemik inflamatuar tablo şüphesi)
+  relative:
+    - Çok erken akut faz (ilk 48–72 saat, agresif test/germe yok)
+    - Antikoagülan kullanan ve ciddi hematom riski olan hastalar
+    - İleri irritabilite (VAS 8–10, gece ağrısı baskın)
+
+decision_rules:
+  classification: high_hamstring_region_pattern
+  proceed_if:
+    - "Ağrı yüksek hamstring / ischial bölgeye lokalize veya posterior uyluğa yayılıyor"
+    - "Oturma, koşu veya hamstring yüklenmesiyle provoke oluyor"
+  regress_if:
+    - "Motor kayıp, yaygın dermatomal ağrı, gece terleme + kilo kaybı"
+    - "Oturmayla dayanılmaz düzeyde nörojenik ağrı (DGS / ciddi nöral sıkışma şüphesi)"
+
+  proximal_hamstring_suggested_if:
+    - "Ischial tuberosity/proximal tendon palpasyonu ile lokal, parmakla gösterilebilir hassasiyet"
+    - "Resisted knee flexion (özellikle hip flexed pozisyonlarda) ile ağrı belirgin artıyor"
+    - "Uzun adım, hızlanma, yokuş yukarı koşu ile ağrı"
+    - "SLR/slump testinde daha çok kas gerilmesi hissi; nöral bias ile dramatik değişim yok"
+
+  deep_gluteal_suggested_if:
+    - "Prolonged sitting ile kalça derininde ve uyluğa inen yanıcı/elektriksel ağrı"
+    - "FAIR testi, piriformis stretch, deep glute palpasyonunda sinir hattına yayılan ağrı"
+    - "Kalça rotasyon, adduksiyon, fleksiyon kombinasyonları ile sinir tipi ağrı (sadece kas ağrısı değil)"
+    - "SLR/slump + hip IR/ER ile ağrı modüle oluyorsa"
+
+  lumbar_referral_suggested_if:
+    - "Lumbar hareketlerle (özellikle flexion/extension) ağrıda anlamlı değişim"
+    - "Dermatomal pattern, bel ağrısıyla korelasyon"
+    - "Pure MDT directional preference paternine benzer yanıt (extension/flexion DP)"
+    - "Bel müdahalesiyle (REIL/Flexion reps) posterior uyluk ağrısının modüle olması"
+
+  combination:
+    - "Proximal hamstring + lumbar referral birlikte olabilir; hangisi daha çok modüle ediyorsa öncelik ona verilir"
+    - "Deep gluteal + nöral komponent birlikteyse önce irritabilite azaltılır, sonra yüklenme artırılır"
+
+session_goals:
+  - High hamstring bölgesindeki ağrının baskın kaynağını netleştirmek (tendon vs deep gluteal vs lumbar referral)
+  - Hatalı agresif germe/manipülasyonları azaltmak
+  - Uygun alt protokole güvenle yönlendirmek
+  - Erken fazda güvenli yüklenme aralığını belirlemek
+
+dose:
+  gentle_isometric_hamstring:
+    reps: "5–10"
+    hold: "10–20 saniye"
+    sets: "1–2"
+    freq_per_day: "1–2"
+    notes: "Proximal hamstring tendinopati şüphesinde yük toleransını test etmek için düşük doz"
+
+  deep_glute_offloading_positions:
+    positions:
+      - "Sırtüstü, dizler bükülü, kalça hafif abd/ER"
+      - "Yan yatış, kalça hafif fleksion, yastık desteği"
+    duration: "3–5 dakika"
+    freq_per_day: "2–3"
+    notes: "Deep gluteal/internal entrapment şüphesinde oturma provokasyonunu dengelemek için"
+
+  low_dose_neural_slider_sciatic:
+    reps: "8–10"
+    sets: "1"
+    freq_per_day: "1"
+    notes: "Belirgin neural tension bulgusu varsa, periferilizasyon olmadan sinir kaydırma"
+
+steps:
+  - level: 1
+    name: "Klinik Ayrım – Proximal Hamstring vs Deep Gluteal vs Lumbar"
+    items:
+      - "Lumbar hareket taraması (flexion/extension/SGIS) ve ağrı modülasyonu"
+      - "Ischial tuberosity & proximal hamstring palpasyonu"
+      - "Resisted knee flexion (farklı kalça açıları ile)"
+      - "SLR + ankle DF + neck flexion (nöral bias)"
+      - "Slump testi (oturmada nöral komponent analizi)"
+      - "FAIR test, piriformis stretch, deep glute palpasyonu"
+    progress_if:
+      - "Tek bir kaynak veya baskın iki komponent netleşiyor"
+    regress_if:
+      - "Ciddi nöral sıkışma veya red flag bulguları"
+
+  - level: 2
+    name: "Güvenli Modülasyon – Kaynak Bazlı Mini Denemeler"
+    items:
+      - "Hamstring için düşük doz izometrik yükleme (tendon şüphesi varsa)"
+      - "Deep gluteal off-loading pozisyonları"
+      - "Bel DP paternine göre düşük doz lumbar müdahale (REIL veya flexion reps test)"
+      - "Sciatic neural slider – sadece periferilizasyon yoksa"
+    notes: "Amaç: Hangi yapının (tendon, sinir, lumbar) daha çok yanıt verdiğini görmek"
+
+  - level: 3
+    name: "Alt Protokole Yönlendirme"
+    items:
+      - "Proximal hamstring dominant ise: spesifik hamstring tendinopati rehab protokolüne yönlendir"
+      - "Deep gluteal dominant ise: piriformis_gluteal_sciatic_entrapment protokolüne yönlendir"
+      - "Lumbar referral baskın ise: ilgili MDT lumbar protokollerine (extension/flexion/lateral DP vb.) geçiş"
+    progress_if:
+      - "Posterior zincir ağrısının birincil kaynağı netleşti"
+
+progression_rules:
+  - "Belirgin tendinopati varsa yüksek hızda germe + balistik yüklenmeden kaçın"
+  - "Deep gluteal entrapmentta sert yüzeyde uzun süre oturma süresini sınırlayıp aralıklı kalkma planla"
+  - "Lumbar referral varsa, bel protokolü ile posterior ağrı modüle oluyorsa hamstringi agresif germeye gerek yok"
+  - "Test–retest (aynı seansta ve seanslar arası) mutlaka kayıt altına alınır"
+
+education:
+  key_points:
+    - "Kalça arkası / yüksek hamstring bölgesindeki ağrı tek bir kaynaktan gelmeyebilir; kas-tendon, sinir ve bel kökenli bileşenler üst üste binebilir."
+    - "Doğru sınıflama, yanlış yapı üzerine yüklenmeyi önlemek için kritiktir."
+    - "Oturuş süresi, koşu tekniği ve bel yüklenmesi birlikte değerlendirilmelidir."
+  self_care:
+    - "Uzun süre otururken 30–45 dakikada bir kalkıp kısa yürüyüş"
+    - "Ağrıyı 0–3/10 aralığında tutacak düzeyde hareket"
+    - "Ani hızlanma, sprint, yokuş koşusu gibi yüksek hamstring yüklenmelerine dönüşü kademeli planlama"
+  expectations:
+    - "Doğru alt protokole yönlendirme ile 2–6 hafta içinde patern daha öngörülebilir hâle gelir."
+    - "Tendinopatilerde adaptasyon zaman alır; sinir kaynaklı ağrıda doz kontrolü daha hassastır."
+
+outcomes:
+  primary:
+    - "Baskın patojenik kaynağın (tendon vs sinir vs lumbar) netleştirilmesi"
+    - "Seçilen alt protokolle semptom modülasyonu"
+  secondary:
+    - "Oturma toleransında değişim"
+    - "Koşu/yürüme toleransında değişim"
+    - "SLR/slump ve palpasyon bulgularında iyileşme"
+
+safety_notes:
+  - "Ani kuvvet kaybı, yaygın nörolojik bulgular, gece ağrısı + sistemik semptomlar → hekim sevki"
+  - "Nöral slider sırasında bacakta yaygın, uzun süreli periferilizasyon olursa egzersizi durdur"
+  - "Hamstring izometrik yükleme sırasında ani 'kopma' hissi olursa egzersiz sonlandırılır ve travma protokolü düşünülür"
+
+documentation:
+  required_fields:
+    - "Baseline symptom map (ischial, deep glute, posterior thigh)"
+    - "Lumbar ROM ve directional preference yanıtı"
+    - "Ischial/proximal tendon palpasyon bulguları"
+    - "Resisted knee flexion test bulguları"
+    - "SLR + slump + nöral bias sonuçları"
+    - "Deep gluteal test sonuçları (FAIR, palpasyon vb.)"
+    - "Seçilen yönlendirme (hamstring vs deep gluteal vs lumbar)"
+
+audit_quality:
+  checkpoints:
+    - "En az bir lumbar, bir tendon ve bir nöral test kullanıldı mı?"
+    - "Karar tek teste değil, test kombinasyonuna dayandırıldı mı?"
+    - "Alt protokole geçiş gerekçesi not edildi mi?"

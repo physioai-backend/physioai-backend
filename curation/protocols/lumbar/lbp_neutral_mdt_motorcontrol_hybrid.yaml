@@ -1,0 +1,91 @@
+id: lbp_neutral_mdt_motorcontrol_hybrid.v1.3
+
+title: Neutral Zone – Motor Kontrol + MDT Hybrid (Ani Takılma / Klik Hissi)
+
+region: lumbar
+phase: subacute_or_chronic
+intended_user: physiotherapist
+
+metadata:
+  sources:
+    - APTA_CPG_2021
+    - O’Sullivan_Pain_Model
+    - Sahrmann_Movement_Impairment
+    - DNS_Prague_School
+    - McKenzie_May_Vol1
+  evidence_level: "Low–Moderate – Motor kontrol ve instabilite paternleri, klinik uzlaşı"
+  notes: >
+    Bu protokol, belde ani takılma / klik hissi, neutral pozisyonda gevşeklik ve
+    kontrolsüzlük hissi tarifleyen hastalarda, segmental instabilite + motor kontrol
+    eksikliğini hedefleyen bir hibrit MDT / stabilizasyon yaklaşımı sunar.
+
+indications:
+  - "Hareket ederken belde ani takılma veya klik hissi"
+  - "Bel bölgesinde gevşeklik, güven eksikliği hissi"
+  - "Tekrarlayan bel tutulmaları, sık ataklar"
+  - "Bel ağrısı genellikle orta hatta veya hafif unilateral, bacağa yayılmıyor"
+  - "Ağrı çoğunlukla neutral bölgeden çıkarken (hareket başlangıcı) hissediliyor"
+
+contraindications:
+  - "Belirgin radiküler bulgular, ilerleyici güç kaybı"
+  - "Şiddetli ağrı ve yüksek irritabilite (önce semptom modülasyonu gerekli)"
+  - "Aktif inflamatuar veya sistemik hastalık bulguları"
+
+red_flags:
+  - "İdrar / gaita kontrol kaybı veya belirgin değişiklikler"
+  - "İki bacakta ilerleyici güç kaybı veya yürüme güçlüğü"
+  - "Gece terlemesi, kilo kaybı, kanser öyküsü"
+  - "Travma sonrası ciddi yapısal instabilite şüphesi"
+
+baseline_measures:
+  - "VAS/NPRS bel ağrısı düzeyi"
+  - "Oswestry Disability Index (ODI)"
+  - "Aktif hareketlerde (flex/ext) başlangıç ve son noktadaki ağrı kalitesi"
+  - "Prone instability testi veya segmental provokasyon testleri (varsa)"
+
+key_findings:
+  - "Aktif hareket başlangıcında ani takılma / klik hissi"
+  - "Hastanın 'belim sanki yerinden çıkacak' veya 'gevşek' hissi tariflemesi"
+  - "Nörolojik muayenenin çoğunlukla normal olması"
+  - "Tekrarlayan epizodlar, belirgin travma olmadan kilitlenme atakları"
+
+program:
+  goals:
+    - "Bel çevresinde segmental motor kontrolü artırmak"
+    - "Neutral zon kontrolünü yeniden kazandırmak"
+    - "Hastanın hareket korkusunu azaltmak, graded exposure"
+    - "Günlük yaşamda kor uyumlu hareket stratejilerini öğretmek"
+  phases:
+    - name: "1. Faz – Semptom Modülasyonu ve Temel Motor Kontrol"
+      focus:
+        - "Ağrıyı provoke etmeyen neutral pozisyon bulma"
+        - "Diyafragmatik solunum ve düşük yükte kor aktivasyonu"
+        - "McKenzie neutral loading prensipleri ile rahatlama pozisyonları"
+      examples:
+        - "Hook-lying (dizler bükülü) pozisyonda diyafragmatik solunum"
+        - "Supine abdominal bracing – düşük yük, ağrısız aralıkta"
+        - "Bel nötral pozisyon farkındalık eğitimi (ayna / dokunsal feedback ile)"
+
+    - name: "2. Faz – Yük Altında Motor Kontrol ve Stabilizasyon"
+      focus:
+        - "Neutral pozisyonda segmental stabilizasyonu yük altında sürdürme"
+        - "DNS / Sahrmann temelli hareket eğitimi"
+        - "Fonksiyonel paternlerde (otur-kalk, öne eğilme) kontrol"
+      examples:
+        - "Quadruped pozisyonda karşı kol–bacak kaldırma (bird-dog) – ağrısız aralıkta"
+        - "Hip hinge eğitimi – bel nötral, kalçadan hareket"
+        - "Lunge / split squat varyasyonları – kontrollü, düşük yükle"
+
+    - name: "3. Faz – Graded Exposure ve Spor / İşe Dönüş"
+      focus:
+        - "Hastanın korktuğu paternleri (daha ağır kaldırma, rotation vb.) kademeli yeniden tanıtma"
+        - "Tekrar eden tutukluk ataklarını önlemeye yönelik egzersiz rutini"
+      examples:
+        - "Kademeli deadlift varyasyonları (kettlebell from block → floor)"
+        - "Rotasyon içeren fonksiyonel egzersizler (örn. cable chop)"
+        - "Ev / iş için kişiye özel 10–15 dakikalık kor programı"
+
+follow_up:
+  - "2–4 haftada bir ODI ve hareket kalitesi yeniden değerlendirilir."
+  - "Tekrarlayan kilitlenme ataklarının sıklığı ve şiddeti kaydedilir."
+  - "Yük altında güven hissi ve korku kaçınma inançları sorgulanır."

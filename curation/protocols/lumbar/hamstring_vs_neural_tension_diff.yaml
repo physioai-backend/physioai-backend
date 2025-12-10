@@ -1,0 +1,178 @@
+id: hamstring_vs_neural_tension_diff.v1.3
+
+title: Posterior Chain – Hamstring vs Neural Tension Differentiation
+
+region: lumbar_posterior_thigh
+phase: acute_or_subacute_or_chronic
+intended_user: physiotherapist
+
+metadata:
+  sources:
+    - Proximal_Hamstring_Tendinopathy_Reviews
+    - Butler_Sensitive_Nervous_System
+    - McKenzie_May_Vol1
+    - APTA_CPG_2021
+    - Deep_Gluteal_Syndrome_Consensus_2014
+  evidence_level: "Moderate – Klinik test kombinasyonları kas vs sinir ayrımında güçlüdür"
+  notes: >
+    Bu protokol, posterior uyluk ağrısında hamstring kas–tendon kaynaklı tablo ile
+    nöral kökenli (siyatik/tibial/femoral) mekanosensitiviteyi ayırt etmek için geliştirilmiştir.
+    Amaç doğru alt protokole (hamstring rehab, neural tension protokolü veya DGS protokolü) 
+    güvenle yönlendirmektir.
+    SLR/slump + resisted knee flexion + palpasyon + nöral bias testleri birlikte yorumlanır.
+
+indications:
+  - Posterior uylukta lokalize veya yayılan ağrı
+  - Running/sprint sonrası başlayan ağrı (hamstring overload şüphesi)
+  - Prolonged sitting sonrası posterior thigh pain (hamstring veya sinir overlapped olabilir)
+  - SLR/slump sırasında posterior chain gerilme hissi
+  - Proximal hamstring tendon palpasyonunda hassasiyet
+  - Resisted knee flexion ile ağrı (hamstring load-dependent)
+  - Ankle DF veya cervical flexion ile ağrı modülasyonu (nöral bias)
+
+contraindications:
+  absolute:
+    - Akut grade III hamstring rupture
+    - Belirgin motor kayıp
+    - Dermatomal pattern + radiküler tablo
+    - Cauda equina
+  relative:
+    - İlk 48–72 saat akut strain (agresif stretch uygulanmaz)
+    - Hamstring avulsion şüphesi
+    - Sistemik inflamatuar hastalık şüphesi
+
+decision_rules:
+  classification: hamstring_vs_neural_differentiation
+  proceed_if:
+    - "Posterior uyluk ağrısı var"
+    - "SLR/slump ile gerilme hissi tarif ediyor"
+    - "Hamstring yüklenme testleri ile semptom değişiyor"
+  regress_if:
+    - "Yeni motor kayıp"
+    - "Dermatomal sürekli bacak ağrısı"
+    - "Gece ağrısı / red flag"
+
+  hamstring_suggested_if:
+    - "Resisted knee flexion ile ağrı belirgin artıyor"
+    - "Ischial tuberosity/proximal tendon palpasyonunda lokal hassasiyet"
+    - "Ankle DF veya neck flexion eklenince semptom belirgin değişmiyor"
+    - "Sprint/stride patternde provokasyon"
+
+  neural_tension_suggested_if:
+    - "SLR/slump ile ağrı belirgin artıyor"
+    - "Ankle DF veya cervical flexion ile ağrı modüle oluyor"
+    - "Çizgisel/hat şeklinde sinir gerilmesi hissi"
+    - "Prolonged sitting ile provokasyon > sprint provokasyonu"
+
+session_goals:
+  - Posterior chain ağrısında kas vs sinir ayrımını netleştirmek
+  - Doğru alt protokole klinik güvenle geçmek
+  - Aşırı germe veya yük hatalarını önlemek
+  - Test–retest ile paternin netleşmesini sağlamak
+
+dose:
+  gentle_hamstring_isometrics:
+    reps: "5–10"
+    hold: "5–10 sn"
+    sets: "1–2"
+    freq_per_day: "1–2"
+    notes: >
+      Hamstring overload şüphesi olan hastalarda hızlı test–retest etkisi verir.
+      Nöral tablo varsa genelde semptom değiştirmez.
+
+  low_dose_neural_slider:
+    reps: "8–10"
+    sets: "1"
+    freq_per_day: "1"
+    notes: >
+      SLR/slump ile modüle olan hastada, peripheralization yoksa kullanılabilir.
+      DF toleransı düşükse PF bias ile yapılır.
+
+  posterior_chain_mobility:
+    reps: "10–12"
+    sets: "1–2"
+    freq_per_day: "1–2"
+    notes: "Aşırı germe yok; omurga nötr, hareket kalça üzerinden."
+
+steps:
+  - level: 1
+    name: "Kombine Klinik Testler – İlk Ayrım"
+    items:
+      - "SLR + ankle DF/neck flexion"
+      - "Slump – slump > slr veya slr > slump paterni"
+      - "Resisted knee flexion prone/standing"
+      - "Proximal hamstring tendon palpasyonu"
+      - "Deep glute/piriformis palpasyonu (DGS overlap için)"
+    progress_if:
+      - "Hamstring veya nöral pattern belirginleşiyor"
+    regress_if:
+      - "Dermatomal pattern"
+      - "Motor kayıp"
+
+  - level: 2
+    name: "Low-Load Modulation – Güvenli Deneme"
+    items:
+      - "Hamstring isometric (şüpheli hamstring overload)"
+      - "Low-dose neural slider"
+      - "Posterior chain hip hinge mobilizasyonu"
+    notes: >
+      Amaç: hangisinin semptomu daha çok modüle ettiğini görmek.
+      (kas vs sinir)
+
+  - level: 3
+    name: "Alt Protokole Yönlendirme"
+    items:
+      - "Hamstring dominant → hamstring rehab protokolü"
+      - "Neural dominant → lbp_neural_tension_slr / slump / femoral"
+      - "DGS bulguları → piriformis_gluteal_sciatic_entrapment"
+    progress_if:
+      - "Ana kaynak net"
+    regress_if:
+      - "Karışık tablo → tekrar test–retest"
+
+progression_rules:
+  - "Kas dominant tabloda agresif sinir germe yapılmaz"
+  - "Nöral dominant tabloda hız–güç–sprint aktiviteleri geciktirilir"
+  - "Karar belirsizse 48–72 saat içinde tekrar değerlendirme"
+  - "Her seans test–retest yapılır (SLR/slump + resisted flexion)"
+
+education:
+  key_points:
+    - "Posterior uyluk ağrısı her zaman sinir kaynaklı değildir."
+    - "Kas-tendon ağrısı ile nöral gerilme hissi birbirine çok benzeyebilir."
+    - "Doğru sınıflama, doğru egzersiz programını belirler."
+  self_care:
+    - "0–3/10 aralığında hareket"
+    - "Uzun oturma periyotlarında ayağa kalkma"
+    - "Ani sprint/patlayıcı yükler erken dönemde yapılmaz"
+  expectations:
+    - "1–2 hafta içinde tablo netleşir"
+    - "Doğru protokole geçince semptom daha hızlı modüle olur"
+
+outcomes:
+  primary:
+    - "Kas vs sinir ayrımının netleşmesi"
+    - "Seçilen alt protokolün semptomu modüle etmesi"
+  secondary:
+    - "SLR/slump ve resisted knee flexion değişimleri"
+    - "Posterior chain fonksiyonunda iyileşme"
+
+safety_notes:
+  - "Hamstring avulsion şüphesinde agresif test yok"
+  - "Nöral slider ile periferilizasyon olursa doz azalt"
+  - "Motor kayıp varsa acil değerlendirme"
+
+documentation:
+  required_fields:
+    - "SLR + nöral bias sonuçları"
+    - "Slump testi ve semptom paternleri"
+    - "Resisted knee flexion ağrı düzeyi"
+    - "Proximal tendon palpasyon bulguları"
+    - "Deep glute/DGS bulguları"
+    - "Final karar: hamstring mı, nöral mı, DGS mi?"
+
+audit_quality:
+  checkpoints:
+    - "En az 1 nöral test + 1 kas yük testi kullanıldı mı?"
+    - "Karar tek teste değil test kombinasyonuna dayalı mı?"
+    - "Alt protokole geçiş için gerekçe yazıldı mı?"

@@ -1,0 +1,194 @@
+id: lbp_hip_differentiation.v1.3
+
+title: Hip vs Lumbar Differentiation – Lumbopelvic & Hip Referred Pain
+
+region: lumbopelvic_hip
+phase: acute_or_subacute_or_chronic
+intended_user: physiotherapist
+
+metadata:
+  sources:
+    - APTA_CPG_2021_LBP
+    - APTA_CPG_Hip_OA
+    - Lumbopelvic_Hip_Pain_Differential_Reviews
+    - Hip_Spine_Syndrome_Literature
+  evidence_level: "Moderate – Klinik test kümeleri ve tipik ağrı paternlerine dayalı diferansiyasyon"
+  notes: >
+    Bu protokol, bel kaynaklı (disk, faset, radiküler) ağrı ile primer kalça eklemi
+    (OA, FAI, labral patoloji vb.) ve lumbopelvik kaynaklı refer edilen ağrının birbirinden
+    ayrıştırılmasına yönelik bir çerçevedir. Amaç, yanlış bölgeye odaklanan tedaviyi azaltmak,
+    baskın kaynağı daha netleştirerek doğru alt protokole yönlendirmektir.
+
+indications:
+  - Bel, kalça önü/yanı veya kasık bölgesine yayılan ağrı
+  - Yürüme, merdiven çıkma, oturup kalkma ile artan kalça çevresi ağrıları
+  - Hem bel hem kalça hareketleri ile provokasyon olabilen karışık tablolar
+  - Kasık, uyluk ön yüz veya diz çevresine refer eden ağrı paternleri
+  - Kalça iç rotasyon kaybı veya sertliği şüphesi
+  - Bel directional preference testlerine net veya tutarlı yanıt alınamayan tablolar
+
+contraindications:
+  absolute:
+    - Progresif motor defisit (özellikle kuadriseps, tibialis anterior)
+    - Cauda equina bulguları (idrar/büyük abdest kontrol kaybı, saddle anestezi)
+    - Akut travma, kırık şüphesi (yük taşımada belirgin kısıt, travma öyküsü)
+    - Ateş, gece terlemesi, sistemik hastalık şüphesi
+  relative:
+    - İleri derecede kalça OA (yüksek irritabilite)
+    - Yeni cerrahi sonrası dönem (THA, artroskopi vb.)
+    - Yüksek irritabilite (VAS 8–10, küçük hareketlerde bile alevlenme)
+
+decision_rules:
+  classification: hip_vs_lumbar_differentiation
+
+  suggest_primary_hip_if:
+    - "Kasık veya kalça ön/yan ağrısı baskın"
+    - "Yürüme, merdiven, oturup kalkma ile belirgin artış"
+    - "Aktif/pasif kalça IR ve flexion ROM belirgin kısıtlı veya ağrılı"
+    - "Bel hareketleri ağrıyı minimal etkiliyor veya tutarsız"
+    - "FABER, FADIR gibi kalça provokasyon testleri pozitif"
+
+  suggest_primary_lumbar_if:
+    - "Bel merkezli ağrı, lateralize olabilir ama kasık yerine daha çok bel/bacak hattı baskın"
+    - "Öne eğilme / geriye yaslanma ile tipik disk/faset paternine uyan değişimler"
+    - "Dermatomal yayılım (uyluk, bacak, ayak) + nörolojik bulgular"
+    - "SLR/slump ile anlamlı provokasyon, kalça spesifik testler nispeten negatif"
+    - "Directional preference (extension/flexion) ile anlamlı modülasyon"
+
+  suggest_mixed_hip_spine_if:
+    - "Hem tipik kalça hem tipik bel bulguları birlikte mevcut"
+    - "Kalça ROM kısıtlı, aynı zamanda directional preference ile modüle olan bel/bacak ağrısı"
+    - "Yüksek yaş veya OA riski + uzun süreli LBP öyküsü"
+
+  proceed_if:
+    - "Yük taşıyabilen, stabil hasta (kırık/travma şüphesi yok)"
+    - "Temel nörolojik tarama yapılmış ve ciddi defisit yok"
+
+  regress_if:
+    - "Test–retest sırasında kısa sürede belirgin nörolojik kötüleşme"
+    - "Yükleme sonrası 24+saat süren dramatik alevlenme"
+    - "Kırık veya ciddi kalça patolojisi şüphesi (örn. akut travma, ağırlık verememe)"
+
+  combination:
+    - "Primary lumbar tablo varsa ilgili MDT yön protokollerine (ör. extension/flexion/lateral DP), radiküler bulgu varsa neural tension / radicular protokollere yönlenilir."
+    - "Primary hip tablo varsa kalça OA/FAI/labral odaklı alt protokollere (kalça OA güçlendirme, FAI–labral yük yönetimi vb.) geçilir."
+    - "Mixed hip–spine tabloda seans planı hem bel hem kalçayı kapsayacak şekilde yapılandırılır; irritabilitesi yüksek olan bölgeye öncelik verilir ve 24s yanıtla yeniden değerlendirilir."
+
+session_goals:
+  - Ağrının baskın kaynağını (bel vs kalça vs karışık) daha net belirlemek
+  - Uygun alt tedavi protokolüne yön verecek klinik ipuçlarını toplamak
+  - Yanlış bölgeye odaklı tedavi riskini azaltmak
+  - Fonksiyonel aktivitelerde (yürüme, oturup kalkma, merdiven) hangi eklemin daha baskın limit olduğunu anlamak
+
+dose:
+  screening_block:
+    tests:
+      - "Bel AROM: flexion, extension, lateral flexion – ağrı yerleşimi ve yayılımı gözlemi"
+      - "Kalça AROM/PROM: flexion, IR, ER – kasık/kalça ağrısı ve sertlik"
+      - "SLR ve slump: radiküler/nöral gerginlik değerlendirmesi"
+      - "FABER (Patrick), FADIR, scour testi – kalça eklemi provokasyon testleri"
+      - "Tek ayak duruş, yürüyüş analizi, merdiven çıkma – kalça/bel yüklenme paterni"
+    notes: >
+      Bu blok, bir seansta veya birkaç seansa yayılarak yapılabilir. Amaç, baskın kaynak hakkında
+      hipotez oluşturmak ve sonraki seanslarda hipotezi tekrar test etmektir.
+
+  lumbar_bias_tests:
+    notes: "Directional preference (extension/flexion/lateral) denenerek ağrı modülasyonu gözlenir."
+  hip_bias_tests:
+    notes: "Kalça IR ve flexion son açı ağrısı, kasık refer paternleri, kompresyon-distraksiyon yanıtları kaydedilir."
+
+steps:
+  - level: 1
+    name: "Ağrı Haritası ve Hikaye"
+    items:
+      - "Ağrının başlangıcı: akut travma mı, sinsi başlangıç mı?"
+      - "Ağrının yeri: bel, kasık, kalça önü/yanı, uyluk/diz çevresi – birden fazla bölge olabilir."
+      - "Yürüme, oturma, merdiven, eğilme, ayakkabı giyme gibi spesifik aktivitelerdeki ağrı paternlerini netleştir."
+      - "Gece ağrısı, sabah tutukluğu, sistemik belirtiler sorgula."
+    progress_if:
+      - "Ağrı haritası ve fonksiyonel tetikleyiciler netleşiyor."
+
+  - level: 2
+    name: "Bel Odaklı Testler – Directional Preference & Nöral Testler"
+    items:
+      - "Bel flexion/extension/lateral flexion: ağrı yer değiştiriyor mu (centralization/peripheralization)?"
+      - "SLR ve slump: dermatomal yayılım, sinir gerginliği paternleri"
+      - "Bel palpasyonu: segmental hassasiyet, faset/disc paternleri"
+    notes: "Bel paternleri belirginse, ilgili MDT veya radiküler protokollere yönelmek gerekir."
+
+  - level: 3
+    name: "Kalça Odaklı Testler – ROM ve Provokasyon"
+    items:
+      - "Aktif/pasif kalça flexion, IR, ER: kasık veya kalça derin ağrısı, sertlik var mı?"
+      - "FABER: kalça veya SIJ kaynaklı ağrı lokalizasyonu"
+      - "FADIR: FAI/labral patoloji şüphesinde kasık ağrısı provokasyonu"
+      - "Scour testi: kompresyonla kasık veya kalça derin ağrısı"
+    progress_if:
+      - "Tipik kalça eklemi paternleri (kasık ağrısı, IR kaybı vb.) ortaya çıkıyor."
+
+  - level: 4
+    name: "Fonksiyonel Yüklenme Analizi – Yürüme, Merdiven ve Oturup Kalkma"
+    items:
+      - "Yürüme analizi: adım uzunluğu, kalça yüklenmesi, bel hareketi, ağrının ne zaman arttığı"
+      - "Merdiven çıkma: hangi bacakta ve hangi fazda ağrı artıyor (itme vs çekme)?"
+      - "Oturup kalkma, ayakkabı giyme: kalça fleksiyonu ve bel hareketi rolleri"
+    regress_if:
+      - "Bu aktiviteler sırasında belirgin düşme, dengesizlik veya nörolojik kötüleşme."
+
+  - level: 5
+    name: "Baskın Kaynağa Göre İlk Yönlendirme"
+    items:
+      - "Primary lumbar tablo: MDT/radiküler veya stabilizasyon protokollerine yönlendir."
+      - "Primary hip tablo: kalça OA/FAI/labral odaklı yük yönetimi ve güçlendirme protokollerine yönlendir."
+      - "Mixed hip–spine tablo: seansları hem bel hem kalçayı kapsayacak şekilde yapılandır; irritabilitesi yüksek bölgeyi önceliklendir."
+    notes: "Bu adım, tedavi planının iskeletini belirler; detay, ilgili alt protokolde işlenir."
+
+progression_rules:
+  - "Her seans başında kısa ağrı haritası ve fonksiyonel sorgulama ile baskın bölge yeniden değerlendirilir."
+  - "Eğer bel directional preference testleri ile ağrı belirgin modüle oluyorsa, bel odaklı protokoller öncelenir."
+  - "Eğer kalça provokasyon testleri net pozitif ve IR/flexion ciddi kısıtlıysa, kalça odaklı yaklaşım öncelenir."
+  - "Mixed tabloda, irritabilitesi daha yüksek olan bölge önce modüle edilir; ardından diğer bölgeye yüklenme eklenir."
+  - "Her yüklenme değişikliğinden sonra 24 saatlik yanıt sorgulanır."
+
+education:
+  key_points:
+    - "Bel ve kalça çoğu zaman birlikte çalışır; ağrı tek bir yapıdan gelmek zorunda değildir."
+    - "Kasık veya kalça ön/yan bölgesi ağrısı çoğu zaman kalça eklemiyle, arka bacak ve bel hattı ağrısı ise daha çok omurga ile ilişkili olabilir; ancak istisnalar vardır."
+    - "Amaç, ‘sadece bele’ veya ‘sadece kalçaya’ odaklanmak yerine, baskın kaynağı bulup tedaviyi ona göre şekillendirmektir."
+  self_care:
+    - "Ağrıyı belirgin artıran aktiviteleri (merdiven, uzun yürüyüş, ağır kaldırma) küçük parçalara bölerek yapmak."
+    - "Uzun süre oturma veya ayakta kalma yerine, gün içinde kısa sık molalar planlamak."
+    - "Ağrının hangi aktivite ve pozisyonlarla değiştiğini not almak; bu bilgiler klinik kararları güçlendirir."
+  expectations:
+    - "Doğru hedeflenmiş bir programla, haftalar içinde hem ağrı seviyesinde hem fonksiyonel kapasitede iyileşme beklenir."
+    - "Hip–spine sendromu gibi karışık tablolarda süreç daha uzun olabilir; düzenli yeniden değerlendirme önemlidir."
+
+outcomes:
+  primary:
+    - "Baskın ağrı kaynağının (bel vs kalça) klinik olarak daha netleşmesi"
+    - "Yürüme, merdiven ve oturup kalkma sırasında ağrıda azalma"
+    - "Günlük yaşam aktivitelerinde fonksiyonel kapasite artışı"
+  secondary:
+    - "ODI, HOOS/hip spesifik skorlar gibi fonksiyonel anketlerde iyileşme"
+    - "Directional preference ve kalça ROM parametrelerinde objektif iyileşme"
+
+safety_notes:
+  - "Yeni ortaya çıkan veya hızla kötüleşen motor kayıp, idrar/büyük abdest kontrolünde bozulma, saddle anestezi → acil sevk."
+  - "Akut travma sonrası yük verememe, kısalık hissi veya şiddetli kalça ağrısı → kırık şüphesi nedeniyle acil görüntüleme."
+  - "Gece artan, istirahatte geçmeyen, sistemik eşlik eden bulgular (ateş, kilo kaybı) → tıbbi değerlendirme önceliklidir."
+
+documentation:
+  required_fields:
+    - "Ağrı haritası (bel, kasık, kalça önü/yanı, uyluk/diz çevresi)"
+    - "Bel directional preference test sonuçları"
+    - "Kalça ROM (flexion, IR, ER) ve ağrı paternleri"
+    - "SLR/slump, FABER, FADIR, scour test sonuçları"
+    - "Fonksiyonel aktivitelerdeki (yürüme, merdiven, oturup kalkma) ağrı ve tolerans"
+    - "Seans sonrası 24 saatlik yanıt notları"
+
+audit_quality:
+  checkpoints:
+    - "Bel ve kalça için ayrı ayrı ama entegre bir değerlendirme yapılmış mı?"
+    - "Primary lumbar / primary hip / mixed hip–spine sınıflaması klinik gerekçeyle kayıt altına alınmış mı?"
+    - "Tedavi planı, kaydedilen baskın kaynağa uygun şekilde şekillendirilmiş mi?"
+    - "Yeniden değerlendirmede (reassessment) hipotez güncellenmiş mi?"

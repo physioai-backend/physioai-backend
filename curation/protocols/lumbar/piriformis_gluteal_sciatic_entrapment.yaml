@@ -1,0 +1,202 @@
+id: piriformis_gluteal_sciatic_entrapment.v1.3
+
+title: Deep Gluteal / Piriformis – Sciatic Entrapment Pattern
+
+region: deep_gluteal_sciatic
+phase: subacute_or_chronic
+intended_user: physiotherapist
+
+metadata:
+  sources:
+    - Deep_Gluteal_Syndrome_Consensus_2014
+    - Proximal_Sciatic_Entrapment_Reviews
+    - Piriformis_Syndrome_Clinical_Features
+    - Butler_Sensitive_Nervous_System
+    - APTA_CPG_2021
+  evidence_level: "Moderate – Klinik test kombinasyonları ve semptom paternlerine dayalı sınıflama"
+  notes: >
+    Bu protokol, kalça derininde, özellikle piriformis ve çevre yapıların
+    siyatik sinirle yakın ilişkide olduğu bölgede ortaya çıkan "deep gluteal syndrome"
+    / piriformis tarzı entrapment şüphesi olan tablolar içindir.
+    Amaç, lumbar kaynaklı radiküler ağrıdan ve saf hamstring/tendon problemlerinden
+    ayrımı yapmak ve sinir sıkışması dozuna uygun, düşük yoğunluklu yükleme ve
+    pozisyon modülasyonu sağlamaktır.
+
+indications:
+  - Tek taraflı, kalça derininde başlayıp posterior uyluğa inen yanıcı/elektriksel ağrı
+  - Uzun süre oturma ile artan kalça derin ağrısı ve/veya bacak hattına yayılma
+  - Cüzdana oturma, sert yüzey, araba koltuğu gibi oturma paternleri ile provokasyon
+  - Deep gluteal palpasyonda (piriformis, sciatic notch çevresi) sinir hattına yansıyan hassasiyet
+  - FAIR (flexion–adduction–internal rotation) testinde siyatik hattına yayılan ağrı
+  - SLR/slump ile nöral komponent; kalça rotasyonu ile modüle olan sinir tarzı ağrı
+  - Lumbar hareketlerle (flexion/extension) ağrıda belirgin modülasyon olmaması
+  - Hamstring palpasyonu nispeten negatif, daha çok kalça derininde ağrı odağı
+
+contraindications:
+  absolute:
+    - İleri motor defisit (dorsiflexion weakness, foot-drop vb.)
+    - Cauda equina sendromu bulguları
+    - Akut ciddi travma, tümör, enfeksiyon şüphesi
+  relative:
+    - Çok yüksek irritabilite (VAS 8–10, gece uyutmayan ağrı)
+    - Olası derin ven trombozu (şişlik, ısı artışı, sistemik bulgular)
+    - Son dönemde kalça cerrahisi (THA, labral repair vb.) sonrası erken dönem
+
+decision_rules:
+  classification: deep_gluteal_sciatic_entrapment
+  proceed_if:
+    - "Ağrı kalça derininde lokalize olup oturma ile belirgin artıyor"
+    - "FAIR veya piriformis stretch testiyle sinir hattına yayılan ağrı"
+    - "Lumbar directional preference manevraları ile sınırlı/modest yanıt"
+    - "Hamstring palpasyonu yerine deep gluteal palpasyonda belirgin hassasiyet"
+  regress_if:
+    - "İlerleyen motor defisit veya yaygın dermatomal duyu kaybı"
+    - "Gece terlemesi + kilo kaybı + sistemik semptomlar"
+    - "Neural slider/rotasyon egzersizleri ile belirgin, uzun süreli periferilizasyon"
+
+  differentiation_from_lumbar_radicular:
+    suggest_lumbar_if:
+      - "Bel hareketleri ile (özellikle flexion/extension DP) posterior uyluk ağrısı belirgin modüle oluyorsa"
+      - "Bel protokolleri (REIL/flexion reps) ile sinir hattı ağrısı değişiyorsa"
+      - "Klasik dermatomal pattern ve nörolojik bulgular baskınsa"
+    suggest_deep_gluteal_if:
+      - "Bel hareketleri nispeten nötr, oturma/kalça pozisyonları belirgin provoke edici"
+      - "Kalça rotasyon ve FAIR pozisyonlarında sinir hattına yayılan ağrı"
+      - "Deep gluteal palpasyonda siyatik hattına radiasyon"
+
+  combination:
+    - "Hamstring veya high hamstring bölgesine lokal hassasiyet baskınsa, high_hamstring_region_diff protokolü ile birlikte değerlendirilir."
+    - "Bel kaynaklı ağrı ile overlap varsa, ilgili MDT lumbar protokolleri düşük dozda kombine edilebilir."
+    - "Belirgin tibial bias/nöral tension paterninde lbp_neural_tension_slr veya ilgili neural tension protokolleri düşük doz eklenebilir."
+
+session_goals:
+  - Deep gluteal kaynaklı siyatik benzeri ağrıyı lumbar veya saf hamstring patolojilerinden ayırt etmek
+  - Siyatik sinir üzerindeki mekanik stresi azaltan pozisyon ve hareketleri belirlemek
+  - Sinir dokusuna güvenli, düşük doz kaydırma (slider) uygulamak
+  - Oturma ve günlük aktivitelerde provokasyon dozunu azaltmak
+
+dose:
+  offloading_positions:
+    positions:
+      - "Yan yatış, ağrılı taraf yukarıda; kalça hafif fleksion–abduksiyon–extern rotasyon; dizler bükülü"
+      - "Sırtüstü, dizler bükülü; kalça hafif abd/ER; destek yastık"
+    duration: "3–5 dakika"
+    freq_per_day: "2–4"
+    notes: "Oturma sonrası semptomları modüle etmek için kullanılabilir"
+
+  piriformis_gentle_lengthening:
+    reps: "8–10"
+    sets: "1–2"
+    freq_per_day: "1–2"
+    cues:
+      - "Ağrı 0–3/10 penceresinde kalmalı"
+      - "Sinir hattına keskin elektriklenme olmamalı"
+      - "Çekilme hissi kalça derininde lokalize kalıyorsa genelde tolere edilebilir"
+
+  sciatic_neural_slider:
+    reps: "8–10"
+    sets: "1"
+    freq_per_day: "1"
+    notes: >
+      Diz bükülü pozisyonda, ayak bileği ve boyun hareketleriyle sinir üzerinde
+      düşük doz kayan mobilizasyon (slider). Slider > tensioner prensibi geçerlidir.
+      Tüm hareket aralığında ağrı 0–3/10 penceresinde ve tolere edilebilir olmalıdır;
+      diz altına inen belirgin periferilizasyon doz aşımı kabul edilir.
+
+  hip_rotator_isometrics:
+    reps: "5–8"
+    hold: "10–20 saniye"
+    sets: "1–2"
+    freq_per_week: "3"
+    notes: "Kalça derin stabilizatörlerine düşük doz yükleme; irritabiliteye göre ayarlanır"
+
+steps:
+  - level: 1
+    name: "Klinik Ayrım ve Irritabilite Değerlendirmesi"
+    items:
+      - "Lumbar ROM + directional preference testleri (bel kaynaklı referral dışlanır veya birlikte olduğu not edilir)"
+      - "Deep gluteal palpasyon (piriformis, sciatic notch, obturator internus hattı)"
+      - "FAIR testi ve modifiye piriformis stretch"
+      - "SLR + slump + kalça rotasyon/IR-ER kombinasyonları (nöral bias analizi)"
+      - "Hamstring palpasyonu ve resisted knee flexion ile tendon komponent değerlendirmesi"
+    progress_if:
+      - "Deep gluteal entrapment baskın kaynak olarak öne çıkıyor"
+    regress_if:
+      - "Ciddi nörolojik defisit veya red flag bulguları"
+
+  - level: 2
+    name: "Pozisyon Modülasyonu ve Ağrı Kontrolü"
+    items:
+      - "Off-loading yan yatış ve sırtüstü pozisyonlarıyla semptom modülasyonu test et"
+      - "Oturma süre ve yüzey değişikliklerini (yumuşak minder, sıklıkla ayağa kalkma) planla"
+      - "0–3/10 penceresinde piriformis gentle lengthening denemeleri"
+      - "Düşük doz sciatic neural slider – periferilizasyon yoksa"
+    notes: "Amaç, sinir dokusuna aşırı yük bindirmeden rahatlama penceresini bulmak"
+
+  - level: 3
+    name: "Kontrollü Yükleme ve Stabilizasyon"
+    items:
+      - "Kalça dış rotatörleri ve abductörlerine düşük doz izometrik ve sonra izotonik yükleme"
+      - "Lumbopelvik stabilizasyon (core + glute med/min) egzersizleri"
+      - "Yürüme ve merdiven toleransını kademe kademe artırma"
+    progress_if:
+      - "Oturma ve yürüyüş toleransı artıyor"
+      - "Kalça derin ağrısı azalarak daha lokal hale geliyor veya modüle edilebiliyor"
+
+  - level: 4
+    name: "Fonksiyonel Düzey ve Sportif Yüklenme"
+    items:
+      - "Uzun oturma gerektiren aktivitelerde pacing ve mikro-mola stratejileri"
+      - "Koşu, squat, lunge gibi aktivitelerde kalça mekaniği eğitimi"
+      - "Gerekirse posterior chain ve gluteal kaslar için kademeli güçlendirme programı"
+    regress_if:
+      - "Artan oturma/aktivite sonrası 24+ saat süren belirgin alevlenme"
+
+progression_rules:
+  - "Her seans öncesi ve sonrası oturma toleransı ve posterior uyluk ağrısı test–retest yapılır"
+  - "Neural slider dozunda artış sadece periferilizasyon olmuyorsa yapılır"
+  - "Uzun süre sert yüzeyde oturma yerine sık aralıklı kalkma ve pozisyon değişimi planlanır"
+  - "Belirgin lumbar katkı varsa, ilgili MDT lumbar protokolleriyle kombine edilebilir"
+
+education:
+  key_points:
+    - "Deep gluteal / piriformis bölgesindeki ağrı çoğu zaman kas + sinir kombinasyonudur; sadece kas gibi germek her zaman çözüm olmaz."
+    - "Uzun süre tek pozisyonda oturmak, özellikle sert yüzeylerde, sinir dokusu üzerinde stres yaratabilir."
+    - "Amaç; sinire binen baskıyı azaltmak, kalça çevresi kasları dengeli çalıştırmak ve siniri tolere edilebilir aralıkta hareket ettirmektir."
+  self_care:
+    - "Oturma süresini 30–40 dakikayı geçmeyecek bloklara bölmek, aralarda kısa yürüyüş yapmak"
+    - "Ağrılı tarafta cüzdan/sert nesne ile oturmaktan kaçınmak"
+    - "Ağrı 0–3/10 penceresini referans alarak, germe ve hareketleri aşamalı artırmak"
+  expectations:
+    - "Doğru dozda pozisyon modülasyonu ve düşük doz sinir yüklemesi ile 2–6 hafta içinde oturma/yürüme toleransında artış beklenebilir."
+    - "Sinir dokusu adaptasyonu zaman alır; dalgalanmalar olabilir, bu normal sürecin parçası olabilir."
+
+outcomes:
+  primary:
+    - "Oturma toleransında artış"
+    - "Posterior uyluk ve kalça derin ağrısında azalma/modülasyon"
+    - "Neural provokasyon testlerinde (SLR/slump) irritabilite azalması"
+  secondary:
+    - "Yürüme ve merdiven toleransı"
+    - "Gece ağrısında azalma"
+    - "Fonksiyonel aktivitelerde (araç kullanma, masa başı çalışma) süre uzaması"
+
+safety_notes:
+  - "Yeni ortaya çıkan motor kayıp, idrar/büyük abdest kontrolünde bozulma, saddle anestezi → acil sevk"
+  - "Neural slider veya piriformis germe sonrası bacakta uzun süren (24+saat) belirgin periferilizasyon → doz aşımı, egzersiz modifiye edilmeli"
+  - "Şiddetli, yaygın inflamatuar/ağrılı tablo ve sistemik bulgular varsa hekim değerlendirmesi önceliklidir"
+
+documentation:
+  required_fields:
+    - "Baseline pain map (deep gluteal vs posterior thigh vs lumbar)"
+    - "FAIR ve piriformis/hip rotasyon test sonuçları"
+    - "SLR/slump + nöral bias yanıtı"
+    - "Oturma süresi ve provokasyon paternleri"
+    - "Bel katkısına dair test sonuçları"
+    - "Uygulanan egzersiz/doz ve 24s yanıtı"
+
+audit_quality:
+  checkpoints:
+    - "Lumbar, deep gluteal ve hamstring kaynaklı ağrılar arasında fark ayırımı yapılmış mı?"
+    - "Neural yükleme egzersizlerinde doz kontrolü ve periferilizasyon kaydı tutulmuş mu?"
+    - "Oturma/yürüme toleransı objektif olarak takip edilmiş mi?"

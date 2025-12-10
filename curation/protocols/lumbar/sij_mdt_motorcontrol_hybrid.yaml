@@ -1,0 +1,193 @@
+id: sij_mdt_motorcontrol_hybrid.v1.3
+title: Sacroiliac Joint Pain — MDT Differentiation + Motor Control / Force Closure Hybrid
+region: pelvic_sij
+phase: subacute_or_chronic
+intended_user: physiotherapist
+
+metadata:
+  sources:
+    - Laslett_2005_Cluster
+    - APTA_CPG_2021
+    - O’Sullivan_PelvicGirdlePain
+    - Lee_ForceClosure
+    - McKenzie_May_Vol1
+  evidence_level: "Moderate–High (Laslett cluster sensitivity; strong MC evidence)"
+  notes: >
+    Bu protokol, SIJ kaynaklı ağrıyı lumbar veya kalça kaynaklı ağrıdan ayırmak,
+    ardından yük aktarım bozukluğunu düzeltmek için motor kontrol + kuvvetlendirme
+    stratejilerini MDT yaklaşımıyla birleştirir. MDT directional preference testleri
+    negatif olduğunda, SIJ olasılığı artar. Yük aktarımı bozukluğu (force closure dysfunction)
+    SIJ ağrısının en yaygın mekanik nedenidir.
+
+differentiation_logic:
+  lumbar_vs_sij_vs_hip:
+    - "Centralization (+) → Lumbar kaynaklı"
+    - "FABER (+) + kasık ağrısı → Hip"
+    - "Laslett 3/5 (+) → SIJ yüksek olasılık"
+    - "Tek bacak yük transferinde instabilite → SIJ"
+    - "SLR normal fakat prone hip extension ağrıyı artırıyorsa → SIJ"
+
+diagnostic_criteria:
+  - "Ağrı PSIS çevresi / posterior pelvis"
+  - "Belirgin dermatomal yayılım yok"
+  - "Laslett cluster ≥3/5 pozitif"
+  - "Tek bacak duruşunda veya yürümede ağrı"
+  - "Sitting-to-standing transition pain (+)"
+  - "MDT testlerinde merkezileşme yok"
+  - "Provokasyon testleri ile ağrı tekrarlanabilir"
+
+laslett_cluster:
+  tests:
+    distraction: "Posterior provokasyon"
+    thigh_thrust: "Yüksek duyarlılık"
+    compression: "Force closure eksikliği göstergesi"
+    sacral_thrust: "Segmental yük aktarım testi"
+    gaenslen: "Anterior–posterior shear"
+  positive_criteria: "En az 3 pozitif test = SIJ olasılığı yüksek"
+
+irritability_level:
+  low: "Ağrı 0–4/10, hareketle moderasyon mümkün"
+  moderate: "4–7/10; kontrollü yüklemeye izin verir"
+  high: "≥7/10; öncelik ağrı modülasyonu"
+
+session_goals:
+  - "SIJ’nin ağrı kaynağı olup olmadığını doğrulamak"
+  - "Lumbar, hip ve SIJ ayrımını klinik olarak netleştirmek"
+  - "Pelvik yük aktarımını optimize etmek (force closure)"
+  - "Glute med, TA, pelvic floor aktivasyonunu senkronize etmek"
+  - "Fonksiyonel hareketlerde stabilite artırmak (yürüme, merdiven, tek bacak yüklenme)"
+
+interventions:
+  pain_modulation:
+    positions:
+      - "Yan yatış (ağrılı taraf üstte)"
+      - "Bel ve pelvis için nötr destek"
+    manual:
+      - "Sacroiliac gapping (Grade I–II)"
+      - "Soft tissue release — piriformis/glute med"
+  force_closure_training:
+    deep_system_activation:
+      ta_pelvic_floor:
+        reps: "8–12"
+        hold: "5 sn"
+        cues:
+          - "Alt karın hafif aktivasyon"
+          - "Pelvic floor + TA birlikte"
+      multifidus_local:
+        reps: "10"
+        cues:
+          - "Unilateral kontrol; aşırı global kas yok"
+    gluteal_control:
+      glute_med_isometrics:
+        hold: "10 sn"
+        reps: "6–8"
+        notes: "SIJ stabilitesinin ana taşıyıcısı"
+      side_bridge_modified:
+        hold: "10–20 sn"
+        notes: "Force closure artırır"
+    load_transfer:
+      single_leg_stance_training:
+        reps: "10–12"
+        cues:
+          - "Pelvis düşmesin"
+          - "Bacak değişiminde pelvis sabit"
+      step_down_control:
+        reps: "8–12"
+        notes: "SIJ shear kuvvetlerine tolerans eğitimi"
+  mdt_integration:
+    notes: >
+      MDT directional preference testleri SIJ ağrısında genellikle nötrdür.
+      DP yoksa ve merkezileşme olmuyorsa SIJ olasılığı artar.
+    allow:
+      - "Gentle extension-in-lying (REIL) sadece ağrı modülasyonu için"
+    avoid:
+      - "Ağrılı tarafı provoke eden cambered loading"
+  hip_interaction_module:
+    notes: "FAI / gluteal tendinopathy SIJ ağrısını taklit edebilir."
+    tests:
+      - "FADIR"
+      - "FABER"
+      - "Hip IR ölçümü"
+    interventions_if_positive:
+      - "Hip mobility"
+      - "Glute tendon loading"
+
+steps:
+  - level: 1
+    name: "Pain Modulation + Load Optimization"
+    items:
+      - "Yan yatış, nötral pelvis"
+      - "Soft tissue — piriformis release"
+      - "Kısa mesafe yürüyüş (short bouts)"
+    progress_if:
+      - "Oturup kalkma ağrısı azalıyor"
+  - level: 2
+    name: "Deep Stabilization (Force Closure Base)"
+    items:
+      - "TA + pelvic floor + MF aktivasyonu"
+      - "Glute med isometrics"
+    regress_if:
+      - "Global kas kompansasyonu"
+  - level: 3
+    name: "Load Transfer Training"
+    items:
+      - "Tek bacak duruş"
+      - "Step-down control"
+      - "Lateral stepping"
+    regress_if:
+      - "Pelvik düşme veya ağrı provokasyonu"
+  - level: 4
+    name: "Functional Integration"
+    items:
+      - "Yürüme mekaniği eğitimi"
+      - "Hinge + squat pelvis kontrolü"
+      - "Stair negotiation"
+    progress_if:
+      - "Günlük yaşam aktivitelerinde stabilite artışı"
+
+progression_rules:
+  - "Ağrı provokasyonu lokal olmalı — bacak/bel yayılımı olmamalı."
+  - "Force closure aktivasyonu sağlanmadan tek bacak yüklenme zorlanmaz."
+  - "Kompansasyon (TFL overuse) varsa regresyon yapılır."
+  - "Motor kontrol düzelince mobilite + kuvvet eklenir."
+
+education:
+  key_messages:
+    - "SIJ ağrısı, pelvisin yük aktarım mekanizmasının zorlanmasından kaynaklanır."
+    - "Sihirli bir manevra değil — stabilizasyon + yük yönetimi çözümüdür."
+    - "Ağrı her zaman konsistent ve lokal olmalıdır."
+  expectations:
+    - "3–6 haftada belirgin stabilite artışı beklenir."
+    - "Tekrarlayıcı olabilir ama yönetimi genellikle mümkündür."
+
+outcomes:
+  primary:
+    - "Laslett cluster negatifleşmesi"
+    - "Single-leg stance kalite artışı"
+    - "Sitting-to-standing ağrısında azalma"
+  secondary:
+    - "Hip IR ve mobilitede iyileşme"
+    - "Yürüme toleransı (walking endurance)"
+    - "Pelvic alignment kontrolü"
+
+safety_notes:
+  - "Radiküler semptom SIJ değildir → yeniden sınıflandır."
+  - "Kasık ağrısı + FABER/FADIR → hip primary olasılığı."
+  - "Centralization gelişirse → lumbar (çok güçlü bulgu)."
+  - "Yeni uyuşma/hissizlik → acil değerlendirme."
+
+documentation:
+  required_fields:
+    - "Laslett test sonuçları"
+    - "MDT DP testi sonucu"
+    - "Tek bacak yüklenme kalitesi"
+    - "Glute med aktivasyon seviyesi"
+    - "Pain generator: SIJ / lumbar / hip"
+    - "Ev programı uyumu"
+
+audit_quality:
+  checklists:
+    - "SIJ cluster testi doğru kayıtlandı mı?"
+    - "Lumbar–hip ayrımı yapıldı mı?"
+    - "Force closure aktivasyonu değerlendirildi mi?"
+    - "Faz ilerlemeleri güvenli mi?"

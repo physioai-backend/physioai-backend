@@ -1,0 +1,191 @@
+id: lbp_extension_preference.v1.3
+
+title: MDT – Extension Directional Preference (Centralizing LBP ± Proximal Radicular)
+
+region: lumbar
+phase: acute_or_subacute
+intended_user: physiotherapist
+
+metadata:
+  sources:
+    - McKenzie_May_Vol1
+    - APTA_CPG_2021
+    - Hefford_2008
+    - Long_2004
+  evidence_level: "High – Strong consistency of extension DP centralization responses"
+  notes: >
+    Extension directional preference (DP), sagital plane yüklemelerde geriye doğru
+    açılmanın semptomları proksimale çektiği ve fonksiyonel kapasiteyi artırdığı MDT paternidir.
+    Extension DP olan hastalarda repeated extension in lying (REIL) çoğu zaman
+    hızlı mekanik değişim sağlar. Fleksiyon provokatif, extension ise rahatlatıcıdır.
+
+indications:
+  - Öne eğilme ile artan, geriye yaslanma ile azalan LBP
+  - Centralization response on repeated extension (REIL/REIS)
+  - Proksimal, diz üstü radiküler bulgular
+  - Sabah sertliği + extension ile açılma
+  - Lokalized LBP ± buttock pain
+  - Postural loading sonrası worsening (flexion bias)
+
+contraindications:
+  absolute:
+    - Yeni veya progresif motor kayıp
+    - Cauda equina bulguları
+    - Akut travma, tümör, enfeksiyon
+  relative:
+    - Şiddetli irritabilite (VAS 8–10)
+    - Extension peripheralization (diz altına inen yayılım)
+    - Osteoporoz: end-range repetitif yüklemelere dikkat
+    - Akut facet entrapment (REIL ile klik + locking)
+
+decision_rules:
+  mdt_direction: extension
+  require_centralization: true
+  proceed_if:
+    - "REIL sırasında distal semptomlar proksimale çekiliyor"
+    - "Extension ile ağrı azalıyor veya lokalize oluyor"
+    - "Fleksiyon ile kötüleşiyor"
+  regress_if:
+    - "Extension 2–3 set içinde periferilize ediyorsa"
+    - "Yeni yayılım diz altına iniyorsa"
+    - "24 saat rebound soreness belirginse"
+  combination:
+    - "Low irritability’de REIL → REIS → loaded extension sıralaması"
+    - "Proksimal radiküler semptomlarda nöral mobilizasyon düşük dozda eklenebilir"
+    - "Flexion intolerant kişilerde gün içine mini-extension grid uygulanır"
+
+session_goals:
+  - Centralization
+  - Sagittal plane repeated loading toleransı
+  - Baseline flexion intoleransının azaltılması
+  - Fonksiyonel extension kapasitesinin artırılması
+  - Günlük yaşama extension dostu stratejilerin entegrasyonu
+
+dose:
+  prone_lying:
+    hold: "2–5 dakika"
+    freq_per_day: "3–6"
+    cues:
+      - "Nefes doğal"
+      - "Bel altı yastık gerekirse"
+      - "Ağrı azalıyor veya lokalize ediyorsa doğru yöndesin"
+  prone_on_elbows:
+    hold: "30–90 saniye"
+    reps: "6–10"
+    freq_per_day: "3–5"
+    notes: "Statik extension adaptasyonu"
+  reil:
+    reps: "10–12"
+    sets: "4–6"
+    freq_per_day: "4–7"
+    cues:
+      - "Dirseklerden başlayıp tam end-range’e"
+      - "End-range’de 1–2 saniye dur"
+      - "Distale yayılım yoksa derine git"
+  reis:
+    reps: "10"
+    sets: "2–3"
+    notes: "Daha yüklenmeli ve progression aşaması"
+
+progression:
+  criteria:
+    - "REIL ile semptomlar gün içinde daha proksimal"
+    - "Flexion toleransı artıyor"
+    - "Extension ROM artıyor"
+    - "Oturma toleransı artıyor"
+
+steps:
+  - level: 1
+    name: "Prone Lying → Prone on Elbows"
+    items:
+      - "Yüzüstü dinlenme; irritabiliteye göre ısıtma aşaması"
+      - "POE ile statik extension toleransı"
+    progress_if:
+      - "Bel sancısı azalıyor"
+      - "Distal semptomlar bel seviyesine çekiliyor"
+    regress_if:
+      - "POE ile diz altına yayılan ağrı"
+
+  - level: 2
+    name: "REIL – Repeated Extension in Lying"
+    items:
+      - "10–12 tekrar × 4–6 set"
+      - "Tam end-range extension"
+      - "1–2 saniye end-range hold"
+    progress_if:
+      - "Centralization"
+      - "Pain reduced or localized"
+    regress_if:
+      - "Yeni distal radiküler belirti"
+      - "Periferilizasyon"
+
+  - level: 3
+    name: "REIS – Repeated Extension in Standing"
+    items:
+      - "Low irritability stage"
+      - "Standing loaded extension"
+    progress_if:
+      - "Günlük yaşamda extension toleransı artıyor"
+    regress_if:
+      - "Loaded extension periferilize ediyorsa"
+
+  - level: 4
+    name: "Functional Extension & Loading"
+    items:
+      - "Hip hinge eğitim"
+      - "Lifting mechanics"
+      - "Walking intervals"
+      - "Step-up/down biomechanics"
+
+progression_rules:
+  - "Centralization varsa seviyeler ilerletilir"
+  - "Periferilizasyon varsa bir önceki seviyeye dön"
+  - "İrritabilite yüksekse REIL set sayısı azaltılır"
+  - "Flexion aktiviteleri erken dönemde limitlenir"
+
+education:
+  key_points:
+    - "Centralization olumlu klinik göstergedir"
+    - "Öne eğilme bazı kişilerde diski yükleyebilir"
+    - "Extension sinir kökü üzerindeki baskıyı azaltabilir"
+    - "Postural recovery gün içi rahatlık sağlar"
+  self_care:
+    - "Her 30–40 dakikada 10 REIS"
+    - "Oturmada lumbar roll"
+    - "Uzun süreli flexion aktivitelerinden kaçınma"
+  expectations:
+    - "İlk 24–72 saatte centralization sık görülür"
+    - "Flexion toleransı kademeli artar"
+    - "Yürüyüş genelde iyi gelir"
+
+outcomes:
+  primary:
+    - "Centralization"
+    - "Pain localization"
+    - "Extension ROM artışı"
+  secondary:
+    - "ODI düşüşü"
+    - "Walking/standing toleransı"
+    - "Functional lifting mechanics"
+
+safety_notes:
+  - "Yeni motor kayıp → acil sevk"
+  - "Saddle anestezi → acil"
+  - "REIL sonrası persistent distal radiküler artış → yanlış yön"
+  - "Osteoporozda yavaş progression"
+
+documentation:
+  required_fields:
+    - "Baseline pain map"
+    - "Centralization response"
+    - "REIL/REIS toleransı"
+    - "Flexion provocation"
+    - "24-hour response"
+    - "Set/tekrar kaydı"
+
+audit_quality:
+  checkpoints:
+    - "Centralization kaydı tutuldu mu?"
+    - "Flexion provokasyonu test edildi mi?"
+    - "REIL end-range yeterli mi?"
+    - "Progression doğru aşamada mı yapıldı?"

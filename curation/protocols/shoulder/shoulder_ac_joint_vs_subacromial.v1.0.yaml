@@ -1,0 +1,451 @@
+id: shoulder_ac_joint_vs_subacromial.v1.0
+
+title: >
+  AC Joint Pathology vs Subacromial Pain Syndrome (RC Tendinopathy) –
+  Comprehensive Differential Diagnosis & Rehabilitation Protocol (Master Version)
+
+region: shoulder
+phase: acute_or_subacute_or_chronic
+language: tr
+intended_user: physiotherapist
+
+metadata:
+  sources:
+    - Mazzocca_2007_AC_Joint_Evaluation_Treatment
+    - Walton_2013_AC_Joint_SystematicReview
+    - APTA_CPG_2025_RotatorCuffTendinopathy
+    - Cools_2013_ScapularRehab_BJSM
+    - Kibler_2012_ScapularDyskinesis_JAAOS
+    - Thoomes_2015_CervicalContributionToShoulderPain
+    - Thoracic_Manipulation_RCTs
+    - MDT_Cervical_Thoracic_McKenzie_May
+  evidence_level: "Moderate–High (Systematic Reviews, RCTs, CPG, EMG-based rehab principles)"
+  notes: >
+    Bu protokol, AC eklemi kaynaklı omuz ağrısı ile subakromiyal bölgeye bağlı
+    rotator cuff tendinopatisi arasındaki ayrımı belirlemek ve irritabiliteye
+    göre rehabilitasyon planı oluşturmak için tasarlanmıştır.
+    Router içinde kritik bir “differential hub” olarak kullanılır.
+    AC patolojisi çoğunlukla travma, cross-body yüklenmeler ve yatış pozisyonu ile
+    ilişkiliyken, subakromiyal ağrı daha çok elevasyon, dış rotasyon ve yüklenme ile ilişkilidir.
+
+indications:
+  - "Lokal AC eklem palpasyon hassasiyeti"
+  - "Cross-body adduction ile ağrı"
+  - "Overhead aktivitelerde süperior/antero-süperior omuz ağrısı"
+  - "Bench press, push-up, yatay adduksiyon testlerinde ağrı"
+  - "Subakromiyal sıkışma bulguları ile karışan süperior omuz ağrısı"
+
+contraindications:
+  absolute:
+    - "Akut AC separasyonu (Grade III+)"
+    - "Fraktür şüphesi"
+    - "Tam kat rotator cuff rüptürü"
+  relative:
+    - "Ağrı 7/10 üzeri, gece ağrısı belirgin"
+    - "Çok yüksek irritabilite – erken yüklenmede flare-up"
+    - "Ciddi kapsüler kısıtlılık (Frozen Shoulder Stage 2–3)"
+
+red_flags:
+  - "Travma sonrası belirgin deformite"
+  - "Klunk/klik ile seyreden instabil AC hareketi"
+  - "Şiddetli sistemik semptomlar"
+  - "Progresif nörolojik defisit"
+
+core_differential_decision_tree:
+  step_1_pain_location:
+    ac_pattern:
+      clues:
+        - "Lokal, parmakla gösterilebilen süperior omuz ağrısı"
+        - "AC ekleminde direkt palpasyonla keskin ağrı"
+        - "Cross-body adduction ile belirgin ağrı"
+    subacromial_pattern:
+      clues:
+        - "Deltoid lateral hattına yayılan ağrı"
+        - "70–120° elevasyon arası painful arc"
+        - "External rotation + abdüksiyon ile ağrı"
+
+  step_2_triggers:
+    ac_triggers:
+      - "Bench press tipi yüklenme"
+      - "Push-up + yatay adduksiyon"
+      - "Yan yatma ile semptom artışı"
+      - "Kola across-body çekme hareketi"
+    subacromial_triggers:
+      - "Baş üstü tekrarlı aktiviteler"
+      - "Overhead press, servis, smaç"
+      - "Dış rotasyon-resisted aktiviteler"
+
+  step_3_special_tests:
+    ac_dominant:
+      positive_tests:
+        - "Cross-body adduction"
+        - "AC palpasyon"
+        - "O’Brien testinin ilk kısmı"
+    subacromial_dominant:
+      positive_tests:
+        - "Hawkins-Kennedy"
+        - "Neer"
+        - "Painful arc"
+        - "Infraspinatus strength test"
+
+  step_4_assist_tests:
+    ac:
+      beneficial:
+        - "Scapular retraction test (SRT) semptomu azaltmıyorsa"
+        - "SAT ile anlamlı değişim olmaması"
+    subacromial:
+      beneficial:
+        - "SRT ile ağrının azalması"
+        - "SAT ile elevasyonda rahatlama"
+
+  step_5_combined_patterns:
+    ac_plus_subacromial:
+      clues:
+        - "Lateral deltoid + AC lokal ağrı birlikte"
+        - "Hawkins-Kennedy pozitif ancak palpasyon da belirgin"
+        - "Hem cross-body hem painful arc pozitif"
+
+  step_6_cervicothoracic_contribution:
+    consider_if:
+      - "Boyun hareketiyle ağrı değişiyorsa"
+      - "Üst thoracic mobilizasyon sonrası hızlı rahatlama"
+      - "C5–6 palpasyon hassasiyeti"
+
+  final_routing_logic:
+    if_ac_clearly_dominant:
+      route: shoulder_ac_joint_pathology_route
+    elif_subacromial_clearly_dominant:
+      route: shoulder_impingement_rc_tendinopathy_route
+    elif_mixed_pattern:
+      route: shoulder_mixed_ac_subacromial_route
+    elif_cervical_contribution:
+      route: cervicothoracic_contribution_to_shoulder_pain_route
+    else:
+      route: shoulder_general_shoulder_pain_unspecified
+
+assessment:
+  subjective_history:
+    key_points:
+      - "Başlangıç zamanı: akut travma mı, kademeli artış mı?"
+      - "Ağrının lokalizasyonu: AC üzerinde parmakla gösterilebilir mi?"
+      - "Ağrı karakteri: keskin – lokal (AC) vs yayılım – lateral (subakromiyal)"
+      - "Semptom tetikleyicileri: cross-body, overhead, push-up, bench press"
+      - "Gece ağrısı ve yatış pozisyonu"
+      - "Boyun veya üst thoracic bölgeden gelen eşlik eden bulgular"
+      - "Ağrıyı azaltan davranışlar: serratus aktivasyonu, retraksiyon, istirahat"
+      - "Spor/iş yükü: overhead sporcu, fitness, ofis çalışanı"
+
+  observation:
+    posture:
+      - "AC bölgesinde lokal şişlik, hassasiyet, kontur değişimi"
+      - "Omuzda anterior tilt/protraksiyon"
+      - "Thoracic kifoz artışı"
+    movement_analysis:
+      - "Elevasyon sırasında painful arc"
+      - "Cross-body adduksiyon ile semptom provokasyonu"
+      - "Overhead hareketlerde scapular kontrol (dyskinesis var mı?)"
+      - "Kibler tipi ile AC/subakromiyal ağrı ilişkisi"
+
+  palpation:
+    key_findings:
+      - "AC ekleminde lokal, keskin palpasyon hassasiyeti"
+      - "AC çevresi (acromion, distal clavicula) şişlik–sıcaklık"
+      - "Supraspinatus tendon hattında hassasiyet (RC lehine)"
+      - "Biceps groove palpasyonu (differential için)"
+
+special_tests:
+  ac_joint_tests:
+    cross_body_adduction:
+      purpose: "AC eklemini sıkıştırarak AC kaynaklı ağrıyı provoke eder."
+      positive_sign: "Keskin, lokal AC ağrısı"
+    ac_palpation:
+      purpose: "AC üzerinde parmakla bası ile ağrı"
+      positive_sign: "Lokal keskin hassasiyet"
+    o_brien_test_first_part:
+      purpose: "AC ve SLAP arasında ayırım"
+      positive_sign: "İlk pozisyonda süperior omuz ağrısı"
+  subacromial_tests:
+    hawkins_kennedy:
+      purpose: "Subakromiyal sıkışma testi"
+      positive_sign: "Lateral deltoid hattında ağrı"
+    neer_test:
+      purpose: "Supraspinatus/long head biceps sıkışmasını değerlendirir"
+      positive_sign: "Anterior–lateral omuz ağrısı"
+    painful_arc:
+      purpose: "70–120° arası ağrı"
+    external_rotation_resisted_test:
+      purpose: "Infraspinatus gücünü ve RC patolojisini değerlendirir"
+  assistive_tests:
+    srt:
+      name: "Scapular Retraction Test"
+      interpretation:
+        improvement: "Subakromiyal komponent"
+        no_change: "AC patolojisi lehine"
+    sat:
+      name: "Scapular Assistance Test"
+      interpretation:
+        improvement: "Upward rotation eksikliği + subakromiyal patoloji"
+        no_change: "AC veya kapsüler patoloji"
+  cervical_thoracic_screen:
+    items:
+      - "Cervical aktif hareketlerle ağrı değişimi"
+      - "Spurling testi (radiküler ağrı?)"
+      - "Üst thoracic ekstansiyon mobilitesi"
+      - "C5–6 palpasyon hassasiyeti"
+
+strength_testing:
+  muscles:
+    - "Infraspinatus (external rotation strength)"
+    - "Supraspinatus (Jobe/empty can)"
+    - "Deltoid"
+    - "Serratus anterior"
+    - "Lower trapezius"
+
+range_of_motion:
+  focus:
+    - "Abdüksiyon–flexion ROM (painful arc?)"
+    - "Cross-body adduction ROM (AC stres testi)"
+    - "Dış rotasyon (RC aşırı yüklenme?)"
+    - "Internal rotation (posterior kapsül?)"
+
+irritability_staging:
+  high:
+    description: >
+      Lokal AC ağrısı 6–10/10, cross-body yüklenmelerde keskin ağrı,
+      bench press / push-up mümkün değil. Uykusuzluk, gece ağrısı olabilir.
+    key_clinical_signs:
+      - "AC palpasyonunda şiddetli hassasiyet"
+      - "Cross-body adduction hemen durduruyor"
+      - "70–90° elevasyonda keskin ağrı"
+    rehab_focus:
+      - "Ağrı modülasyonu"
+      - "İnertial yükten kaçınma"
+      - "Posterior kapsül–thoracic mobilite düşük doz"
+      - "Kollu aktivitelerde yatay adduksiyonun geçici azaltılması"
+    allowed_loading:
+      - "Pendulum"
+      - "Submaximal isometrics"
+      - "Serratus anterior düşük yük aktivasyon"
+  moderate:
+    description: >
+      Ağrı 3–6/10, cross-body hareketlerde ağrı var ama tolerabl.
+      Bench press hafif ağırlıkla modifiye edilebilir.
+    rehab_focus:
+      - "RC + scapular motor kontrol"
+      - "Yük kademeli artırma"
+      - "Closed-chain kontrollü yüklenme"
+    allowed_loading:
+      - "Row + ER"
+      - "Push-up plus wall/knee"
+      - "Scapular endurance drills"
+  low:
+    description: >
+      0–3/10 ağrı, cross-body test hafif pozitif olabilir.
+      Overhead yüklenme büyük oranda tolere edilir.
+    rehab_focus:
+      - "Fonksiyonel + sport-specific yüklenme"
+      - "Kinetik zincir entegrasyonu"
+    allowed_loading:
+      - "Overhead reaches"
+      - "Medicine ball drills"
+      - "Sport-specific shoulder drills"
+
+treatment_pillars:
+  pain_modulation:
+    strategies:
+      - "Submaximal isometric RC activation"
+      - "Ice/heat as needed"
+      - "Thoracic extension mobilizasyonu"
+      - "Soft tissue therapy for pec minor / UT / posterior shoulder"
+      - "AC çevresinde irritabiliteye göre manuel terapi (çok agresif olmayan)"
+  mobility:
+    focus:
+      - "Posterior kapsül mobilizasyonu"
+      - "Thoracic extension–rotation"
+      - "Scapular posterior tilt mobilitesi"
+      - "GH IR/ER kısa aralık mobilizasyonlar"
+  motor_control:
+    focus:
+      - "Serratus anterior aktivasyonu"
+      - "Lower trapezius ile upward rotation paterni"
+      - "Scapular retraction-depression kontrolü"
+      - "AC üzerindeki yükü azaltmak için kinetik zincir uyumu"
+  strength_loading:
+    progression:
+      - "RC tendon loading – isometric → isotonic → endurance"
+      - "Closed chain stability (push-up plus)"
+      - "Horizontal pulling > pushing progression"
+      - "Return-to-bench-press regressions"
+  functional_integration:
+    items:
+      - "Overhead carry"
+      - "Sport-specific ER/IR band work"
+      - "Cross-body yüklenmelerin kontrollü geri eklenmesi"
+      - "Throwing / serving shadow drills"
+
+exercise_progression:
+  phase_1_pain_modulation_and_control:
+    goals:
+      - "AC üzerindeki irritabiliteyi azaltmak"
+      - "Subakromiyal dokulara binen yükü minimalize etmek"
+      - "Cervicothoracic mobiliteyi güvenli aralıkta artırmak"
+      - "Serratus + LT için düşük yük aktivasyon başlatmak"
+    examples:
+      - "Isometric ER (20–30 sn, 4–5 tekrar)"
+      - "Low-load scaption isometrics"
+      - "Serratus punch (supine) 3×12"
+      - "Wall slide with minimal elevation 3×8"
+      - "Thoracic extension mobilization (foam roller) 2×60sn"
+      - "Pendulum (irritabilite yüksekse)"
+  phase_2_motor_control_and_endurance:
+    goals:
+      - "Serratus anterior + LT aktivasyonunun stabil hale gelmesi"
+      - "AC üzerindeki yükü azaltan scapular mekaniklerin oturması"
+      - "RC tendon yükleme toleransının artması"
+      - "Thoracic mobilitenin fonksiyonel hale gelmesi"
+    examples:
+      - "Serratus wall slide + lift-off 3×10"
+      - "Row + ER combo 3×12"
+      - "Push-up plus (wall → knee) 3×10–12"
+      - "Closed chain diagonals 3×8"
+      - "Horizontal pulling dominant program (rowing variations)"
+      - "Posterior capsule stretch 3×30sn"
+  phase_3_strength_and_dynamic_loading:
+    goals:
+      - "AC eklemine kontrollü yük geri kazandırma"
+      - "RC + scapular kaslarda dayanıklılık ve güç artırımı"
+      - "Sport-specific hareketlere hazırlık"
+    examples:
+      - "Band ER/IR progressive loading 3×15"
+      - "Push-up plus full 3×12"
+      - "Dynamic hug 3×15"
+      - "Overhead kettlebell carry (hafif–orta yük) 3×20–30m"
+      - "Diagonal functional patterns (Pallof press, lift, chop)"
+      - "Medicine ball chest pass (düşük hız, kontrollü)"
+  phase_4_functional_and_sport_specific:
+    goals:
+      - "Throwing/serving/overhead aktivitelerde pürüzsüz mekanik"
+      - "AC yüklenme toleransının spora tam dönüş seviyesine gelmesi"
+      - "Kinetik zincir entegrasyonu ile yüksek hız kontrolü"
+    examples:
+      - "Overhead rebound/wall tap 3×30sn"
+      - "Shadow throwing / shadow serve 3×8–10"
+      - "Return-to-bench-press progressions"
+      - "High row + ER / high diagonal patterns"
+      - "Sport-specific plyometric band drills"
+
+session_templates:
+  session_template_high_irritability:
+    description: "AC ağırlıklı yüksek irritabilite durumunda güvenli yükleme seansı"
+    components:
+      - "Isometric ER 4×20sn"
+      - "Supine serratus punch 3×12"
+      - "Wall slide (kısa aralık) 3×6"
+      - "Posterior capsule stretch 3×30sn"
+      - "Foam roller thoracic extension 2×60sn"
+      - "Breathing + rib–pelvis alignment 3×6"
+  session_template_moderate_irritability:
+    description: "RC + scapular kontrollü yüklenme seansı"
+    components:
+      - "Row + ER combo 3×12"
+      - "Push-up plus wall/knee 3×10"
+      - "Serratus wall slide + lift-off 3×10"
+      - "Closed chain diagonals 3×8"
+      - "Posterior capsule mobility 3×30sn"
+  session_template_low_irritability:
+    description: "Fonksiyonel ve sport-specific yüklenme seansı"
+    components:
+      - "Band ER/IR endurance 3×15"
+      - "Overhead carry 3×20–30m"
+      - "Medicine ball wall rebound 3×30sn"
+      - "Sport-specific shadow drills 3×8"
+      - "High row + ER 3×12"
+
+return_to_sport_criteria:
+  overhead_sports:
+    must_have:
+      - "Serratus + LT kaslarında kompansasyonsuz aktivasyon"
+      - "Push-up plus full range 3×12 ağrı ≤ 3/10"
+      - "Overhead reach 150°+ sorunsuz"
+      - "Throwing/serving shadow drill sonrası ertesi gün flare-up yok"
+      - "AC palpasyon hassasiyeti minimal (≤ 2/10)"
+      - "Thoracic extension mobilitesi yeterli (öznel + objektif)"
+
+return_to_bench_press:
+  criteria:
+    - "Pain-free horizontal press isometric test"
+    - "Row/ER endurance 3×15 sorunsuz"
+    - "Progressive loading tolerance (Band → dumbbell → barbell)"
+    - "AC horizontal adduction toleransı geri dönmüş"
+
+return_to_function:
+  daily_activities:
+    - "Cross-body reach toleransı (ağrı ≤ 2/10)"
+    - "Sırt çantası taşıma 30–60sn sorunsuz"
+    - "Bilgisayar başında postür 45dk korunabilir"
+    - "120–150° elevasyon fonksiyonel"
+
+decision_rules:
+  primary_route:
+    description: "AC eklem kaynaklı ağrının baskın olduğu durumlarda bu protokol ana programdır."
+    criteria:
+      - "Keskin, lokal AC palpasyon hassasiyeti"
+      - "Pozitif cross-body adduction"
+      - "SRT/SAT ile ağrı minimal değişiyor"
+      - "Hawkins/Neer hafif–orta pozitif olabilir ama AC lehine bulgular baskın"
+  secondary_route:
+    description: "RC tendinopatisi veya subakromiyal ağrı protokolüne destek olarak kullanılır."
+    criteria:
+      - "RC bulguları baskın, AC bulguları eşlik ediyor"
+      - "Cross-body adduction hafif pozitif"
+      - "AC irritabilitesi < 4/10"
+  exclusion:
+    description: "Aşağıdaki durumlarda bu protokol kullanılmaz."
+    items:
+      - "Tam kat RC rüptürü"
+      - "Açık instabilite"
+      - "Donuk omuz şiddetli kapsüler faz"
+
+router_mapping:
+  primary_route_id: "shoulder_ac_joint_pathology_route"
+  region: "shoulder"
+  intent: "program"
+  typical_phase: "acute_or_subacute"
+  conflicts_with:
+    - "shoulder_adhesive_capsulitis_route"
+    - "cervical_radiculopathy_route"
+    - "shoulder_instability_traumatic_route"
+  can_be_secondary_in:
+    - "shoulder_impingement_rc_tendinopathy.v1.0"
+    - "shoulder_scapular_dyskinesis.v1.0"
+    - "cervicothoracic_contribution_to_shoulder_pain.v1.0"
+
+audit_quality:
+  metrics:
+    - id: ac_tests_documented
+      description: "Cross-body adduction + palpasyon + O’Brien ilk pozisyonun kaydedildiği oran"
+      target: "≥ %90"
+    - id: sat_srt_differential
+      description: "SRT/SAT ayırıcı tanıda kullanılmış dosya oranı"
+      target: "≥ %80"
+    - id: irritation_phase_documented
+      description: "High/moderate/low irritability fazının klinik notlarda yer alma oranı"
+      target: "≥ %85"
+    - id: load_progression_tracking
+      description: "Faz 1→2→3→4 yüklenme ilerlemesinin takip edildiği dosya oranı"
+      target: "≥ %70"
+
+expanded_audit:
+  metrics:
+    pain_pattern:
+      - "Cross-body pain scale (0–10)"
+      - "AC palpation pain scale"
+      - "Overhead fatigue onset time"
+    functional:
+      - "Push-up plus quality score"
+      - "Horizontal press tolerance"
+      - "Scapular control symmetry"
+    documentation_completeness:
+      - "Special tests kaydedildi mi?"
+      - "Irritability staging notlandı mı?"
+      - "Home exercise adherence kayıtları"

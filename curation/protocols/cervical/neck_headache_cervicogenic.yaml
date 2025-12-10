@@ -1,0 +1,199 @@
+id: neck_headache_cervicogenic.v1.0
+
+title: Cervicogenic Headache – Upper Cervical / C1–3 Dysfunction Protocol
+
+region: cervical
+phase: subacute_or_chronic
+intended_user: physiotherapist
+
+metadata:
+  sources:
+    - APTA_CPG_2017_NeckPain
+    - APTA_CPG_2021_Update
+    - Jull_Cervicogenic_Headache_RCTs
+    - McKenzie_Cervical
+    - ManualTherapy_UpperCervical_Reviews
+  evidence_level: "Moderate–High – Strong support for combined manual therapy + exercise in CGH"
+  notes: >
+    Bu protokol, primer olarak üst servikal (C0–C3) kaynaklı, tek taraflı, boyundan başlayan
+    ve başa yayılan cervicogenic baş ağrılarını hedefler.
+    Tipik tablo: boyun hareketleri veya statik postürle provokasyon, ipsilateral boyun/omuz ağrısı,
+    C1–2 kısıtlılık (özellikle flexion–rotation testte).
+    Tedavi; üst servikal eklem mobilizasyonları, derin boyun fleksör eğitimi,
+    scapular stabilizasyon ve postür modifikasyonuna dayanır.
+
+indications:
+  - Tek taraflı, boyundan başlayan ve aynı tarafta başa yayılan ağrı
+  - Boyun hareketleri veya statik postürle (özellikle forward head posture) kötüleşen baş ağrısı
+  - C1–2 flexion–rotation testte ROM kaybı / provokasyon
+  - Üst servikal palpasyonda lokal/baş refer eden hassasiyet
+  - Sıklıkla ipsilateral boyun/omuz kuşağı ağrısı ile birlikte
+  - Migren özelliklerinin baskın olmaması (aura, şiddetli fotofobi baskın değil)
+
+contraindications:
+  absolute:
+    - Ani başlangıçlı, hayatının en şiddetli baş ağrısı ("thunderclap")
+    - Nörolojik defisit, konuşma bozukluğu, çift görme, drop attack
+    - Şiddetli unexplained baş dönmesi / VBI bulguları (nausea, nistagmus, 5D+3N)
+    - Akut travmatik servikal instabilite şüphesi
+  relative:
+    - Aktif migren atağı (önce medikal kontrol)
+    - Yüksek irritabilite (VAS 8+)
+    - Vestibüler katkı (BPPV, vestibüler migren) şüphesi
+    - Osteoporoz / RA / ligamentöz instabilite riskinde agresif üst servikal manevralar
+
+decision_rules:
+  classification: cervicogenic_headache
+  require_centralization: false
+  proceed_if:
+    - "Baş ağrısı boyundan başlıyor veya boyun tarafından tetikleniyor"
+    - "Üst servikal segmentlerde kısıtlılık ve palpasyon hassasiyeti var"
+    - "Boyun hareketi / postür ile provokasyon, dinlenme / düzeltme ile azalma"
+  regress_if:
+    - "Tedavi sonrası nörolojik semptom veya şiddetli baş dönmesi gelişirse"
+    - "Baş ağrısı paterni migren/cluster özelliklerine kayarsa"
+    - "Ağrı 24s belirgin rebound ile kötüleşirse"
+  combination:
+    - "APTA CPG’ye uygun olarak: manual therapy + exercise + postural education"
+    - "Gerekirse TMD / oklüzal problemler için diş hekimi veya ilgili uzmana yönlendirme"
+    - "Şüpheli durumlarda nöroloji konsültasyonu"
+
+session_goals:
+  - Üst servikal eklem mobilitesini iyileştirmek (özellikle C1–2 rotasyon)
+  - Cervicogenic baş ağrısı sıklığı ve şiddetini azaltmak
+  - Derin boyun fleksör enduransını artırmak
+  - Scapular ve thoracic postürü optimize etmek
+  - Hastaya tetikleyici postür ve aktiviteleri tanıtmak
+
+dose:
+  upper_cervical_mob:
+    techniques:
+      - "C1–2 rotasyon odaklı mobilizasyon (low amplitude, symptom-free veya sadece hafif lokal)"
+      - "C0–C1 nodding mobilizasyonları"
+    dosage:
+      - "Her seansta 2–3 segment, 2–3 set × 20–30 sn mobilizasyon"
+    cues:
+      - "Nöral veya vasküler semptom yok"
+      - "Sadece lokal gerginlik / hafif refer ağrı toleransı"
+
+  deep_cervical_flexor_training:
+    position: "Supine – cranio-cervical flexion (CCF) egzersizleri"
+    reps: "8–12"
+    sets: "2–3"
+    hold: "5–10 sn"
+    freq_per_day: "1–2"
+    cues:
+      - "Hafif çene içe al, boğazdan çekme hissi"
+      - "SCM ve yüzeyel kasları aşırı devreye sokmadan"
+      - "0–3/10 ağrı içinde"
+
+  scapular_control:
+    items:
+      - "Low-load scapular setting (retraction + depression)"
+      - "Wall slide / serratus aktivasyonu"
+    reps: "10–15"
+    sets: "2–3"
+    freq_per_week: "3–5"
+    notes: "Boyun yükünü almak için scapular ve thoracic kuşak desteklenir"
+
+  thoracic_mobility:
+    items:
+      - "Thoracic extension over chair"
+      - "Cat–camel"
+    reps: "10–12"
+    sets: "2–3"
+    freq_per_day: "1"
+    notes: "Forward head + thoracic kyphosis kombinasyonunu azaltır"
+
+progression:
+  criteria:
+    - "Baş ağrısı sıklığında azalma (haftalık epizod sayısı ↓)"
+    - "Üst servikal rotasyon ROM artışı"
+    - "NDI ve baş ağrısı ölçeklerinde iyileşme"
+  progression_rules:
+    - "İrritabilite azaldıkça egzersiz enduransı ve fonksiyonel yük artırılır"
+    - "Manual therapy dozunu irritabiliteye göre azalt / seyrekleştir"
+    - "Migren özellikleri belirginleşirse protokol gözden geçirilir"
+
+steps:
+  - level: 1
+    name: "Assessment + Pain Modulation"
+    items:
+      - "Üst servikal ROM, FRT, palpasyon"
+      - "Low-dose mobilizasyon / gentle traction"
+      - "Akut baş ağrısında rahatlatıcı pozisyonlar (supine, hafif destekli)"
+    regress_if:
+      - "Mobilizasyon sonrası baş dönmesi, nöral semptom"
+
+  - level: 2
+    name: "Deep Cervical Flexor & Scapular Activation"
+    items:
+      - "CCF egzersizleri"
+      - "Low-load scapular setting"
+      - "Postür farkındalığı (monitor height, telefon kullanımı)"
+    progress_if:
+      - "Baş ağrısı kontrolünde kısmi iyileşme"
+      - "Kas enduransında artış"
+
+  - level: 3
+    name: "Thoracic Integration & Endurance"
+    items:
+      - "Thoracic extension drills"
+      - "Sitting posture practice"
+      - "Wall slide + light resistance"
+    regress_if:
+      - "Uzun süreli postürle baş ağrısı belirgin artarsa"
+
+  - level: 4
+    name: "Functional Exposure & Self-Management"
+    items:
+      - "Uzun süre ekran karşısı toleransını kademeli artırma"
+      - "Sürüş / okuma pozisyonlarının ayarlanması"
+      - "Relapse dönemlerinde self-management planı"
+
+education:
+  key_points:
+    - "Bu baş ağrısı tipi, çoğunlukla boyun eklemleri ve kaslarının aşırı yüklenmesiyle ilişkilidir."
+    - "Amaç, tetikleyici postür ve eklem kısıtlılığını azaltarak sistemin daha dengeli çalışmasını sağlamaktır."
+    - "Manual therapy tek başına değil; egzersiz ve postür değişikliği ile birlikte en etkilidir."
+  self_care:
+    - "Uzun süre baş-önde duruşu sınırlama"
+    - "Ekranı göz hizasına getirme"
+    - "Her 30–40 dakikada 1–2 dakikalık boyun–omuz hareket molaları"
+    - "Stres ve uyku düzenini iyileştirme (baş ağrısı eşiğini etkiler)"
+
+  expectations:
+    - "Genelde 2–4 hafta içinde baş ağrısı şiddeti/sıklığında azalma beklenir"
+    - "8–12 hafta içinde egzersiz ve postürle daha kalıcı kontrol sağlanabilir"
+    - "Tamamen geçmese bile, yoğunluk ve sıklık yönetilebilir hâle gelebilir"
+
+outcomes:
+  primary:
+    - "Headache frequency (epizod/hafta)"
+    - "Headache intensity (NRS/VAS)"
+    - "C1–2 rotasyon ROM"
+  secondary:
+    - "NDI"
+    - "İlaç kullanım sıklığı"
+    - "Fonksiyonel aktivitelerde tolerans (ekran başı, okuma, sürüş)"
+
+safety_notes:
+  - "Yeni başlayan nörolojik semptom, görme bozukluğu veya şiddetli baş dönmesi → acil medikal değerlendirme"
+  - "Üst servikal mobilizasyon sonrası VBI bulguları izlenmeli"
+  - "Şiddetli/vasküler baş ağrısı şüphesinde manuel terapi durdurulmalı"
+
+documentation:
+  required_fields:
+    - "Headache diary (sıklık, süre, şiddet)"
+    - "Üst servikal ROM ve FRT sonucu"
+    - "Palpasyon hassasiyeti (segment seviyesi)"
+    - "Migren / diğer primer baş ağrısı özellikleri dışlandı mı?"
+    - "Manuel terapiye yanıt"
+    - "Egzersiz uyumu"
+
+audit_quality:
+  checkpoints:
+    - "Cervicogenic kriterler net dokümante edilmiş mi?"
+    - "Red flag / vasküler baş ağrısı dışlanmış mı?"
+    - "Manual therapy + exercise kombinasyonu uygulanmış mı?"
+    - "Headache outcome ölçümleri (frekans/şiddet) takip edilmiş mi?"

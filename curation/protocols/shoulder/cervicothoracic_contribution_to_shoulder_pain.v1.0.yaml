@@ -1,0 +1,445 @@
+id: cervicothoracic_contribution_to_shoulder_pain.v1.0
+
+title: >
+  Cervico–Thoracic Contribution to Shoulder Pain –
+  Upper Quadrant Differential Diagnosis, MDT Screening,
+  Thoracic Manipulation Evidence, and Motor Control Protocol (Master)
+
+region: cervicothoracic
+phase: acute_or_subacute_or_chronic
+language: tr
+intended_user: physiotherapist
+
+metadata:
+  sources:
+    - Thoomes_2015_UpperQuadrantPain_CervicalRadiculopathy_SystematicReview
+    - APTA_CPG_NeckPain_2017
+    - MDT_Cervical_Thoracic_McKenzie_May
+    - Thoracic_Manipulation_ShoulderPain_RCTs
+    - Kendall_UpperCrossedSyndrome
+    - Cools_ScapularControl
+    - Ludewig_ScapularKinematics
+    - JOSPT_2020_ShoulderDifferential
+  evidence_level: "High – Sistematik derleme + CPG + MDT + RCT entegrasyonu"
+  notes: >
+    Bu protokol, omuz ağrısının primer kaynağının cervical veya thoracic
+    bölgeden gelip gelmediğini belirlemek için tasarlanmıştır. Aynı zamanda
+    shoulder protokollerine paralel olarak “upper quadrant” değerlendirmesinin
+    omurga–omuz entegrasyonu ile yapılmasını sağlar.
+    shoulder_impingement_rc_tendinopathy, shoulder_scapular_dyskinesis ve
+    shoulder_adhesive_capsulitis protokolleri ile birlikte çalışır.
+
+clinical_rationale:
+  key_points:
+    - "Omuz ağrılarının önemli bir kısmında primer kaynak boyun veya thoracic bölgedir."
+    - "C5–C6 kökleri deltoid / supraspinatus bölgesine, C7 triceps / posterior omuz bölgesine refere ağrı verebilir."
+    - "Thoracic manipülasyon RCT’lerinde shoulder pain üzerinde hızlı ve anlamlı iyileşme gösterilmiştir."
+    - "Scapular dyskinesis sıklıkla cervicothoracic postür ve mobilite bozukluğu ile ilişkilidir."
+    - "MDT cervical/thoracic prensipleri, yönsel tercihi (directional preference) kullanarak ağrı modülasyonuna imkan verir."
+
+indications:
+  - "Omuz ağrısının boyun hareketleri ile belirgin artması veya azalması"
+  - "ULNT1, Spurling, cervical rotation gibi testlerle omuz/kola yayılan ağrı provokasyonu"
+  - "Omuz spesifik testleri hafif–orta pozitif, ancak cervical/thoracic manevralarla semptomda anlamlı değişim"
+  - "Thoracic mobilite kısıtlılığı ile ilişkili üst çeyrek ağrı ve yorgunluk"
+  - "C5–C7 dermatom veya miyotom paterninde ağrı, uyuşma veya güç kaybı"
+  - "Uzun süreli oturma, öne eğik postür ile artan omuz–boyun yorgunluğu"
+
+contraindications:
+  absolute:
+    - "İlerleyici nörolojik defisit (kuvvet kaybı, yürüme bozukluğu, ince motor kaybı)"
+    - "Miyelopati bulguları (denge bozukluğu, el becerisinde belirgin azalma, hiperrefleksi)"
+    - "Akut travma sonrası olası fraktür veya instabilite şüphesi"
+    - "Kırık, enfeksiyon, tümör veya ciddi sistemik hastalık"
+  relative:
+    - "Şiddetli ağrı (≥ 7/10) ve her yönde belirgin provokasyon"
+    - "Akut radiküler atak; irritabilite yüksekken agresif mobilizasyon/manipülasyon"
+    - "İleri osteoporoz (yüksek hız manipülasyondan kaçınılmalı)"
+    - "Antikoagülan kullanımı veya vasküler risk faktörleri"
+
+red_flags:
+  description: >
+    Aşağıdaki bulgular mevcutsa, cervicothoracic kaynaklı shoulder pain
+    protokolü uygulanmadan önce hasta tıbbi değerlendirmeye yönlendirilmelidir.
+  items:
+    - "İki taraflı kol veya bacaklarda ilerleyici güç kaybı"
+    - "Mesane–barsak fonksiyon bozukluğu ile birlikte üst çeyrek semptomları"
+    - "Gece uykudan uyandıran, dinlenmekle azalmayan derin boyun/omuz ağrısı"
+    - "Açıklanamayan kilo kaybı, sistemik hastalık bulguları, kanser öyküsü"
+    - "Akut travma (yüksek enerjili kaza, düşme) sonrası ciddi hareket kısıtlılığı"
+
+subjective_exam:
+  key_questions:
+    - "Boyun hareketlerini yaptığında omuz ağrın artıyor mu, azalıyor mu?"
+    - "Ağrı sadece omuzda mı, kola doğru yayılıyor mu? Nereye kadar iniyor?"
+    - "Uyuşma, karıncalanma veya yanma hissi var mı? Hangi bölgede?"
+    - "Uzun süre oturmak, bilgisayar/telefon kullanmak ağrıyı etkiliyor mu?"
+    - "Baş üstü aktivitelerde daha çok omuz mu, boyun mu yoruluyor?"
+    - "Gece ağrısı var mı? Pozisyon değişince değişiyor mu?"
+  screening_flags:
+    - "İki taraflı semptomlar veya yaygın nörolojik bulgular"
+    - "Travma sonrası ani başlangıç"
+    - "Baş dönmesi, bulanık görme, konuşma bozukluğu gibi nörolojik semptomlar"
+  aggravating_factors:
+    - "Uzun süreli oturma, öne eğik postür"
+    - "Başın tek tarafa uzun süre dönük kalması"
+    - "Baş üstü aktiviteler"
+  easing_factors:
+    - "Yatınca veya boynu destekleyince rahatlama"
+    - "Cervical retraksiyon veya hafif ekstansiyon hareketleriyle azalma"
+    - "Kısa yürüyüş ve postür düzeltme ile rahatlama"
+
+differential_diagnosis:
+
+  cervical_radiculopathy:
+    description: >
+      Sinir kök kompresyonu veya irritasyonu ile seyreden, kola yayılan ağrı ve
+      nörolojik bulguların eşlik ettiği durum.
+    key_clues:
+      - "ULNT1 (median sinir) pozitif; sinir tipi ağrı provokasyonu"
+      - "Spurling testi pozitif"
+      - "Cervical rotation tek tarafta < 60°"
+      - "Cervical distraction ile ağrıda belirgin azalma"
+      - "C5–C7 dermatom dağılımında ağrı/uyușma ve/veya miyotom zayıflığı"
+    priority: high
+
+  cervical_referred_pain_without_radiculopathy:
+    description: >
+      Net dermatomal dağılım ve ciddi nörolojik defisit olmaksızın,
+      cervical segment kaynaklı refere omuz/koldaki ağrı.
+    key_clues:
+      - "Boyun hareketleri ile omuz ağrısında belirgin değişim"
+      - "Segmental palpasyonda C4–C7 seviyelerinde hassasiyet"
+      - "Omuz spesifik testleri hafif pozitif veya negatif"
+      - "Scapular düzeltme kısmi fayda sağlıyor, ancak boyun hareketleri daha baskın etkili"
+    priority: moderate
+
+  thoracic_joint_dysfunction:
+    description: >
+      Üst thoracic (T1–T4) ve orta thoracic bölgede eklem/doku kaynaklı
+      hareket kısıtlılığı ve referans ağrı ile seyreden durum.
+    key_clues:
+      - "Thoracic extension ve rotasyonda kısıtlılık ve rahatsızlık"
+      - "Uzun süre oturmayla artan üst çeyrek yorgunluğu ve omuz ağrısı"
+      - "Thoracic PA mobilizasyonları ile semptomlarda belirgin azalma"
+      - "Scapular upward rotation ve posterior tilt paterninde bozulma"
+    priority: moderate
+
+  primary_shoulder_pathology:
+    description: >
+      Rotator cuff tendinopatisi, subakromiyal ağrı sendromu, AC eklem
+      patolojisi veya frozen shoulder gibi primer omuz kaynaklı problemler.
+    key_clues:
+      - "Boyun hareketleri ağrıyı minimal değiştiriyor veya etkilemiyor"
+      - "RC testleri (Jobe, ER strength, Hawkins, painful arc) net pozitif"
+      - "Scapular düzeltme (SAT/SRT) ağrıyı belirgin azaltıyor"
+      - "Cervical/ULNT1 testleri negatif veya minimal bulgulu"
+    priority: depends_on_context
+
+  mixed_cervical_shoulder:
+    description: >
+      Hem cervical hem de omuz kaynaklı bulguların birlikte görüldüğü,
+      özellikle kronikleşme eğilimli karma vaka grubu.
+    key_clues:
+      - "Hem omuz testleri hem de cervical testler kısmen pozitif"
+      - "Hem scapular hem de cervical postürde bozulma"
+      - "Tek bir bölgede tedavi ile kısmi ama tam olmayan iyileşme"
+    priority: moderate
+
+objective_exam:
+  cervical_rom:
+    description: "Cervical aktif hareketlerin ağrı paternine etkisini değerlendirmek."
+    planes:
+      - flexion
+      - extension
+      - lateral_flexion_left
+      - lateral_flexion_right
+      - rotation_left
+      - rotation_right
+      - combined_movements
+  segmental_palpation:
+    description: "C4–C7 ve üst thoracic segmentlerde lokal hassasiyet ve referans ağrı değerlendirmesi."
+    levels:
+      - C4_C5
+      - C5_C6
+      - C6_C7
+      - C7_T1
+      - T1_T4
+  neurodynamic_tests:
+    description: "Üst ekstremite nörodinamik gerilim testleri ile sinir kökü/nerv irritabilitesini değerlendirmek."
+    tests:
+      - ULNT1_median
+      - ULNT2_radial
+      - ULNT3_ulnar
+  thoracic_mobility:
+    description: "Thoracic omurganın rotasyon ve ekstansiyon hareket açıklığı ve ağrı paternini değerlendirmek."
+    items:
+      - seated_rotation_left
+      - seated_rotation_right
+      - extension_over_foam_roll
+      - prone_PA_mobilization
+  scapular_observation:
+    description: "Scapular resting ve dinamik pozisyonun cervicothoracic postürle ilişkisini değerlendirmek."
+    parameters:
+      - resting_position
+      - upward_rotation
+      - posterior_tilt
+      - timing_dysfunction
+      - asymmetry_during_elevation
+  shoulder_screen:
+    description: "Primer omuz patolojisini dışlamak veya birlikte varlığını değerlendirmek için temel testler."
+    tests:
+      - ER_strength
+      - Jobe_test
+      - Hawkins
+      - Painful_arc
+      - Cross_body_adduction_if_needed
+
+irritability_staging:
+  low:
+    description: >
+      Ağrı hafif (≤ 3/10), nörolojik belirti yok veya minimal, cervical ve thoracic
+      hareketler büyük oranda serbest. Manual terapi ve aktif egzersize iyi tolere eden grup.
+    clues:
+      - "Cervical ROM %75 ve üzeri, ağrı minimal"
+      - "ULNT1 negatif veya hafif gerilim hissi ile sınırlı"
+      - "Thoracic mobilizasyon sonrası hızlı semptom azalması"
+    suggested_phases:
+      - phase_1_neuromodulation
+      - phase_2_motor_control
+
+  moderate:
+    description: >
+      Ağrı orta düzeyde (4–6/10), boyun hareketleriyle anlamlı semptom değişimi,
+      nörodinamik testler hafif–orta pozitif. Yüklenme dikkatle dozlanmalıdır.
+    clues:
+      - "Cervical hareketlerde belirgin ama tolere edilebilir ağrı artışı"
+      - "ULNT1 hafif–orta düzeyde pozitif"
+      - "Uzun süreli oturma veya ağır yüklenmede flare-up"
+    suggested_phases:
+      - phase_1_neuromodulation
+      - phase_2_motor_control
+      - phase_3_functional_integrated
+
+  high:
+    description: >
+      Ağrı şiddetli (≥ 7/10), cervical ROM belirgin kısıtlı, nörolojik bulguların
+      eşlik etme ihtimali yüksek. Manuel teknikler ve egzersizler çok düşük dozda
+      ve gerekirse tıbbi değerlendirme sonrası planlanmalıdır.
+    clues:
+      - "Cervical hareketlerde küçük aralıkta bile yoğun ağrı artışı"
+      - "Belirgin dermatomal ağrı, uyuşma veya güç kaybı"
+      - "ULNT1 belirgin pozitif, hasta testleri zor tolere ediyor"
+    suggested_phases:
+      - phase_1_neuromodulation
+
+treatment_pillars:
+
+  pain_modulation:
+    description: >
+      Cervical ve thoracic kaynaklı ağrının MDT prensipleri ve nazik manuel
+      tekniklerle modüle edilmesi.
+    examples:
+      - "Cervical retraction + extension (MDT) 10×, ağrı yönüne göre ayarlanmış"
+      - "Thoracic extension drill (foam roll üzerinde) 2×60sn"
+      - "Nazik scapular setting ve gevşek kapalı zincir pozisyonlar"
+
+  cervical_thoracic_mobility:
+    description: >
+      Cervical ve thoracic segmentlerde hareket açıklığını artırarak omuz üzerine
+      binen yükü azaltmak.
+    examples:
+      - "PA mobilizasyon T1–T4 ve gerekirse C5–C7"
+      - "Seated thoracic rotation mobilizasyonu 3×15"
+      - "Thoracic extension mobilizasyonları (foam roll veya wedge ile)"
+      - "Gerektiğinde 1st rib mobilizasyonu"
+      - "Cervical SNAG teknikleri (kontraendikasyon yoksa)"
+
+  motor_control:
+    description: >
+      Cervico–scapular–thoracic entegrasyonunu geliştirerek omuz hareketleri
+      sırasında stabil ve kontrollü bir platform sağlamak.
+    examples:
+      - "Row + chin-tuck combo 3×12 (cervical nötr pozisyon cue’leri ile)"
+      - "Serratus anterior aktivasyon egzersizleri 3×12"
+      - "Lower trapezius güçlendirme 3×10"
+      - "Scapular setting + postüral düzeltme (üst çarpraz sendrom hedefli)"
+
+exercise_progression:
+
+  phase_1_neuromodulation:
+    goals:
+      - "Ağrıyı azaltmak ve semptomları stabil hale getirmek"
+      - "Cervical/thoracic hareketleri ağrısız aralıkta yeniden kazandırmak"
+      - "Hasta için güvenli hareket penceresini belirlemek"
+    examples:
+      - "Cervical retraction (oturur pozisyon) 3×10"
+      - "Cervical retraction + extension (toleransa göre) 2×10"
+      - "Thoracic extension on foam roller 2×45–60sn"
+      - "Nazik SNAG uygulamaları (self-SNAG dahil)"
+      - "Ergonomi ve postür eğitimine entegre hafif scapular setting"
+
+  phase_2_motor_control:
+    goals:
+      - "Cervico–thoracic ve scapular kontrolü artırmak"
+      - "Üst çeyrek kaslarında dayanıklılık ve koordinasyon geliştirmek"
+      - "Günlük aktiviteler sırasında kompansasyonları azaltmak"
+    examples:
+      - "Row + chin-tuck combo 3×12"
+      - "Wall slide with chin retraction 3×10"
+      - "Serratus punch / plus varyasyonları 3×12"
+      - "Thoracic rotation mobility drills 3×15"
+      - "Postüral kaslar için düşük yük, yüksek tekrar dayanıklılık egzersizleri"
+
+  phase_3_functional_integrated:
+    goals:
+      - "Kinetik zincir entegrasyonu (core–pelvis–thoracic–scapula–omuz)"
+      - "Spor veya mesleki gereksinimlere uygun üst çeyrek performansı sağlamak"
+      - "Yorgunluk altında bile doğru postür ve motor kontrolü sürdürebilmek"
+    examples:
+      - "Farmer carry with neutral neck 3×20–30m"
+      - "Overhead kontrol drill’leri (light kettlebell, stick vs.) 3×8–10"
+      - "Split stance rotation + band press 3×10"
+      - "Sport-specific shoulder motions with thoracic extension emphasis"
+
+manual_therapy:
+  thoracic_mobilization:
+    description: >
+      Thoracic eklem disfonksiyonu ve hareket kısıtlılığı olan vakalarda,
+      ağrı modülasyonu ve hareket açıklığını artırmak için uygulanır.
+    techniques:
+      - "PA glides T1–T6 (düşük–orta grade, hastanın toleransına göre)"
+      - "Thoracic extension mobilizasyonu (central PA veya accessory teknikler)"
+      - "HVLA thrust teknikleri yalnızca endikasyon varsa ve yetkin uygulayıcı tarafından"
+  cervical_mobilization:
+    description: >
+      Cervical segmental kısıtlılık ve refere ağrının modülasyonunda kullanılır,
+      yüksek irritabilite veya nörolojik risk durumlarında dikkatle dozlanmalıdır.
+    techniques:
+      - "Lateral glide mobilizasyonları (pain-modulating yaklaşım)"
+      - "Segmental gentle mobilization (düşük hız, düşük amplitüd)"
+      - "SNAG teknikleri (özellikle extension/rotation kısıtlı vakalarda)"
+  precautions:
+    - "Her seans öncesi nörolojik durum tekrar gözden geçirilmelidir."
+    - "Şiddetli ağrı veya nörolojik progresyon durumunda manuel terapi azaltılmalı veya geçici olarak durdurulmalıdır."
+
+education:
+  messages:
+    - "Omuz ağrısı her zaman omuz ekleminden kaynaklanmaz; boyun ve sırt, omuz yüklenmesini doğrudan etkiler."
+    - "Boyun ve thoracic omurganın mobilitesi, omuz hareketlerinin yaklaşık %40’lık kısmını belirler."
+    - "Postür, sadece dik oturmak değil; kasların birlikte doğru zamanda çalışmasıyla ilgilidir."
+    - "Ağrı provokasyonu her zaman kötü değildir; doğru yönde yapılan hareketler, ağrıyı kalıcı olarak azaltmaya yardımcı olabilir (MDT prensibi)."
+    - "Kısa ve sık molalar, uzun süren ağır düzeltme egzersizlerinden daha etkilidir."
+
+load_management:
+  suggestions:
+    - "Uzun süre oturma gereken işlerde her 30–45 dakikada bir kısa (1–2dk) hareket molası planlanmalı."
+    - "Telefon ve laptop kullanımında boyun nötr pozisyona mümkün olduğunca yakın tutulmalı."
+    - "Erken fazda overhead aktivitelerin yükü ve süresi geçici olarak %20–30 azaltılmalı."
+    - "Günlük 5–10 dakika thoracic mobilite ve postür egzersizi, analjezik kadar etkili olabilir."
+    - "Ağrı 5/10’un üzerine çıktığında, o hareket seviyesi veya yüklenme geçici olarak azaltılmalıdır."
+
+session_templates:
+
+  basic_ct_session:
+    description: >
+      Cervicothoracic katkısı belirgin, irritabilitesi düşük–orta vakalar için
+      temel seans yapısı.
+    components:
+      - "Cervical retraction 3×10"
+      - "Thoracic extension on foam roller 2×45sn"
+      - "Row + chin tuck 3×12"
+      - "Scapular setting + postüral eğitim 5dk"
+
+  athlete_overhead_session:
+    description: >
+      Overhead sporcularda cervicothoracic katkının azaltılması ve scapular–omuz
+      kontrolünün artırılması için fonksiyonel seans yapısı.
+    components:
+      - "Thoracic rotation mobility 3×15"
+      - "SA + LT strengthening 3×12"
+      - "Overhead control drills (stick veya hafif dumbbell ile) 3×8–10"
+      - "Core–hip–scapula chain egzersizleri (ör: split stance press) 3×10"
+
+  office_worker_session:
+    description: >
+      Ofis çalışanlarında uzun süreli oturma ve üst çarpraz sendromuna bağlı
+      cervicothoracic–omuz yorgunluğunu hedefler.
+    components:
+      - "Thoracic mobility drills (oturur pozisyon) 3×45sn"
+      - "Neck SNAGs veya gentle retraction–extension 3×10"
+      - "Posture correction drills (chin tuck + scapular setting) 3×10"
+      - "Desk ergonomics education ve mikro-mola planı"
+
+phase_progression_rules:
+  from_phase_1_to_2:
+    criteria:
+      - "Cervical ROM en az %70’e ulaşmış ve ağrı tolere edilebilir düzeyde"
+      - "ULNT1 negatifleşmiş veya belirgin derecede hafiflemiş"
+      - "Thoracic extension ve rotasyonda en az %50 iyileşme hissi"
+      - "Günlük aktiviteler sonrası flare-up süresi kısalmış"
+  from_phase_2_to_3:
+    criteria:
+      - "Scapular ve cervicothoracic motor kontrol kompansasyonsuz gözlenebiliyor"
+      - "Ofis/spor aktiviteleri sonrası ağrı ≤ 3/10 ve ertesi gün flare-up yok"
+      - "Fonksiyonel taşıma ve hafif overhead aktiviteler iyi tolere ediliyor"
+
+decision_rules:
+  primary_use:
+    description: >
+      Aşağıdaki durumlarda bu protokol, upper quadrant değerlendirmesinde
+      birincil cervicothoracic odaklı yaklaşım olarak seçilir.
+    criteria:
+      - "Cervical hareketleri ile omuz/koldaki ağrıda belirgin değişim"
+      - "ULNT1 ve/veya Spurling testleri pozitif veya anlamlı provoke edici"
+      - "Thoracic mobilite testleri kısıtlı ve mobilizasyonla semptom azalması"
+      - "Primer RC/omuz testi bulguları zayıf–orta düzeyde, cervical bulgular daha baskın"
+  secondary_use:
+    description: >
+      shoulder_impingement_rc_tendinopathy, shoulder_scapular_dyskinesis
+      veya adhesive capsulitis protokollerine ek olarak, cervicothoracic katkının
+      ikincil modül olarak ele alınması gereken durumlar.
+    criteria:
+      - "Omuz testleri baskın pozitif, ancak boyun/thoracic müdahaleler semptomu anlamlı azaltıyor"
+      - "Scapular dyskinesis ile birlikte cervicothoracic postür bozukluğu"
+      - "Uzun dönemli omuz problemlerinde boyun/sırt semptomlarının eşlik etmesi"
+
+router_mapping:
+  primary_route_id: "cervicothoracic_contribution_to_shoulder_pain_route"
+  region: "cervicothoracic"
+  intent: "program"
+  typical_phase: "acute_or_subacute_or_chronic"
+  conflicts_with:
+    - "shoulder_impingement_rc_tendinopathy_route"
+    - "shoulder_adhesive_capsulitis_route"
+    - "shoulder_ac_joint_pathology_route"
+  can_be_secondary_in:
+    - "shoulder_scapular_dyskinesis.v1.0"
+    - "shoulder_impingement_rc_tendinopathy.v1.0"
+
+audit_quality:
+  metrics:
+    - id: cervical_screen_documented
+      description: "Her omuz hastasında temel cervical taramanın (ROM + nörolojik) kaydedildiği dosya oranı"
+      target: "≥ %90"
+    - id: thoracic_mobility_measured
+      description: "Thoracic mobilite değerlendirmesinin (rotation/extension) not alındığı vakalar"
+      target: "≥ %85"
+    - id: ulnt1_used
+      description: "Uygun indikasyonlu vakalarda ULNT1 testinin kullanıldığı ve kaydedildiği dosya oranı"
+      target: "≥ %80"
+    - id: phase_progression_tracked
+      description: "Faz ilerlemesinin (1→2→3) klinik notlarda açıkça belirtildiği dosyalar"
+      target: "≥ %70"
+
+expanded_audit:
+  metrics:
+    clinical_reasoning:
+      - "Cervical vs shoulder karar gerekçesi (differential_diagnosis) notlarda net şekilde açıklanmış mı?"
+      - "Cervicothoracic müdahale sonrası omuz semptom değişimi dokümante edilmiş mi?"
+    functional_outcomes:
+      - "Oturma toleransı (dk) başlangıç ve takip seanslarında karşılaştırılmış mı?"
+      - "Overhead aktivite toleransı ve ağrı düzeyi raporlanmış mı?"
+    documentation_completeness:
+      - "Cervical ROM, ULNT1 ve thoracic mobilite testlerinden en az ikisi kaydedilmiş mi?"
+      - "Ev programı (home exercise) ve ergonomi önerileri yazılı verilmiş ve not edilmiş mi?"

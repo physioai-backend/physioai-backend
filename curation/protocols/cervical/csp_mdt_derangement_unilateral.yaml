@@ -1,0 +1,173 @@
+id: csp_mdt_derangement_unilateral.v1.3
+
+title: Cervical MDT – Unilateral/Asymmetrical Derangement (Retraction/Extension DP)
+
+region: cervical
+phase: acute_or_subacute_or_chronic
+intended_user: physiotherapist
+
+metadata:
+  sources:
+    - McKenzie_May_Cervical
+    - APTA_CPG_2017_NeckPain
+    - Hefford_2008_MDT_Cervical
+    - JOSPT_Neck_RadiatingPain
+  evidence_level: "Strong – MDT cervical derangement evidence + CPG radicular differentiation"
+  notes: >
+    Tek taraflı boyun – scapular – upper arm referal gösteren,
+    retraction / retraction-extension / lateral derangement paternleriyle
+    değişen ağrı tiplerini kapsar.
+    Centralization/peripherilization ana karar mekanizmasıdır.
+    ULNT1 median sinir pozitifse neural tension protokolüyle eşzamanlı değerlendirilir.
+
+indications:
+  - Unilateral veya asymmetrical neck pain
+  - Scapular/shoulder/upper arm referal
+  - Retraction veya extension ile semptom değişimi
+  - Lateral derangement şüphesi (lateral glide response)
+  - Centralization fenomeni
+  - Movement loss: retraction / extension / rotation
+
+contraindications:
+  absolute:
+    - Progressive neurological deficit
+    - Myelopathy bulguları
+    - Bilateral arm symptoms with gait disturbance
+    - Recent cervical trauma
+    - Suspicion of fracture or instability
+  relative:
+    - High irritability (VAS 7–9)
+    - Severe radiculopathy with ULNT1 hard positive
+    - Dizziness/vertebrobasilar insufficiency belirtileri
+    - Acute whiplash (WAD) önce sınıflanmalı
+
+decision_rules:
+  mdt_classification: derangement_unilateral
+  require_centralization: true
+  proceed_if:
+    - "Retraction veya retraction-extension ile belirgin semptom değişimi (↑↓)"
+    - "Rotation/side-bending directional loss"
+    - "Semptomlar unilateral veya asymmetrical"
+  regress_if:
+    - "Extension periferilize ederse lateral component test edilir"
+    - "Retraction sonrası kol semptomlarında artış"
+    - "Repeated movements aynı kalıyorsa → dysfunction reconsideration"
+  combination:
+    - "Retraction → Retraction-Extension → Lateral Glide"
+    - "Sitting posture correction + loading strategies"
+
+session_goals:
+  - Centralization sağlamak
+  - Movement loss’ı azaltmak
+  - Sagittal plane (retraction/extension) dominansını test etmek
+  - Gerekiyorsa lateral component'i düzeltmek
+  - Upper limb referalını azaltmak
+
+dose:
+  retraction:
+    reps: 10
+    sets: "Her 2–3 saatte 1 set"
+    cues:
+      - "Chin straight back"
+      - "End-range ancak periferilize ederse azalt"
+
+  retraction_extension:
+    reps: 10
+    sets: "Günde 4–6 set"
+    notes: "Scapular referal varsa centralization gözlenir"
+
+  lateral_glide:
+    reps: 10
+    sets: "Günde 3–4 set"
+    indications:
+      - "Extension ile periferilizasyon"
+      - "Rotation loss unilateral"
+
+progression:
+  criteria:
+    - "Centralization gerçekleşiyor"
+    - "ROM düzeliyor"
+    - "Kol semptomları azalıyor"
+
+progression_rules:
+  - "Centralization sonrası extension yükü arttırılır"
+  - "Lateral shift benzeri tablo varsa lateral glide önceliklidir"
+  - "Her seans semptom davranışı kaydedilir"
+
+steps:
+  - level: 1
+    name: "Sagittal Plane Correction – Retraction"
+    items:
+      - "Chin tuck (end-range)"
+      - "Sitting posture correction"
+      - "Avoid protruded head posture"
+
+  - level: 2
+    name: "Retraction + Extension Loading"
+    items:
+      - "Retraction-extension"
+      - "Extension in sitting"
+      - "Monitor centralization"
+
+  - level: 3
+    name: "Lateral Component Correction"
+    items:
+      - "Lateral glide (towards pain-free side)"
+      - "Rotation mobilization (MDT style)"
+      - "Asymmetry correction"
+
+  - level: 4
+    name: "Functional Integration"
+    items:
+      - "Desk ergonomics"
+      - "Driving posture"
+      - "Phone/tablet head-forward correction"
+
+education:
+  key_points:
+    - "Derangement semptomları yükle değişir"
+    - "Centralization en önemli belirteçtir"
+    - "Postür ve repeated movements ana tedavidir"
+    - "Sinir değil → mekanik bozulma (displacement) paternidir"
+
+  self_care:
+    - "Saat başı retraction"
+    - "Telefon kullanımında boynu öne eğmemek"
+    - "Yüksek yastıktan kaçınmak"
+
+  expectations:
+    - "3–5 gün içinde semptom değişimi"
+    - "10–14 gün içinde belirgin centralization"
+    - "4–6 hafta içinde tam stabilizasyon"
+
+outcomes:
+  primary:
+    - "Centralization"
+    - "ROM recovery"
+    - "Pain distribution (distal → proximal)"
+
+  secondary:
+    - "NDI improvement"
+    - "Posture tolerance"
+    - "Head-forward posture reduction"
+
+safety_notes:
+  - "Extension periferilize ederse lateral glide’a geç"
+  - "Yeni uyuşma/karıncalanma → ULNT1 değerlendirmesi"
+  - "Dizziness varsa VBI screen yapılmalı"
+
+documentation:
+  required_fields:
+    - "Baseline ROM"
+    - "Centralization response"
+    - "Symptom behavior (better/worse/same)"
+    - "Retraction response"
+    - "Lateral component test"
+    - "NDI score"
+
+audit_quality:
+  checkpoints:
+    - "Derangement mı dysfunction mı ayırt edildi?"
+    - "Centralization test edildi mi?"
+    - "Lateral component kontrol edildi mi?"
+    - "ULNT1 pozitifse neural tension dışlandı mı?"

@@ -1,0 +1,240 @@
+id: lbp_spinal_stenosis_flexion_program.v1.0
+
+title: Lumbar Spinal Stenoz / Nörojenik Klodikasyon – Fleksiyon Bazlı Rehabilitasyon Programı
+
+region: lumbar
+phase: chronic_or_subacute
+intended_user: physiotherapist
+
+metadata:
+  sources:
+    - APTA_CPG_2021_LowBackPain
+    - Lumbar_Spinal_Stenosis_Clinical_Reviews
+    - Delitto_LBP_Clinical_Practice_Guideline
+    - McKenzie_May_Vol1
+    - O_Sullivan_Pain_Model
+    - NASS_Lumbar_Spinal_Stenosis_Guideline
+  evidence_level: "Moderate to High – Yürüyüş toleransı, fonksiyon ve ağrıda kanıta dayalı iyileşme"
+  notes: >
+    Bu protokol, klinik ve/veya görüntüleme ile lumbar spinal stenoz tanısı alan,
+    nörojenik klodikasyon tablosuna sahip, özellikle yürürken / ayakta dururken bacak
+    ağrısı ve uyuşması artan, öne eğilince / oturunca rahatlayan hastalar için tasarlanmıştır.
+    Esas odak; fleksiyon bazlı rahatlama pozisyonlarının kullanılması, gövde ve kalça kas
+    kuvvetinin artırılması, yürüme toleransının kademeli olarak geliştirilmesi ve
+    nöroplastik ağrı yönetimiyle korku-kaçınma davranışının azaltılmasıdır.
+
+indications:
+  - "55 yaş ve üzeri, yürüme ile artan ve öne eğilme ile azalan bel-bacak ağrısı"
+  - "Özellikle yürüyüş sırasında veya ayakta dururken ortaya çıkan bacaklarda yanma, uyuşma, yorgunluk hissi (nörojenik klodikasyon paterni)"
+  - "Alışveriş arabasına yaslanınca, öne eğilince, oturunca belirgin rahatlama hissi"
+  - "MR veya BT’de spinal kanal daralması / foraminal stenoz ile uyumlu bulgular"
+  - "Yürüyüş mesafesinde azalma, merdiven inip çıkmada güçlük, uzun süre ayakta duramama"
+  - "Nörolojik muayenede ciddi progresif motor kayıp olmaksızın kronik bel + bacak semptomları"
+
+contraindications:
+  - "Şiddetli, hızla ilerleyen motor kayıp (özellikle diz ekstansiyonu, ayak bileği dorsifleksiyonu, plantar fleksiyon)"
+  - "İdrar / büyük abdest kontrol kaybı, anogenital bölgede uyuşma (cauda equina şüphesi)"
+  - "Travma öyküsü sonrası ani gelişen şiddetli bel-bacak ağrısı"
+  - "İleri derecede osteoporozda kontrolsüz, agresif fleksiyon egzersizleri"
+  - "Spinal enfeksiyon, tümör, fraktür şüphesi"
+  - "Yüksek kardiyak risk veya kontrolsüz kardiyovasküler hastalıkta yoğun yürüyüş programı"
+
+red_flags:
+  - "Son haftalarda ortaya çıkan idrar / gaita kaçırma, idrar yapamama"
+  - "İki bacakta birden gelişen belirgin güç kaybı, düşme, yürüyememe"
+  - "Gece uykudan uyandıran, pozisyonla çok değişmeyen şiddetli ağrı"
+  - "Açıklanamayan kilo kaybı, kanser öyküsü, sistemik hastalık bulguları"
+  - "Ciddi travma öyküsü (düşme, kaza vb.) sonrası başlayan şiddetli bel-bacak ağrısı"
+
+clinical_rationale:
+  summary: >
+    Nörojenik klodikasyon, lumbal spinal kanalda daralma ile nöral yapıların mekanik
+    ve vasküler olarak sıkıştığı, özellikle ekstansiyon ve yüklenmiş pozisyonlarda
+    belirginleşen bir tablodur. Fleksiyon bazlı pozisyonlar, subaraknoid alanı
+    genişleterek ve nöral yapılardaki basıyı azaltarak semptomlarda rahatlama
+    sağlayabilir. Bunun yanında gövde, kalça ve alt ekstremite kas kuvvetinin
+    artırılması, kardiyorespiratuvar kapasitenin geliştirilmesi ve yürüme toleransının
+    kademeli olarak artırılması, fonksiyonel iyileşmenin merkezindedir.
+  key_principles:
+    - "Fleksiyon-toleran pozisyonları bulma ve semptom yönetimini bunlar üzerinden yapılandırma"
+    - "Yürüyüş ve duruş aktivitelerini, semptomu provoke eden eşiğin biraz altında dozlayıp kademeli artırma"
+    - "Gövde ve kalça kaslarına dayanıklılık odaklı, düşük-orta şiddette güçlendirme"
+    - "Nöroplastik ağrı eğitimi ile korku-kaçınma davranışını azaltma"
+    - "Günlük yaşam aktiviteleri için enerji yönetimi ve aktivite planlama"
+
+goals:
+  short_term:
+    - "Fleksiyon bazlı rahatlama pozisyonlarını keşfetmek ve hastaya öğretmek"
+    - "Günlük ağrı şiddetini azaltmak ve semptom dalgalanmasını daha öngörülebilir hale getirmek"
+    - "Başlangıçta tolere edilen yürüyüş mesafesini objektif olarak belirlemek (örn. 2dk yürüyüş testi)"
+    - "Hastanın korku-kaçınma düzeyini değerlendirmek ve açıklayıcı ağrı eğitimi ile azaltmaya başlamak"
+  medium_term:
+    - "Yürüme toleransını %30–50 oranında artırmak (dakika veya metre cinsinden)"
+    - "Günlük yaşam aktivitelerinde (alışveriş, ev içi yürüyüşler) semptom yönetimini iyileştirmek"
+    - "Gövde fleksörleri, kalça abdüktörleri ve ekstansörlerinde dayanıklılığı artırmak"
+    - "Günlük pozisyonlama (oturma, ayakta durma, merdiven kullanma) stratejilerini fonksiyonel hale getirmek"
+  long_term:
+    - "Hastanın kendi kendini yönetim stratejilerini içselleştirmesi ve nüks yönetimini öğrenmesi"
+    - "Yürüme ve ayakta durma aktivitelerinde semptomları kontrol edilebilir bir düzeye indirmek"
+    - "Genel fiziksel aktivite seviyesini artırmak (düzenli yürüyüş, hafif egzersiz rutini)"
+
+education:
+  core_messages:
+    - "Spinal stenozda ağrının yalnızca yapısal daralmadan değil, yüklenme ve postür kombinasyonundan etkilendiği"
+    - "Fleksiyon pozisyonlarının geçici olarak sinir kökü ve vasküler yapılardaki baskıyı azaltabildiği"
+    - "Korku ile tamamen hareketsiz kalmanın kas zayıflığı ve dayanıklılık kaybı üzerinden semptomları artırabileceği"
+    - "Amaçlanan şeyin “eğilerek yaşamak” değil, kontrollü ve tolere edilebilir bir hareket alanında güç ve dayanıklılığı artırmak olduğu"
+    - "Yürüme mesafesinin küçük ama düzenli artışlarla kalıcı olarak gelişebileceği"
+  tools:
+    - "Semptom günlüğü: Yürüme süresi, ağrı şiddeti, rahatlama pozisyonları kaydedilir"
+    - "Basit görsellerle spinal canal alanı – fleksiyon/ekstansiyon ilişkisini anlatan çizimler"
+    - "Yürüme öncesi ve sonrası semptom değişimini 0–10 ağrı skalası ile not ettirme"
+
+assessment:
+  baseline_measures:
+    - "Ağrı şiddeti (NPRS / VAS) – bel ve bacak için ayrı"
+    - "Başlangıç yürüme toleransı: süre veya mesafe (örn. 2DK veya 6DK yürüyüş testi)"
+    - "Postür analizi: lumbal lordoz, kalça ve diz pozisyonu, gövde eğilimi"
+    - "Alt ekstremite kas kuvveti (özellikle kalça abdüktörleri, ekstansörleri, quadriceps)"
+    - "Denge (tek bacak duruş, tandem duruş – tolere edilirse)"
+    - "Fonksiyonel anketler: ODI veya benzeri"
+  pattern_recognition:
+    - "Ekstansiyon / dik duruş ile artan, fleksiyon / oturma ile azalan semptom paterni"
+    - "Yokuş aşağı yürüyüşte daha fazla, yokuş yukarıda daha az semptom"
+    - "Alışveriş arabasına yaslanma, bisiklet pozisyonunda semptomların azalması"
+
+session_structure:
+  overview:
+    - "Kısa semptom ve günlük aktivite kontrolü"
+    - "Fleksiyon rahatlama pozisyonlarının kısa uygulaması (semptom modülasyonu)"
+    - "Gövde ve kalça için dayanıklılık odaklı egzersiz bloğu"
+    - "Yürüme veya bisiklet / koşu bandı çalışması (semptom eşiğine göre dozlanmış)"
+    - "Ev programının güncellenmesi ve kısa eğitsel hatırlatma"
+
+exercise_program:
+  stage_1:
+    label: "Semptom Modülasyonu ve Başlangıç Düzeyi Dayanıklılık"
+    criteria_to_start:
+      - "Ağrı şiddeti tolere edilebilir düzeyde (örn. istirahatte ≤ 6/10)"
+      - "Hastanın kısa süreli yürüyüş / bisiklet aktivitesini tolere edebilmesi"
+    components:
+      - name: "Fleksiyon Bazlı Rahatlama Pozisyonları"
+        description: >
+          Dizler göğse yakın yatma, sırtüstü dizler bükülü (hook-lying), sandalyeye
+          dayanarak öne eğilme, otururken gövdeyi hafif öne alarak dinlenme gibi
+          pozisyonlar. Amaç, hastanın semptomlarını hızlıca azaltabildiği 1–2
+          “favori” pozisyon bulmasıdır.
+        dosage: "Gün içinde semptom yükseldiğinde 3–5 dakika, günde 3–8 kez"
+        notes: "Aşırı uzun süreli fleksiyonda kalma yerine kısa aralıklarla uygulanır."
+      - name: "Pelvik Tilt ve Gentle Core Aktivasyonu (Supin / Oturur)"
+        description: >
+          Dizler bükülü sırtüstü veya sandalyede otururken pelvisi nötral–hafif
+          posterior tilt arasında kontrollü hareket ettirme, derin abdominal aktivasyon
+          ile kombine.
+        dosage: "Günde 1–2 set, her set 10–15 tekrar, nazik tempo"
+        notes: "Ağrı provokasyonu olmadan, nefesle senkronize şekilde uygulanır."
+      - name: "Kalça Fleksör ve Hamstring Germe (Tolere Edilen Aralıkta)"
+        description: >
+          Spinal stenozda agresif statik germe yerine, tolere edilen aralıkta hafif
+          fleksiyon ve kalça hamstring mobilitesini destekleyen pozisyonlar tercih edilir.
+        dosage: "Her germe pozisyonu 20–30 sn, 2–3 tekrar"
+        notes: "Ağrıyı belirgin artıran aşırı uç noktalardan kaçınılır."
+      - name: "Düşük Şiddette Yürüme veya Sabit Bisiklet"
+        description: >
+          Yürüme bandı veya düz zeminde, semptom eşiğinin biraz altında kalacak düzeyde
+          yürüme; alternatif olarak bisiklette hafif öne eğik pozisyonda düşük yükte
+          pedal çevirme.
+        dosage: "Başlangıçta 3–5 dakika, semptomlara göre 1–2 blok; günde 1 kez"
+        notes: "Semptom yükselmeden önce ara verilir; süre yavaşça artırılır."
+
+  stage_2:
+    label: "Dayanıklılık ve Yürüme Toleransının Artırılması"
+    criteria_to_start:
+      - "Semptomlar günlük yaşamda daha öngörülebilir ve yönetilebilir hale gelmiş"
+      - "Başlangıca göre yürüme süresinde en az %20 artış"
+    components:
+      - name: "Gövde Fleksör ve Ekstansör Dayanıklılık Çalışmaları"
+        description: >
+          Modifiye curl-up, köprüleme varyasyonları (örneğin, hafif fleksiyonla
+          desteklenmiş), quadruped pozisyonda gövde kontrolü egzersizleri.
+        dosage: "Haftada 3 gün, 2–3 set, set başına 8–12 tekrar"
+        notes: "Semptom provokasyonuna göre aralıklar ayarlanır; RPE 4–6/10 hedeflenir."
+      - name: "Kalça Abdüktör ve Ekstansör Güçlendirme"
+        description: >
+          Yan yatış kalça abdüksiyon varyasyonları, mini squat, hafif step-up/down
+          egzersizleri, tolere edilirse direnç bandı ile yan adım.
+        dosage: "Haftada 3 gün, 2–3 set, 8–12 tekrar"
+        notes: "Yürüme toleransını desteklemek için özellikle kalça stabilitesine odaklanılır."
+      - name: "Yürüme Progresyon Programı"
+        description: >
+          Hastanın başlangıç toleransına göre belirlenmiş sürenin biraz üzerinde hedef
+          konur; örneğin 5 dk toleransı olan hastada 4 dk yürüyüş + kısa mola + tekrar
+          şeklinde bloklar. Zamanla blok sayısı ve toplam süre artırılır.
+        dosage: "Haftada en az 4 gün; toplam süre başlangıca göre %30–50 artırma hedefi"
+        notes: >
+          Yokuş yukarı, hafif eğimli yürüyüş genellikle daha tolere edilebilir; düz zemin
+          ve yokuş aşağıda semptomlar yakından izlenir.
+      - name: "Fonksiyonel Gövde Kontrolü (Oturma–Kalkma, Merdiven)"
+        description: >
+          Sandalyeden kontrollü oturup kalkma, tutunarak merdiven inip çıkma, kısa
+          süreli ayakta bekleme egzersizleri; semptom yönetimi stratejileri ile birleştirilir.
+        dosage: "Günlük aktiviteleriyle bütünleşecek şekilde, günde 1–2 mini seans"
+        notes: "Hedef, hasta için anlamlı günlük görevler üzerinden yüklenme eğitimidir."
+
+  stage_3:
+    label: "İleri Fonksiyon, Bakım Programı ve Nüks Yönetimi"
+    criteria_to_start:
+      - "Yürüme toleransında klinik olarak anlamlı artış (ör. başlangıca göre ≥ %50)"
+      - "Hasta semptomlarını hangi aktivitelerin artırıp azalttığını net ifade edebiliyor"
+    components:
+      - name: "Yüksek Dayanıklılık Odaklı Gövde ve Kalça Çalışmaları"
+        description: >
+          Uygun hastalarda, kontrollü lunge varyasyonları, daha uzun süreli köprü
+          varyasyonları, step-up/down ilerletmeleri, fonksiyonel taşıma egzersizleri.
+        dosage: "Haftada 3 gün, 2–4 set, 10–15 tekrar"
+        notes: "RPE 5–7/10 aralığında, semptom penceresi gözetilerek uygulanır."
+      - name: "Düzenli Yürüyüş / Hafif Kondüsyon Programı"
+        description: >
+          Hastanın sevdiği ortamda (park, yürüyüş bandı vb.) düzenli, planlı yürüyüş
+          seansları; gerektiğinde, aralıklı (interval) modelle semptom eşiğine göre
+          planlanır.
+        dosage: "Haftada en az 4 gün, 20–40 dakika toplam süre (bloklara bölünebilir)"
+        notes: "Uzun vadede kardiyovasküler yarar ve genel yaşam kalitesine katkı vurgulanır."
+      - name: "Nüks Yönetimi ve Kendi Kendini Düzenleme Planı"
+        description: >
+          Alevlenme dönemleri için “acil durum planı”: kısa süreli aktiviteleri
+          azaltma, fleksiyon bazlı rahatlama pozisyonları, doz azaltılmış yürüyüş
+          ve temel egzersiz rutini. Hastaya yazılı/çizimli plan verilir.
+        dosage: "İhtiyaç olduğunda kullanılmak üzere, hasta tarafından yönetilir."
+        notes: "Hedef, her alevlenmede sağlık sistemine bağımlılığı azaltmak değil, güvenli öz-yönetimi desteklemektir."
+
+progression_criteria:
+  - "Yürüme süresi ve/veya mesafesinde haftalar içinde kademeli artış"
+  - "Ağrı şiddetinin, aktiviteye rağmen yönetilebilir düzeyde kalması"
+  - "Gövde ve alt ekstremite kas dayanıklılığında subjektif ve objektif iyileşme"
+  - "Hasta gün içinde semptomlarını hangi pozisyonlarla hızlıca regüle edebildiğini biliyor"
+  - "Fonksiyonel anket skorlarında (ODI vb.) anlamlı iyileşme"
+
+monitoring:
+  parameters:
+    - "Her seans öncesi ve sonrası bel/bacak ağrısı (NPRS / VAS)"
+    - "Yürüme toleransı (dakika veya metre olarak kaydedilmiş)"
+    - "Nörolojik bulgularda değişim (motor güç, duyu, refleksler)"
+    - "Hastanın öznel güven düzeyi ve korku-kaçınma davranışı"
+  red_flag_reassessment:
+    - "Yeni çıkan veya artan idrar/gaita kontrol kaybı"
+    - "Hızla ilerleyen motor güç kaybı"
+    - "Dinlenme ve pozisyon değişikliği ile geçmeyen, sürekli gece ağrısı"
+
+safety_notes:
+  - "Yaşlı ve komorbiditesi yüksek hastalarda kardiyovasküler risk mutlaka değerlendirilir."
+  - "Osteoporoz varlığında ani ve büyük açı değişimi içeren fleksiyon hareketlerinden kaçınılır."
+  - "Semptomlar, her seans sonrası bazal seviyenin çok üzerine çıkıyorsa yüklenme azaltılır."
+  - "Yürüme veya egzersiz sırasında ortaya çıkan göğüs ağrısı, nefes darlığı, baş dönmesi gibi kardiyak belirtiler ciddiye alınır ve tıbbi değerlendirme önerilir."
+
+references:
+  - "Delitto A, et al. Clinical practice guidelines for low back pain. JOSPT, 2012 and updates."
+  - "APTA Clinical Practice Guideline: Low Back Pain, 2021 Revision."
+  - "NASS Clinical Guidelines for Degenerative Lumbar Spinal Stenosis."
+  - "McKenzie R, May S. The Lumbar Spine – Mechanical Diagnosis and Therapy."
+  - "Systematic reviews on exercise therapy and walking tolerance in lumbar spinal stenosis."

@@ -1,0 +1,122 @@
+id: lbp_proximal_hamstring_tendinopathy.v1.0
+
+title: Proximal Hamstring Tendinopathy – Progressive Tendon Loading & Hip–Pelvic Control
+
+region: lumbopelvic_hip
+phase: subacute_or_chronic
+intended_user: physiotherapist
+
+metadata:
+  sources:
+    - JOSPT_Tendinopathy_Framework
+    - APTA_CPG_2021_Hip
+    - High_Hamstring_Tendinopathy_Reviews
+    - Running_Injury_Load_Progression_Guidelines
+    - Glute_Med_Weakness_Clinical_Review
+  evidence_level: "Moderate to Strong – Tendinopathy progressive loading literature"
+  notes: >
+    Proximal hamstring tendinopathy (PHT) genellikle oturmakla artan,
+    ischial tuberosity bölgesine lokalize, sinir tipi olmayan bir ağrı ile karakterizedir.
+    Radiküler ağrıdan ve SIJ kaynaklı ağrılardan klinik olarak ayrılmalıdır.
+    Bu protokol tendon yük toleransını kademeli olarak artırmaya,
+    posteriör chain mekaniklerini düzeltmeye ve koşu/sprint gibi yüksek hızlı aktiviteler için
+    fonksiyonel kapasiteyi yeniden kazandırmaya yöneliktir.
+
+indications:
+  - "Ischial tuberosity üzerinde lokalize hamstring üst kısım ağrısı"
+  - "Oturmakla artan ağrı (sitting intolerance)"
+  - "Uzun süreli kalça fleksiyonu ile artan rahatsızlık"
+  - "Sporcularda hızlanma, sprint ve kesme hareketlerinde artan ağrı"
+  - "SLR/SLUMP negatif veya minimal provokasyon"
+  - "Posterior chain kontrol zayıflığı"
+
+contraindications:
+  - "Akut hamstring strain (Grade 2–3)"
+  - "Şiddetli radiküler semptomlar"
+  - "Uyluk arkasında parestezi ile pozitif neural tension" 
+  - "İleri gluteal patoloji veya SIJ provocation cluster pozitifliği (önce diff ile çözülmeli)"
+
+clinical_tests:
+  - "Palpasyon: Ischial tuberosity üzerinde lokal hassasiyet"
+  - "Sitting discomfort test"
+  - "Single leg bridge endurance"
+  - "Hip hinge motor kontrol değerlendirmesi"
+  - "SLR/SLUMP: Genellikle negatif"
+  - "Bent knee stretch test (tendinopati için hafif rahatsızlık verebilir)"
+
+differential_considerations:
+  - "Radiküler ağrı → SLR/SLUMP pozitif olur"
+  - "Deep gluteal/piriformis → oturmakla artar ancak palpasyon farklıdır"
+  - "SIJ → Provocation cluster +"
+  - "High hamstring strain → akut, morarma/şişlik olabilir"
+  - "Glute med tendinopati → lateral kalça ağrısı baskın"
+
+program:
+
+  stage_1_pain_modulation_and_isometrics:
+    goals:
+      - "Ağrıyı azaltmak"
+      - "Tendonun düşük yük toleransını yeniden kazandırmak"
+      - "Sitting intolerance'ı azaltmak"
+    interventions:
+      - "Hamstring isometric holds (30–45 sn, 5–6 set, pain-guided 3–4/10)"
+      - "Supported sitting modifications"
+      - "Glute med aktivasyon (side lying hip abduction düşük load)"
+      - "Glute max aktivasyon (hip thrust isometric)"
+      - "Hamstring self-massage / soft tissue unloading"
+    criteria_to_progress:
+      - "Oturma toleransında artış"
+      - "Isometric yüklerde ağrı ≤ 4/10"
+
+  stage_2_strength_and_hip_hinge_control:
+    goals:
+      - "Posterior chain motor kontrolünü geliştirmek"
+      - "Kalça dominansı artırmak, bel kompanzasyonunu azaltmak"
+    interventions:
+      - "Hip hinge retraining (dowel feedback)"
+      - "Bridge → single leg bridge progression"
+      - "Glute med strengthening (side plank, banded hip abduction)"
+      - "Anti-rotation core control (Pallof press)"
+      - "Romanian deadlift (kısa aralık, düşük yük)"
+    criteria_to_progress:
+      - "Tek taraflı köprüde stabilite artışı"
+      - "Hinge pattern bel yerine kalçadan başlıyor"
+
+  stage_3_progressive_tendon_loading:
+    goals:
+      - "Tendonun uzun pozisyonda yük toleransını artırmak"
+      - "Eksantrik gücü geliştirmek"
+    interventions:
+      - "Eccentric hamstring slider"
+      - "Nordic hamstring low-intensity version"
+      - "RDL full-range (yük kademeli artırılır)"
+      - "Step-downs and split squat variations"
+      - "Running mechanics drills (low speed)"
+    criteria_to_progress:
+      - "Ağrı yönetilebilir (0–3/10)"
+      - "Eksantrik RDL 12–15 tekrar kontrolle yapılabiliyor"
+
+  stage_4_return_to_running_and_sport:
+    goals:
+      - "Sprint/acceleration için tendon hız dayanıklılığı"
+      - "Koşu toleransını artırmak"
+    interventions:
+      - "Interval running (walk-run progressions)"
+      - "Acceleration-deceleration teknik çalışmaları"
+      - "Low–moderate plyometrics (line hops, skips)"
+      - "Sport-specific loading plan"
+    criteria_to_discharge:
+      - "Koşu sonrası 24 saat içinde anlamlı flare yok"
+      - "Tek bacak eksantrik kontrol simetrik"
+
+self_management:
+  - "Sitting intolerance için yumuşak minder veya wedge kullanımı"
+  - "Flare-up günlerinde 24–48 saat boyunca isometric pain relief"
+  - "Yük artışları 48 saatlik ağrı tepkisine göre ayarlanmalı"
+  - "Koşu mesafesi %10 kuralı ile artırılmalı"
+
+expectations:
+  - "İyileşme süreci 6–12 hafta arasında değişebilir"
+  - "Erken dönemde isometric yüklemeler ağrıyı azaltır"
+  - "Orta dönemde eksantrik yüklemeler kapasiteyi artırır"
+  - "Oturma toleransı kademeli şekilde gelişir"

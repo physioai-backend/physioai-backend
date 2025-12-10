@@ -1,0 +1,178 @@
+id: neck_mdt_postural.v1.0
+
+title: MDT – Cervical Postural Syndrome (Sustained Loading Pain Without Movement Loss)
+
+region: cervical
+phase: chronic_or_subacute
+intended_user: physiotherapist
+
+metadata:
+  sources:
+    - APTA_CPG_2017_NeckPain
+    - APTA_CPG_2021_Update
+    - McKenzie_Cervical_Thesis
+    - Hefford_2008_MDT
+  evidence_level: "Moderate – MDT postural class is well-defined and responds to load modification"
+  notes: >
+    Cervical MDT Postural Syndrome, hareketle değil süreyle ilişkili,
+    prolonged loading (özellikle forward head posture, ekrana öne eğilme)
+    ile ortaya çıkan mekanik, düşük irritabileteli ağrı paternidir.
+    ROM tamdır, repeated movement testi negatiftir (no derangement).
+    Merkezileşme beklenmez. Tedavi tamamen yük yönetimi + postür eğitimidir.
+
+indications:
+  - Uzun süre telefon / bilgisayar kullanımında boyun ağrısı
+  - Baş-önde duruş ile 10–30 dakika sonra başlayan ağrı
+  - ROM tamamen normal ve ağrısız
+  - Repeated movements → ağrı değişmiyor (non-derangement)
+  - Hafif trapezius / suboccipital gerginlik
+  - Sabah tutukluğu minimal
+  - Ağrı kalkınca / pozisyon değişince hızla azalıyor
+
+contraindications:
+  absolute:
+    - Myelopati semptomları
+    - Radiküler aktif bulgular
+    - Akut ciddi travma
+    - Şiddetli baş dönmesi / VBI bulguları
+  relative:
+    - Yüksek irritabilite (VAS 7+)
+    - Radiküler yayılım şüphesi
+    - Vestibüler katkı (dizziness) varsa önce tarama yapılır
+
+decision_rules:
+  mdt_classification: postural_syndrome
+  require_centralization: false
+  proceed_if:
+    - "Ağrı sadece prolonged postural loading ile geliyor"
+    - "ROM tamamen normal"
+    - "Repeated movement ağrıyı değiştirmiyor"
+  regress_if:
+    - "Ağrı artık harekete bağlı geliyorsa → cervical dysfunction / derangement olarak yeniden test et"
+    - "Yeni nöral bulgu oluşursa"
+    - "Baş dönmesi belirginleşirse"
+  combination:
+    - "Scapular setting + postür modifikasyonu"
+    - "Mini retraction breaks"
+    - "Thoracic mobility desteği"
+
+session_goals:
+  - Postür kaynaklı stres yükünü azaltmak
+  - Forward head posture toleransını düzeltmek
+  - Duruş farkındalığını artırmak
+  - Scapular stabiliteyi artırmak
+  - Göz–boyun–thoracic zincirini optimize etmek
+
+dose:
+  posture_correction:
+    items:
+      - "Chin tuck (çok hafif retraction)"
+      - "Scapular setting (hafif depresyon + retraksiyon)"
+      - "Ekran hizası ayarı"
+    freq_per_day: "Sürekli farkındalık + 8–12 mini düzeltme"
+    cues:
+      - "Çene hafifçe geriye"
+      - "Boyun uzun"
+      - "Göğüs kafesi çökmesin"
+      - "Omuzlar yana değil geriye–aşağı"
+
+  mini_retraction_breaks:
+    reps: "8–10"
+    sets: "Her 20–30 dakikada 1 set"
+    technique:
+      - "Hafif retraction (suboccipital sıkıştırma yok)"
+      - "Pain-free range"
+
+  thoracic_mobility:
+    reps: "10–12"
+    sets: "2–3"
+    notes: >
+      Özellikle yüksek kifozlu hastalarda cervical yük azaltır.
+    items:
+      - "Thoracic extension on chair"
+      - "Cat–camel"
+      - "Wall slides"
+
+progression:
+  criteria:
+    - "Gün içi ağrı süresi azalıyor"
+    - "Daha uzun süre ekran bakabilme"
+    - "Retraction breaks sonrası rahatlama"
+  progression_rules:
+    - "Postür düzeltmeleri 0–3/10 ağrı sınırında olmalı"
+    - "Artan ağrı varsa süre azaltılır"
+    - "Fonksiyonel aktivitelerde postural endurance artırılır"
+
+steps:
+  - level: 1
+    name: "Postural Awareness"
+    items:
+      - "Çalışma alanı ergonomisi"
+      - "Chin tuck eğitim"
+      - "Scapular setting"
+      - "Telefonu göz hizasında tutma"
+
+  - level: 2
+    name: "Mini-Retraction Breaks"
+    items:
+      - "8–10 tekrar retraction"
+      - "20–30 dakikada bir tekrar"
+
+  - level: 3
+    name: "Thoracic & Scapular Integration"
+    items:
+      - "Wall slide"
+      - "Thoracic extension"
+      - "Low-load scapula control"
+
+  - level: 4
+    name: "Functional Posture Integration"
+    items:
+      - "Çalışma süresini kademeli artırma"
+      - "Uzun yol sürüşü toleransı"
+      - "Telefon / laptop kullanım alışkanlıkları"
+
+education:
+  key_points:
+    - "Bu ağrı hareket hasarı değil; süreye bağlı yük birikimidir."
+    - "Kısa, sık postür değişimi en etkili çözümdür."
+    - "Chin tuck küçük bir harekettir; aşırı yapınca kas sıkışması olur."
+    - "Göğüs kafesi mobilitesi boyun yükünü azaltır."
+  self_care:
+    - "Telefon göz hizasında"
+    - "Laptop altına yükseltici"
+    - "Yan yatışta destekleyici yastık"
+    - "Her 20–30 dakikada kısa mola"
+
+  expectations:
+    - "1 hafta içinde günlük ağrı süresinde azalma"
+    - "3–4 hafta içinde tolerans artışı"
+    - "6 hafta içinde postural endurance gelişir"
+
+outcomes:
+  primary:
+    - "Gün içi ağrı süresi"
+    - "Postural tolerance"
+  secondary:
+    - "NDI düşüşü"
+    - "Thoracic mobility gelişimi"
+
+safety_notes:
+  - "Yeni başlayan uyuşma → cervical radicular protokolleriyle yeniden değerlendir"
+  - "Retraction periferilize ederse yön testi gerekir"
+  - "Baş dönmesi artarsa vestibüler tarama"
+
+documentation:
+  required_fields:
+    - "Prolonged posture provokasyon süresi"
+    - "Repeated movement sonucu"
+    - "Postür düzeltme yanıtı"
+    - "Scapular kontrol gözlemi"
+    - "Thoracic mobilite durumu"
+
+audit_quality:
+  checkpoints:
+    - "Derangement dışlandı mı?"
+    - "Mobilite normal mi?"
+    - "Workstation önerileri kaydedildi mi?"
+    - "Retraction doğrunun uygulandığı kaydedildi mi?"

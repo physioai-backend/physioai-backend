@@ -1,0 +1,126 @@
+id: sij_pregnancy_related_motorcontrol.v1.0
+
+title: Pregnancy-Related SIJ / Pelvic Girdle Pain – Stability & Load Management Program
+
+region: lumbopelvic_sij
+phase: pregnancy_or_postpartum
+intended_user: physiotherapist
+
+metadata:
+  sources:
+    - Pelvic_Girdle_Pain_Pregnancy_Guidelines
+    - APTA_Pelvic_Health_Resources
+    - Lumbopelvic_Pain_Clinical_Reviews
+    - Postpartum_Pelvic_Stability_Programs
+  evidence_level: "Moderate – Clinical guidelines and expert consensus"
+  notes: >
+    Bu protokol, gebelik ve postpartum dönemde görülen sakroiliak eklem (SIJ) ve pelvik ring
+    kaynaklı ağrıları hedefler. Özellikle hormon kaynaklı ligamentöz gevşeklik, değişen
+    biyomekanik yüklenme ve pelvik stabilite eksikliğine odaklanır. Program, yüksek
+    güvenlik önceliği ile düşük–orta şiddette stabilite egzersizleri, yük yönetimi ve
+    semptom modülasyonu üzerine kuruludur. Her zaman obstetrisyen/uzman hekim takip
+    ve izin çerçevesinde uygulanmalıdır.
+
+indications:
+  - "Gebelik sırasında veya sonrasında başlayan pelvik kuşak ağrısı"
+  - "Özellikle SIJ bölgesi, kasık ve posterior pelvis hattında ağrı"
+  - "Tek bacak üzerine yüklenirken veya yürümede artan ağrı"
+  - "Merdiven çıkma, yataktan kalkma, tek adım atma ile artan rahatsızlık"
+  - "Gece pozisyon değiştirirken zorlanma"
+  - "Postpartum dönemde devam eden pelvik instabilite hissi"
+
+contraindications:
+  - "Gebelikte obstetrik acil durum şüphesi (kanama, ani karın ağrısı vb.)"
+  - "DVT / emboli şüphesi (bacakta ani şişlik, tek taraflı ısı artışı, nefes darlığı)"
+  - "Şiddetli nörolojik defisit veya hızlı progresyon"
+  - "Doğum sonrası enfeksiyon şüphesi veya yüksek ateş"
+  - "Hekim tarafından fiziksel aktivite kısıtlanan gebelikler"
+  - "Her türlü şüpheli durumda tıbbi değerlendirme olmadan egzersize başlanmamalı"
+
+clinical_tests:
+  - "Posterior pelvis palpasyonunda SIJ hattında hassasiyet"
+  - "Pelvic compression / distraction test (yumuşak, doz kontrollü)"
+  - "Active Straight Leg Raise (ASLR) – yüklenme hissi ve zorluk"
+  - "Single-leg stance / yürüyüş gözlemi (pelvik drop, antalgic gait)"
+  - "Transversus abdominis ve gluteal aktivasyon değerlendirmesi"
+  - "Doğrudan provokatif yüksek şiddetli testlerden kaçınılmalı"
+
+differential_considerations:
+  - "Saf lumbar disk patolojisi → bacakta sinir tipi ağrı + nörolojik bulgular"
+  - "Saf kalça eklem patolojisi → derin kasık veya ön kalça ağrısı"
+  - "Pubik simfizis instabilitesi → ön pubik bölgede belirgin ağrı"
+  - "DVT / vasküler sorunlar → şişlik, renk değişikliği, ısı artışı"
+  - "Red flag bulgularında protokol uygulanmamalı, önce tıbbi değerlendirme"
+
+program:
+
+  stage_1_education_and_symptom_modulation:
+    goals:
+      - "Ağrıyı azaltmak ve güvenli hareket aralıklarını belirlemek"
+      - "Gebelik / postpartum dönem için uygun yük yönetimini öğretmek"
+      - "Korku–kaçınma davranışını azaltmak"
+    interventions:
+      - "Temel eğitim: Pelvik ring anatomisi, ligamentöz gevşeklik ve yüklenme ilişkisi"
+      - "Ağrı arttıran tek bacak ağırlık aktarımlarının geçici olarak azaltılması"
+      - "Gece yatış ve pozisyon değiştirme stratejileri (bacaklar arasında yastık vb.)"
+      - "Yumuşak pelvik kuşak / SIJ destek kemeri kullanımı (gerektiğinde)"
+      - "Düşük şiddette nefes egzersizleri ve diyafragmatik solunum"
+    criteria_to_progress:
+      - "Gün içi ağrı seviyesinde kısmi azalma"
+      - "Gece pozisyon değiştirirken zorlukta azalma"
+
+  stage_2_low_intensity_core_and_pelvic_stability:
+    goals:
+      - "Transversus abdominis ve derin karın kaslarının hafif aktivasyonu"
+      - "Gluteal kaslar ve kalça abdüktörleriyle temel stabilite sağlamak"
+    interventions:
+      - "Supine veya yan yatışta düşük şiddetli TA aktivasyon (abdominal bracing, nefesle senkron)"
+      - "Glute squeeze / mini bridge (gebelik haftası ve konforuna göre modifiye)"
+      - "Yan yatışta hafif hip abduction (ağrısız aralıkta, kısa süreli)"
+      - "Pelvik saat egzersizleri (küçük kontrollü hareketler)"
+      - "Short-range cat–camel (ağrısız, rahatlatıcı aralıkta)"
+    criteria_to_progress:
+      - "Egzersizler sırasında ağrı 0–3/10 arasında tolere edilebilir düzeyde"
+      - "Temel aktivasyonlar düzgün nefes eşliğinde yapılabiliyor"
+
+  stage_3_functional_pelvic_control_and_load_sharing:
+    goals:
+      - "Günlük aktivitelerde pelvik stabiliteyi artırmak"
+      - "Yürüme, merdiven ve transferleri daha konforlu hale getirmek"
+    interventions:
+      - "Sit-to-stand hareket eğitimi (iki ayak üzerinde simetrik yük dağılımı)"
+      - "Mini squat (küçük aralıkta, kontrollü)"
+      - "Step-up / step-down çok düşük yükte, kısa yüklenmeler"
+      - "Tek taraflı yük önce destekle (elde destek alarak, kısa süreli)"
+      - "Glute med aktivasyonu için band ile yan adımlama (çok düşük direnç, gerekirse postpartum döneme saklanır)"
+    criteria_to_progress:
+      - "Günlük aktivitelerde (yürüme, ev içi iş) ağrı yönetilebilir düzeyde"
+      - "Kısa süreli tek bacak yüklemelerinde instabilite hissinde azalma"
+
+  stage_4_postpartum_progression_and_return_to_higher_function:
+    goals:
+      - "Postpartum dönemde pelvik stabiliteyi orta seviyeden ileri seviyeye taşımak"
+      - "İleride planlanan daha yoğun egzersizlere zemin hazırlamak"
+    interventions:
+      - "Planned yürüyüş programı (mesafe ve süre kademeli artırılır)"
+      - "Glute bridge, side plank modifikasyonları (postpartum uygun dönemde)"
+      - "Kalça abdüktör güçlendirme (band direnci kademeli artırma)"
+      - "Functional lift training (çocuk kaldırma, taşıma senaryolarına uygun egzersizler)"
+      - "Basit denge egzersizleri (tek ayak üzerinde kısa süreli, güvenli çevrede)"
+    criteria_to_discharge:
+      - "Günlük yaşam aktiviteleri ağrı ile anlamlı şekilde kısıtlanmıyor"
+      - "Yürüme ve merdiven toleransı belirgin şekilde artmış"
+      - "Pelvik instabilite hissi subjektif olarak azalmış"
+
+self_management:
+  - "Uzun süre tek ayak üzerinde beklemekten kaçınma (ör. bir bacakta ağırlık taşıyarak durma)"
+  - "Yük taşırken mümkün olduğunca iki elde ve gövdeye yakın taşıma"
+  - "Yatakta dönme ve kalkma sırasında bacakları birlikte hareket ettirme"
+  - "Gün içinde kısa ve sık hareket araları planlama (uzun süreli sabit pozisyonlardan kaçınma)"
+  - "Her zaman kadın doğum uzmanının verdiği hareket kısıtlamalarına uyma"
+
+expectations:
+  - "Gebelik ve postpartum dönemde ağrının dalgalanması normal olabilir"
+  - "İyileşme süreci doğum öncesi/sonrası yüklenme durumuna göre değişir"
+  - "Stabilite ve kontrol egzersizleri düzenli uygulandığında fonksiyonel kapasite kademeli olarak artar"
+  - "Şiddetli veya hızla kötüleşen belirtilerde her zaman tıbbi değerlendirme önceliklidir"

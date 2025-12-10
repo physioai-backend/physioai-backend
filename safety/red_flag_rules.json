@@ -1,0 +1,215 @@
+{
+
+  "version": "1.0",
+
+  "language": "tr",
+
+  "rules": [
+
+    {
+
+      "rule_id": "lumbar_cauda_equina",
+
+      "region": "lumbar",
+
+      "risk_level": "critical",
+
+      "trigger_keywords_any": [
+
+        "idrarımı tutamıyorum",
+
+        "idrar kaçırıyorum",
+
+        "idrarımı yapamıyorum",
+
+        "büyük abdestimi tutamıyorum",
+
+        "tuvaletimi tutamıyorum",
+
+        "makat çevresinde uyuşma",
+
+        "perinede uyuşma",
+
+        "iki bacakta güçsüzlük",
+
+        "her iki bacağımda güçsüzlük",
+
+        "iki bacağımda felç",
+
+        "yürüyemiyorum",
+
+        "bacaklarım tutmuyor"
+
+      ],
+
+      "negation_safe_terms": [
+
+        "hiçbir idrar problemi yok",
+
+        "idrarımı normal tutabiliyorum"
+
+      ],
+
+      "action": "halt_program_and_show_medical_warning",
+
+      "warning_message_short": "Anlattığınız bulgular acil tıbbi değerlendirme gerektirebilir.",
+
+      "warning_message_long": "İdrar/bağırsak kontrolünde değişiklik, iki bacakta güç kaybı veya makat çevresinde uyuşma gibi bulgular, omurilik ve sinir kökleri açısından acil değerlendirme gerektirebilir. Lütfen en kısa sürede bir acil servise veya beyin cerrahisi/ortopedi uzmanına başvurun. Bu platform, acil durum yönetimi veya tanı koyma amacıyla kullanılmamalıdır."
+
+    },
+
+    {
+
+      "rule_id": "lumbar_infection_cancer",
+
+      "region": "lumbar",
+
+      "risk_level": "high",
+
+      "trigger_keywords_any": [
+
+        "yüksek ateş",
+
+        "gece terlemesi",
+
+        "gece terliyorum",
+
+        "gece ağrısı",
+
+        "gece uykudan uyandıran ağrı",
+
+        "kilo kaybı",
+
+        "zayıfladım",
+
+        "kanser hastasıyım",
+
+        "kanserim var",
+
+        "kanser geçmişim var",
+
+        "kemik kanseri",
+
+        "omurga tümörü",
+
+        "enfeksiyon",
+
+        "iltihaplı omurga",
+
+        "tüberküloz",
+
+        "verem"
+
+      ],
+
+      "negation_safe_terms": [
+
+        "ateşim yok",
+
+        "kilo kaybım yok",
+
+        "kanser öyküm yok"
+
+      ],
+
+      "action": "halt_program_and_show_medical_warning",
+
+      "warning_message_short": "Bel ağrınızla birlikte tarif ettiğiniz bazı belirtiler ileri tetkik gerektirebilir.",
+
+      "warning_message_long": "Açıklanamayan kilo kaybı, uzun süren gece ağrısı, gece terlemesi veya kanser/enfeksiyon öyküsü, bel ağrısının daha ciddi bir nedene bağlı olabileceğini düşündürebilir. Bu durumda ev egzersizi programı vermek yerine, doğrudan hekim değerlendirmesi önerilir. Lütfen bir fizik tedavi, ortopedi veya beyin cerrahisi uzmanına başvurun."
+
+    },
+
+    {
+
+      "rule_id": "lumbar_trauma_fracture",
+
+      "region": "lumbar",
+
+      "risk_level": "high",
+
+      "trigger_keywords_any": [
+
+        "yüksekten düştüm",
+
+        "merdivenden düştüm",
+
+        "trafik kazası",
+
+        "araba kazası",
+
+        "ciddi kaza geçirdim",
+
+        "şiddetli travma",
+
+        "belim kırıldı",
+
+        "omurgam kırıldı",
+
+        "belimi çok kötü çarptım"
+
+      ],
+
+      "negation_safe_terms": [
+
+        "kaza geçirmedim",
+
+        "travma yok"
+
+      ],
+
+      "action": "halt_program_and_show_medical_warning",
+
+      "warning_message_short": "Şiddetli travma sonrası gelişen bel ağrısında öncelik görüntüleme ve hekim muayenesidir.",
+
+      "warning_message_long": "Yüksek enerjili travma (düşme, trafik kazası vb.) sonrası başlayan bel ağrısında kırık/instabilite ihtimali dışlanmadan egzersiz veya manipülasyon önerilmemelidir. Lütfen acil servise veya ortopedi/beyin cerrahisi uzmanına başvurun."
+
+    },
+
+    {
+
+      "rule_id": "lumbar_progressive_neuro_deficit",
+
+      "region": "lumbar",
+
+      "risk_level": "high",
+
+      "trigger_keywords_any": [
+
+        "bacağımda güç kaybı",
+
+        "ayağımı kaldıramıyorum",
+
+        "düşme yaşıyorum",
+
+        "ayak bileğim boşalıyor",
+
+        "yürürken ayağım takılıyor",
+
+        "son günlerde güçsüzlük arttı",
+
+        "bacağımda felç",
+
+        "dizimi kaldıramıyorum"
+
+      ],
+
+      "negation_safe_terms": [
+
+        "güç kaybım yok",
+
+        "gücüm normal"
+
+      ],
+
+      "action": "halt_program_and_show_medical_warning",
+
+      "warning_message_short": "Yeni veya ilerleyen güç kaybı acil değerlendirme gerektirebilir.",
+
+      "warning_message_long": "Bacakta/ayakta yeni başlayan veya ilerleyen güç kaybı, sinir kökü veya omurilik basısı açısından acil değerlendirme gerektirebilir. Bu durumda ev programı önermek yerine bir nöroloji, beyin cerrahisi veya ortopedi uzmanına başvurmanız gerekir."
+
+    }
+
+  ]
+
+}

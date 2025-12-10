@@ -1,0 +1,122 @@
+id: lbp_glute_med_minimus_tendinopathy.v1.0
+
+title: Glute Medius / Minimus Tendinopathy – Lateral Hip Pain Strength Progression
+
+region: lumbopelvic_hip
+phase: subacute_or_chronic
+intended_user: physiotherapist
+
+metadata:
+  sources:
+    - APTA_CPG_2021_Hip
+    - JOSPT_Tendinopathy_Management
+    - Glute_Med_Tendinopathy_Reviews
+    - Hip_Abductor_Weakness_Running_Studies
+    - Trendelenburg_Gait_Research
+  evidence_level: "Moderate to Strong – Gluteal tendinopathy evidence base"
+  notes: >
+    Gluteus medius ve minimus tendinopatisi lateral kalça ağrısının en yaygın nedenlerindendir.
+    Özellikle uzun oturma, yan yatma, merdiven çıkma ve tek bacak yüklenmeleriyle artar.
+    Gluteal tendinopati; SIJ disfonksiyonu, QL kompanzasyonu ve hip abductor weakness ile sık karışır.
+    Program, tendonun yük toleransını artırmaya ve kalça abdüktör gücünü geri kazandırmaya odaklanır.
+
+indications:
+  - "Lateral kalça ağrısı (greater trochanter bölgesi)"
+  - "Yan yatmakla artan ağrı"
+  - "Yürürken veya merdiven çıkarken kalça yan tarafında ağrı"
+  - "Tek bacak yüklenmede zayıflık veya dengesizlik"
+  - "Glute med/min palpasyonda hassasiyet"
+  - "Trendelenburg işareti pozitif"
+  - "Koşucularda lateral kalça yüklenmesi sonrası ağrı"
+
+contraindications:
+  - "Akut avulsion injury"
+  - "İleri derecede radyolojik kalça artrozu (önce değerlendirilmelidir)"
+  - "Sinir kökü basısı ile lateral kalça referli ağrı"
+  - "Akut bursit (önce inflamasyon kontrol edilmeli)"
+  - "Pelvik stres kırığı şüphesi"
+
+clinical_tests:
+  - "Palpasyon: Greater trochanter çevresinde hassasiyet"
+  - "Resisted hip abduction pain test"
+  - "Trendelenburg testi"
+  - "Single-leg stance pain provocation"
+  - "Ober test (iliotibial bant gerginliği eşlik edebilir)"
+  - "SLUMP/SLR negatif (nöro kaynaklı değil)"
+
+differential_considerations:
+  - "QL myofascial pain → daha superior ve paraspinal lokalizasyon"
+  - "SIJ disfonksiyonu → posterior iliac crest hattı ağrısı"
+  - "Lumbar facet → belde yoğun, kalçaya refer eden ağrı"
+  - "Trochanteric bursitis → daha yüzeyel, inflamatuar"
+  - "Glute med tendinopati → yüklenme ile derin lateral ağrı"
+
+program:
+
+  stage_1_pain_modulation_and_isometrics:
+    goals:
+      - "Lateral kalça ağrısını azaltmak"
+      - "Abdüktör tendon yük toleransını artırmak"
+      - "Yan yatma intoleransını azaltmak"
+    interventions:
+      - "Isometric hip abduction holds (20–30sn × 5 set)"
+      - "Side-lying hip abduction NO-load (pain-free arc)"
+      - "Clamshell isometric (band düşük direnç)"
+      - "Pelvic offloading sleeping strategy (yastık destek)"
+      - "QL overactivity azaltıcı nefes egzersizleri"
+    criteria_to_progress:
+      - "Lateral kalça palpasyon ağrısında azalma"
+      - "Isometric ağrı ≤ 3/10"
+
+  stage_2_strengthening_and_motor_control:
+    goals:
+      - "Kalça abdüktör gücünü geliştirmek"
+      - "Pelvis stabilitesini artırmak"
+    interventions:
+      - "Side-lying hip abduction (band resistance)"
+      - "Glute med wall push (isometric anti-adduction)"
+      - "Hip drop / lateral step-down"
+      - "Standing hip abduction (cable/band)"
+      - "Basic single-leg stability tasks"
+    criteria_to_progress:
+      - "Tek bacak duruşta stabilite artışı"
+      - "Adduction yüklemesinde ağrı azalması"
+
+  stage_3_progressive_tendon_loading:
+    goals:
+      - "Tendonun orta–yüksek seviyede yük toleransını artırmak"
+      - "Fonksiyonel tek bacak güç kazanımı"
+    interventions:
+      - "Lateral lunge progressions"
+      - "Single-leg RDL"
+      - "Banded lateral walks (monster walk)"
+      - "Copenhagen adduction low-intensity (balance for stabilizers)"
+      - "Split stance anti-rotation core work"
+    criteria_to_progress:
+      - "Fonksiyonel aktivitelerde (yürüyüş/merdiven) ağrı ≤ 2–3/10"
+      - "Single-leg RDL kontrolünün belirgin artışı"
+
+  stage_4_return_to_sport_or_running:
+    goals:
+      - "Koşu/uzun yürüyüş toleransını artırmak"
+      - "Lateral stabiliteyi spor aktivitelerine entegre etmek"
+    interventions:
+      - "Running gait retraining (overstride azaltma, cadence artırma)"
+      - "Lateral hop progressions"
+      - "Change-of-direction düşük hız"
+      - "Band-resisted hip abduction power drills"
+    criteria_to_discharge:
+      - "Spor sonrası 24 saat içinde minimal ağrı reaksiyonu"
+      - "Tek bacak fonksiyonel simetri ≥ %90"
+
+self_management:
+  - "Yan yatarken dizler arasına yastık koyarak lateral sıkışmayı azaltma"
+  - "Yürüme yükünü 48 saatlik tendon tepkisine göre ayarlama"
+  - "Uzun oturmadan sonra kısa aktivasyon egzersizleri"
+  - "Koşu yüklemeleri %10 kuralı ile artırılmalı"
+
+expectations:
+  - "Tendinopati iyileşmesi 8–12 hafta sürebilir"
+  - "Isometric yüklemeler erken dönemde ağrı kontrolü sağlar"
+  - "Eksantrik ve lateral güç kazanımı orta dönem gelişir"
+  - "Yan yatma intoleransı kademeli olarak azalır"
